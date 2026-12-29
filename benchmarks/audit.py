@@ -12,7 +12,8 @@ import numpy as np
 
 from benchmarks.bert import DIGEST, PLANS
 from benchmarks.gather import WORKLOADS, plans
-from benchmarks.run import PILOT
+from benchmarks.hoist import CASES
+from benchmarks.run import PILOT, variants
 from benchmarks.search import design
 from slotopt.schedule import Case, estimate
 
@@ -27,10 +28,20 @@ def records(path):
         return list(csv.DictReader(f))
 
 
-def audit_file(path, expected_cases):
+def record_key(row, compare_hoisting):
+    check(all(row[k] in ("0", "1") for k in ("share", "fixed")), "invalid case flag")
+    case = Case(int(row["r"]), int(row["b"]), bool(int(row["share"])),
+                bool(int(row["fixed"])), int(row.get("gather_width", 0)))
+    if compare_hoisting:
+        check(row["hoist"] in ("0", "1"), "invalid hoist flag")
+        return case, bool(int(row["hoist"]))
+    return case
+
+
+def audit_file(path, expected_cases, *, compare_hoisting=False):
     meta = json.loads(path.with_suffix(".json").read_text())
     repeats = meta["repeats"]
-    samples = {p: [] for p in expected_cases}
+    samples = {p: [] for p in variants(expected_cases, compare_hoisting)}
     seen = set()
     position = set()
     details = {}
@@ -41,7 +52,7 @@ def audit_file(path, expected_cases):
     order = random.Random(meta["seed"])
     rounds = {}
     for iteration in range(-1, repeats):
-        rounds[iteration] = list(expected_cases)
+        rounds[iteration] = list(samples)
         order.shuffle(rounds[iteration])
     for row in records(path):
         n, batch, slots = (int(row[k]) for k in ("n", "batch", "slots"))
@@ -50,13 +61,17 @@ def audit_file(path, expected_cases):
         check((n, batch) == n_batch, "mixed shape")
         check(slots == meta["logical_slots"] and int(row["depth"]) == meta["depth"]
               and int(row["seed"]) == meta["seed"], "configuration mismatch")
-        case = Case(int(row["r"]), int(row["b"]), bool(int(row["share"])),
-                    bool(int(row["fixed"])), int(row.get("gather_width", 0)))
+        case = record_key(row, compare_hoisting)
         check(case in samples, "unexpected schedule")
-        stat = estimate(n, batch, slots, case)
+        plan, hoist = case if compare_hoisting else (case, False)
+        stat = estimate(n, batch, slots, plan)
         shifts.update(stat.offsets)
         counts = dict(rotations=stat.rotations, offsets=len(stat.offsets), products=stat.products,
                       masks=stat.masks, additions=stat.additions + max(0, stat.masks-1))
+        if compare_hoisting:
+            sources = [stat.early, stat.gather_rotations - stat.gather_outer]
+            active = [count for count in sources if count > 1 and hoist]
+            counts.update(hoist=int(hoist), precomputations=len(active), fast_rotations=sum(active))
         check(all(int(row[k]) == v for k, v in counts.items()), "operation count mismatch")
         i, pos = int(row["iteration"]), int(row["position"])
         check(-1 <= i < repeats and 0 <= pos < len(samples), "invalid round or position")
@@ -74,13 +89,14 @@ def audit_file(path, expected_cases):
     check(len(seen) == len(samples)*(repeats+1), "missing measurement")
     check(sorted(shifts) == meta["offsets_union"], "wrong key union")
     summary = {}
-    for p, times in samples.items():
-        check(len(levels[p]) == 1, "inconsistent level")
+    for key, times in samples.items():
+        p = key[0] if compare_hoisting else key
+        check(len(levels[key]) == 1, "inconsistent level")
         q1, mid, q3 = np.percentile(times, [25, 50, 75])
-        summary[p] = dict(n=n, batch=batch, depth=meta["depth"], r=p.r, b=p.b,
-                          share=int(p.share), fixed=int(p.fixed), **details[p],
-                          output_level=next(iter(levels[p])), repeats=repeats,
-                          q1_ms=q1, median_ms=mid, q3_ms=q3, max_abs_error=errors[p])
+        summary[key] = dict(n=n, batch=batch, depth=meta["depth"], r=p.r, b=p.b,
+                            share=int(p.share), fixed=int(p.fixed), **details[key],
+                            output_level=next(iter(levels[key])), repeats=repeats,
+                            q1_ms=q1, median_ms=mid, q3_ms=q3, max_abs_error=errors[key])
     return summary
 
 
@@ -99,8 +115,7 @@ def audit_gather(root, output):
         times = {p: {} for p in cases}
         for row in records(path):
             i = int(row["iteration"])
-            case = Case(int(row["r"]), int(row["b"]), fixed=bool(int(row["fixed"])),
-                        gather_width=int(row["gather_width"]))
+            case = record_key(row, False)
             if i >= 0:
                 times[case][i] = float(row["online_ms"])
         for case, result in summary.items():
@@ -115,6 +130,36 @@ def audit_gather(root, output):
         writer.writeheader()
         writer.writerows(rows)
     print(f"Gather: {sum(r['repeats'] for r in rows)} timed runs")
+    print("Maximum error including warmups", max(r["max_abs_error"] for r in rows))
+
+
+def audit_hoist(root, output):
+    path = root / "phase7/bert.csv"
+    meta = json.loads(path.with_suffix(".json").read_text())
+    check(meta["depth"] == 2 and meta["logical_slots"] == 4096, "wrong context")
+    check(meta["source"]["sha256"] == DIGEST, "unexpected BERT checkpoint")
+    summary = audit_file(path, CASES, compare_hoisting=True)
+    times = {key: {} for key in summary}
+    for row in records(path):
+        i = int(row["iteration"])
+        if i >= 0:
+            times[record_key(row, True)][i] = float(row["online_ms"])
+    rows = []
+    for (case, hoist), result in summary.items():
+        check((result["n"], result["batch"]) == (128, 8), "wrong shape")
+        check(result["output_level"] == summary[case, False]["output_level"], "level changed")
+        regular = times[case, False]
+        wins = sum(times[case, True][i] < t for i, t in regular.items())
+        grouped = times[CASES[-1], hoist]
+        matched = sum(grouped[i] < t for i, t in times[case, hoist].items())
+        rows.append(dict(gather_width=case.gather_width, **result,
+                         hoisted_wins_vs_regular=wins, grouped_wins_vs_row=matched))
+    output.mkdir(parents=True, exist_ok=True)
+    with (output / "hoist.csv").open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=rows[0], lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"Hoisting: {sum(r['repeats'] for r in rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in rows))
 
 
@@ -200,6 +245,8 @@ def audit(root, output):
     (output / "bert.svg").write_text(plot_bert(bert), encoding="utf-8")
     if (root / "phase6").exists():
         audit_gather(root, output)
+    if (root / "phase7").exists():
+        audit_hoist(root, output)
     print(f"{len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in all_rows))
 

@@ -33,8 +33,15 @@ def metadata(client, seed, repeats):
                 key_scope="union of the offsets in this run")
 
 
+def variants(cases, compare_hoisting):
+    """Preserve the original key format for non-paired studies."""
+    if compare_hoisting:
+        return [(case, hoist) for case in cases for hoist in (False, True)]
+    return list(cases)
+
+
 def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=10,
-            compiler=compile_case, fixture=None):
+            compiler=compile_case, fixture=None, compare_hoisting=False):
     """Pair plans by workload, sharing a fresh encryption per distinct input layout."""
     if repeats < 1 or not cases or len(set(cases)) != len(cases):
         raise ValueError("expected positive repeats and distinct cases")
@@ -63,22 +70,25 @@ def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=
         if any(p.gather_width for p in cases):
             info[case]["gather_width"] = case.gather_width
     details = metadata(client, seed, repeats)
+    if compare_hoisting:
+        details["hoisting"] = "paired, per-source precomputation inside online evaluation"
     details["source"] = provenance if fixture is not None else "synthetic uniform [-1, 1]"
     details["offsets_union"] = sorted(client.offsets)
     dest.with_suffix(".json").write_text(json.dumps(details, indent=2) + "\n")
-    samples = {case: [] for case in cases}
+    samples = {key: [] for key in variants(cases, compare_hoisting)}
     with dest.open("w", newline="") as stream:
         writer = None
         for iteration in range(-1, repeats):
             x = features if fixture is not None else rng.uniform(-1, 1, (n, batch))
             ref = Layout(n, batch, slots).expected(w @ x)
             encrypted = {l: client.encrypt(l.pack(x)) for l in dict.fromkeys(layouts.values())}
-            queue = list(cases)
+            queue = list(samples)
             order.shuffle(queue)
-            for position, case in enumerate(queue):
+            for position, key in enumerate(queue):
+                case, hoist = key if compare_hoisting else (key, False)
                 run, ct = plans[case], encrypted[layouts[case]]
                 start = time.perf_counter_ns()
-                outputs = run(ct)
+                outputs = run(ct, hoist=hoist)
                 elapsed = (time.perf_counter_ns() - start) / 1e6
                 actual = np.array([client.decode(y) for y in outputs])
                 if actual.shape != ref.shape:
@@ -89,12 +99,18 @@ def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=
                 row = dict(**info[case], iteration=iteration, position=position,
                            online_ms=elapsed, max_abs_error=float(error),
                            output_level=outputs[0].GetLevel())
+                if any(y.GetLevel() != row["output_level"] for y in outputs):
+                    raise ValueError("inconsistent QKV levels")
+                if compare_hoisting:
+                    row.update(hoist=int(hoist),
+                               precomputations=len(run.last_rotation) if hoist else 0,
+                               fast_rotations=run.fast_rotations if hoist else 0)
                 if writer is None:
                     writer = csv.DictWriter(stream, fieldnames=row, lineterminator="\n")
                     writer.writeheader()
                 writer.writerow(row)
                 if iteration >= 0:
-                    samples[case].append(elapsed)
+                    samples[key].append(elapsed)
                 del outputs
             stream.flush()
     for case, values in samples.items():

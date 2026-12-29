@@ -2,7 +2,9 @@
 
 **Technical report · SlotOpt · CPU, single thread**
 
-A client can use spare CKKS slots to send several copies of each input feature. This reduces the number of encrypted products required to project the same hidden states into Q, K and V. If an earlier layer supplies a fixed layout, the evaluator must account for the cost of creating those copies. In our eight-position BERT example, the same replicated projection took **244.7 ms** with client packing and **968.4 ms** with a direct encrypted gather. Shared, unreplicated BSGS took **781.6 ms**. This result motivates comparing layout conversions as well as projection algorithms.
+On the same encrypted input, grouping the server's layout conversion and then evaluating three BERT projections took **491.1 ms** versus **736.6 ms** for an unreplicated baseline. Both used OpenFHE's hoisted rotations. This **1.50×** CPU speedup required one more plaintext product level and five more rotation offsets. The measurement covers eight positions from one checkpoint. See [the paired comparison](phases/07.md).
+
+The first experiment below explains why the implementation of conversion matters. Client packing into spare CKKS slots reduces the number of products. If an earlier layer supplies a fixed layout, forming those copies on the server can cost more than the savings. The chart uses ordinary rotations and the direct gather.
 
 ![Median online latency and interquartile range](../results/report/bert.svg)
 
@@ -33,7 +35,7 @@ Independent projections pay m(b−1) for the small steps. Counts assume direct r
 ### Experimental protocol
 
 - CPU identified by WSL as Intel Core Ultra 9 285H. Ubuntu x86-64, CPython 3.12.3, NumPy 2.6.0 and OpenFHE 1.6.2.0.24.4. OpenMP and OpenBLAS each used one thread. Ring dimension 16,384, logical slots 4,096, scaling modulus size 50, default OpenFHE security settings. Read the JSON for each run.
-- Each workload uses one warmup and ten recorded rounds per schedule. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round. The BERT fixture is fixed and re-encrypted each round.
+- Each workload uses one warmup and ten recorded rounds per schedule in phases 2–5 or fifteen in phases 6–7. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round. The BERT fixture is fixed and re-encrypted each round.
 - Online wall time covers Python orchestration and homomorphic computation including any specified conversion. Offline weight encoding, client packing, encryption, key generation, decryption, validation and communication are excluded. A process uses the union of rotation keys for its cases. Offset counts describe requirements, not measured key bytes.
 - Every output slot, including padding by periodic copies, is compared with NumPy. Across **800 recorded** and **80 warmup** evaluations in phases 2, 4 and 5, the largest absolute error was below **7.8 × 10⁻¹¹**. This is an observation on the test inputs, not a worst-case error guarantee.
 - Timings use medians and interquartile ranges. We make no significance claim for close medians. The original exploratory timings outside the repository are excluded.
@@ -73,9 +75,13 @@ In a [separate paired experiment](phases/06.md) all schedules received the same 
 
 The grouped path also won for two synthetic n=64 inputs. Ratios of unreplicated to grouped medians were 2.00× at B=1 and 1.46× at B=16. Each comparison used 15 measured rounds. The [summary](../results/report/gather.csv) includes all comparisons, paired wins, quartiles, counts and errors. These trials are separate from the first 800 measurements. We tested one gather width per dimension.
 
+### 6. Stronger rotation baseline
+
+In [phase 7](phases/07.md) we paired ordinary and hoisted rotations, charging the per-ciphertext precomputation inside the timed region. Direct conversion plus projection fell from 966.69 to 749.18 ms. Unreplicated b=22 fell from 765.13 to 736.57 ms. Grouped conversion plus projection fell from 511.28 to 491.11 ms, winning all 15 rounds against both controls in each execution mode. Its 43 rotations include only 17 that can share preparation. These measurements keep widths fixed, so they do not establish optimal widths for hoisting.
+
 ## Related work and limitations
 
-The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and existing [multi-matrix baby-step reuse](https://arxiv.org/html/2604.00546v1). [Rotom](https://www.usenix.org/conference/usenixsecurity26/presentation/chen-edward) addresses more general layout search. We implemented local baselines with the same [OpenFHE](https://github.com/openfheorg/openfhe-python) backend. These measurements do not compare against optimized external compilers or establish novelty. We use a single ciphertext per input and individual direct rotations. Hoisted evaluation, multi-ciphertext layouts, physical memory and network transfer have not been benchmarked.
+The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and existing [multi-matrix baby-step reuse](https://arxiv.org/html/2604.00546v1). [Rotom](https://www.usenix.org/conference/usenixsecurity26/presentation/chen-edward) addresses more general layout search. We implemented local baselines with the same [OpenFHE](https://github.com/openfheorg/openfhe-python) backend. These measurements do not compare against optimized external compilers or establish novelty. We use a single ciphertext per input and individual direct rotation keys. Multi-ciphertext layouts, physical memory and network transfer have not been benchmarked.
 
 ## Reproduction
 
@@ -100,6 +106,7 @@ python -m benchmarks.bert --output artifacts/new/phase5/bert.csv
 for workload in n64-b1 n64-b16 bert; do
   python -m benchmarks.gather "$workload" --output artifacts/new/phase6
 done
+python -m benchmarks.hoist --output artifacts/new/phase7/bert.csv
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 

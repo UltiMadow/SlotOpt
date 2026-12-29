@@ -10,7 +10,7 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 On eight positions from a public 128-wide BERT checkpoint, sharing rotations saved 9.4% of median evaluation time. Client packing gave a further 3.19× speedup. Direct server conversion erased that gain. These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention.
 
-**What if the input is already encrypted?** In a [second experiment with a fixed input layout](docs/phases/06.md), a grouped server conversion plus QKV took 513.14 ms versus 764.37 ms for the faster unreplicated baseline. The 1.49× speedup cost an extra product level and five more distinct rotation offsets.
+**What if the input is already encrypted?** With [grouped server conversion](docs/phases/06.md) and [hoisted rotations on both sides](docs/phases/07.md), conversion plus QKV took 491.11 ms versus 736.57 ms for unreplicated QKV. The 1.50× speedup cost an extra product level and five more distinct rotation offsets.
 
 ## 1. Compare integer layouts
 

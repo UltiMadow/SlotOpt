@@ -18,6 +18,12 @@ class Evaluator:
     def rotate(self, x, k):
         return self.cc.EvalRotate(x, k)
 
+    def precompute(self, x):
+        return self.cc.EvalFastRotationPrecompute(x)
+
+    def fast_rotate(self, x, k, digits):
+        return self.cc.EvalFastRotation(x, k, self.cc.GetCyclotomicOrder(), digits)
+
     def add(self, x, y):
         return self.cc.EvalAdd(x, y)
 
