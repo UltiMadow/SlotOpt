@@ -2,11 +2,9 @@
 
 **Technical report · SlotOpt · CPU, single thread**
 
-Starting with the same encrypted input, shifting four complete tiles and then evaluating three BERT projections took **222.65 ms** versus **739.14 ms** for shared, unreplicated BSGS. Both used OpenFHE's hoisted rotations. This **3.32×** CPU speedup required one more plaintext product level and reduced serialized rotation keys from 78.02 to 42.01 MiB. The measurement covers eight positions from one checkpoint. See [the paired comparison](phases/09.md).
+On the same encrypted input, shifting four complete tiles and then evaluating three BERT projections took **221.77 ms** versus **286.18 ms** for a side-by-side matrix layout. Both spent two product levels and returned three separate ciphertexts. This **1.29×** CPU speedup covers eight positions from one checkpoint. In the same [paired comparison](phases/13.md), shared unreplicated BSGS took 727.61 ms and consumed only one level.
 
-The first experiment below explains why the implementation of conversion matters. Client packing into spare CKKS slots reduces the number of products. If an earlier layer supplies a fixed layout, forming those copies on the server can cost more than the savings. The chart uses ordinary rotations and the direct gather.
-
-![Median online latency and interquartile range](../results/report/bert.svg)
+The input and output layouts matter. When the client controls packing, it can place multiple copies of each feature into spare slots. If an earlier layer supplies a fixed layout, forming those copies on the server can cost more than the savings. Alternatively the server can use spare slots to compute multiple projections in parallel and pay to separate the outputs.
 
 ## Scope and method
 
@@ -39,9 +37,9 @@ For the later fixed-input experiments each complete input copy occupies a tile o
 ### Experimental protocol
 
 - CPU identified by WSL as Intel Core Ultra 9 285H. Ubuntu x86-64, CPython 3.12.3, NumPy 2.6.0 and OpenFHE 1.6.2.0.24.4. OpenMP and OpenBLAS each used one thread. Ring dimension 16,384, logical slots 4,096, scaling modulus size 50, default OpenFHE security settings. Read the JSON for each run.
-- The timing studies use one warmup per schedule followed by ten recorded rounds in phases 2, 4, 5, 10 and 11 or fifteen in phases 6, 7 and 9. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round. The BERT fixture is fixed and re-encrypted each round.
+- The timing studies use one warmup per schedule followed by ten recorded rounds in phases 2, 4, 5, 10 and 11 or fifteen in phases 6, 7, 9 and 13. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round. The BERT fixture is fixed and re-encrypted each round.
 - Online wall time covers Python orchestration and homomorphic computation including any specified conversion. Offline weight encoding, client packing, encryption, key generation, decryption, validation and communication are excluded. A process uses the union of rotation keys for its cases. Offset counts describe requirements, not measured key bytes.
-- Every output slot, including padding by periodic copies, is compared with NumPy. Across **2,630 recorded** and **249 warmup** evaluations through phase 11, the largest absolute error was below **1.51 × 10⁻¹⁰**. This is an empirical observation on the test inputs. It does not bound the worst-case error.
+- Every output slot, including padding by periodic copies, is compared with NumPy. Across **2,870 recorded** and **265 warmup** evaluations through phase 13, the largest absolute error was below **1.51 × 10⁻¹⁰**. This is an empirical observation on the test inputs. It does not bound the worst-case error.
 - Timings use medians and interquartile ranges. We make no significance claim for close medians. The original exploratory timings outside the repository are excluded.
 
 ## Results
@@ -61,6 +59,8 @@ Only the two n=16 comparisons cover every shared schedule in our restricted temp
 [Exact checker and negative controls](phases/03.md) · Propagating integer or rational input coefficients checks every logical column for the given weights. Two valid layouts passed. All five deliberate mistakes produced concrete witnesses. A seeded random input also exposed all five on this fixture. All-ones missed a reversed rotation and cross-token mixing. One failing unit input was replayed under CKKS. The proof covers ideal rational linear maps. We do not claim a symbolic proof for floating-point model weights.
 
 ### 4. Held-out pretrained weights
+
+![Phase 5 median online latency and interquartile range with ordinary rotations and direct gather](../results/report/bert.svg)
 
 The [Google two-layer uncased BERT checkpoint](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/tree/30b0a37ccaaa32f332884b96992754e246e48c5f) provides the embedding tables, layer-normalization parameters and first-layer Q/K/V matrices. We form eight embedded positions from fixed example token IDs in segment zero, use float64 layer normalization with epsilon 1e-12 and disable dropout. We omit the three output biases, attention, and subsequent layers. This measures the linear components only. The model license is marked Apache-2.0 on the [model page](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2). Neither weights nor activations are included in Git.
 
@@ -113,9 +113,15 @@ The [independent routing check](phases/12.md) rebuilt all 141 schedules from pha
 
 This result covers the reconstructed graphs under ideal arithmetic. The checker assumes disjoint routing before a weight product and only additions and rotations thereafter. It does not verify OpenFHE encoding, execution or approximation error.
 
+### 12. A stronger control that packs multiple outputs
+
+The [side-by-side experiment](phases/13.md) uses four copies of the input for Q, K, V and a second K. It then masks and broadcasts each projection to restore the required output format. That cuts the BERT weight products from 384 for unreplicated BSGS to 128. Shifted tiles need 96 weight products plus four masks. Both paths return level 2. Across widths 32, 64, 128 and 256, the faster of two side-by-side widths took [1.26–1.31 times the shifted median](../results/report/stacked.csv). These comparisons require space for four complete input tiles. A system that accepts QKV in one ciphertext could omit unpacking, changing the comparison.
+
 ## Related work and limitations
 
-The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and existing [multi-matrix baby-step reuse](https://arxiv.org/html/2604.00546v1). [Rotom](https://www.usenix.org/conference/usenixsecurity26/presentation/chen-edward) addresses more general layout search. We implemented local baselines with the same [OpenFHE](https://github.com/openfheorg/openfhe-python) backend. These measurements do not compare against optimized external compilers or establish novelty. We use a single ciphertext per input and individual direct rotation keys. Multi-ciphertext layouts, physical memory and network transfer have not been benchmarked.
+The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and the extended diagonals and reductions described in [GAZELLE](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-juvekar.pdf#page=11). The side-by-side baseline adapts the matrix packing in [HyDia §5.1](https://petsymposium.org/popets/2025/popets-2025-0146.pdf#page=7) and [De Micheli et al. §3.3](https://arxiv.org/html/2604.00546v1) to plaintext QKV weights and explicit output separation.
+
+The shifted-tile index map is an instance of the [roll operation described by Rotom](https://www.usenix.org/system/files/usenixsecurity26-chen-edward.pdf#page=8). It adds the tile index to the feature-block index modulo r. The contribution here is a controlled comparison of schedules, input conversions, output requirements and verification methods. We make no claim of a new packing primitive or a performance result against an external compiler. All timings use local implementations with [OpenFHE](https://github.com/openfheorg/openfhe-python), one input ciphertext and individual direct rotation keys. Multi-ciphertext inputs, physical memory and network transfer have not been benchmarked.
 
 ## Reproduction
 
@@ -149,6 +155,7 @@ python -m benchmarks.storage --tiles --output artifacts/new/phase9/storage.csv
 python -m benchmarks.capacity --output artifacts/new/phase10
 python -m benchmarks.joint --output artifacts/new/phase11
 python -m benchmarks.routes --root artifacts/new --output artifacts/new/phase12/routes.csv
+python -m benchmarks.stacked --output artifacts/new/phase13
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 

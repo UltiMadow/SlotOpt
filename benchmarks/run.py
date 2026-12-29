@@ -41,7 +41,8 @@ def variants(cases, compare_hoisting):
 
 
 def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=10,
-            compiler=compile_case, fixture=None, compare_hoisting=False, hoist_only=False):
+            compiler=compile_case, fixture=None, compare_hoisting=False, hoist_only=False,
+            case_fields=None):
     """Pair plans by workload, sharing a fresh encryption per distinct input layout."""
     if compare_hoisting and hoist_only:
         raise ValueError("choose one hoisting experiment")
@@ -73,6 +74,8 @@ def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=
             info[case]["gather_width"] = case.gather_width
         if any(p.shifted for p in cases):
             info[case]["shifted"] = int(case.shifted)
+        if case_fields is not None:
+            info[case].update(case_fields(case))
     details = metadata(client, seed, repeats)
     if compare_hoisting:
         details["hoisting"] = "paired, per-source precomputation inside online evaluation"

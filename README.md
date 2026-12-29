@@ -6,15 +6,15 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
-**What if the input is already encrypted?** On eight positions from a public 128-wide BERT checkpoint, [shifting four complete input tiles](docs/phases/09.md) reduced the server's conversion to four masks. Each schedule received the same ciphertext and used [hoisted rotations](docs/phases/07.md).
+**What if the input is already encrypted?** On eight positions from a public 128-wide BERT checkpoint, [shifting four complete input tiles](docs/phases/09.md) reduced median time by **22.5% (1.29×)** compared with packing the three matrices side by side. The [paired study](docs/phases/13.md) charged each path for returning three replicated outputs. Every plan received the same ciphertext and used [hoisted rotations](docs/phases/07.md).
 
-| Server strategy | Median online ms | Rotation keys | Product levels |
+| Server strategy | Median online ms | Rotation offsets | Product levels |
 |---|---:|---:|---:|
-| Shared BSGS | 739.14 | 78.02 MiB | 1 |
-| Grouped adjacent replication | 481.09 | 93.03 MiB | 2 |
-| Grouped shifted tiles | **222.65** | **42.01 MiB** | 2 |
+| Shared BSGS | 727.61 | 26 | 1 |
+| Side-by-side QKV, faster of two widths | 286.18 | 24 | 2 |
+| Grouped shifted tiles | **221.77** | **14** | 2 |
 
-These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention. See the [client packing experiment](docs/phases/05.md) for a separate comparison with flexible layouts.
+These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention. All implementations are local. See [prior work and baseline definitions](docs/phases/13.md), [key sizes](docs/phases/08.md) and the [client packing experiment](docs/phases/05.md).
 
 **When do the copies fit?** In a [held-out capacity study](docs/phases/10.md) at width 256, four tokens allowed four copies and a 3.49× speedup. Eight tokens allowed two copies and a 1.90× speedup. Sixteen tokens filled the 4,096 slots, leaving room for one copy only.
 
