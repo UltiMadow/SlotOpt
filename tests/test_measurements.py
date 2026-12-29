@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -5,15 +6,30 @@ from xml.etree import ElementTree
 
 import numpy as np
 
-from benchmarks.audit import audit, audit_file
+from benchmarks.audit import audit, audit_file, records
 from benchmarks.bert import PLANS, embeddings, load_fixture
+from benchmarks.budget import validate_storage
 from benchmarks.hoist import CASES
+from benchmarks.run import PILOT
 
 
 ROOT = Path(__file__).resolve().parents[1] / "results"
 
 
 class TestMeasurements(unittest.TestCase):
+    def test_storage_matching(self):
+        rows = records(ROOT / "phase8/storage.csv")
+        meta = {1: json.loads((ROOT / "phase2/pilot.json").read_text()),
+                2: json.loads((ROOT / "phase7/bert.json").read_text())}
+        paired = audit_file(ROOT / "phase7/bert.csv", CASES, compare_hoisting=True)
+        timing = {1: audit_file(ROOT / "phase2/pilot.csv", PILOT),
+                  2: {p: paired[p, True] for p in CASES}}
+        self.assertEqual(len(validate_storage(rows, meta, timing)), 7)
+        for damaged in [rows[:-1], rows + rows[:1], [dict(rows[0], b=13), *rows[1:]],
+                        [dict(rows[0], rotation_key_bytes=1), *rows[1:]]]:
+            with self.assertRaises(ValueError):
+                validate_storage(damaged, meta, timing)
+
     def test_regeneration(self):
         with tempfile.TemporaryDirectory() as tmp:
             output = Path(tmp)
@@ -24,6 +40,10 @@ class TestMeasurements(unittest.TestCase):
             self.assertEqual((output / "bert.svg").read_bytes(), (ROOT / "report/bert.svg").read_bytes())
             self.assertEqual((output / "gather.csv").read_bytes(), (ROOT / "report/gather.csv").read_bytes())
             self.assertEqual((output / "hoist.csv").read_bytes(), (ROOT / "report/hoist.csv").read_bytes())
+            for name in ("storage.csv", "storage.svg"):
+                self.assertEqual((output / name).read_bytes(), (ROOT / "report" / name).read_bytes())
+            self.assertEqual(ElementTree.parse(output / "storage.svg").getroot().tag,
+                             "{http://www.w3.org/2000/svg}svg")
 
     def test_reject_hoisting_mismatch(self):
         with tempfile.TemporaryDirectory() as tmp:

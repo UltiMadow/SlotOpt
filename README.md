@@ -6,11 +6,11 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
-![BERT QKV online latency with client packing or direct server gather](results/report/bert.svg)
+![Latency vs. rotation key storage for ordinary and hoisted rotations](results/report/storage.svg)
 
-On eight positions from a public 128-wide BERT checkpoint, sharing rotations saved 9.4% of median evaluation time. Client packing gave a further 3.19× speedup. Direct server conversion erased that gain. These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention.
+**What if the input is already encrypted?** On eight positions from a public 128-wide BERT checkpoint, [grouped server conversion](docs/phases/06.md) plus QKV took 491.11 ms versus 736.57 ms for unreplicated QKV. Both used [hoisted rotations](docs/phases/07.md). The 1.50× speedup cost an extra product level and [15.00 MiB more rotation keys](docs/phases/08.md).
 
-**What if the input is already encrypted?** With [grouped server conversion](docs/phases/06.md) and [hoisted rotations on both sides](docs/phases/07.md), conversion plus QKV took 491.11 ms versus 736.57 ms for unreplicated QKV. The 1.50× speedup cost an extra product level and five more distinct rotation offsets.
+These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention. See the [client packing experiment](docs/phases/05.md) for a separate comparison with flexible layouts.
 
 ## 1. Compare integer layouts
 

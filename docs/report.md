@@ -79,6 +79,12 @@ The grouped path also won for two synthetic n=64 inputs. Ratios of unreplicated 
 
 In [phase 7](phases/07.md) we paired ordinary and hoisted rotations, charging the per-ciphertext precomputation inside the timed region. Direct conversion plus projection fell from 966.69 to 749.18 ms. Unreplicated b=22 fell from 765.13 to 736.57 ms. Grouped conversion plus projection fell from 511.28 to 491.11 ms, winning all 15 rounds against both controls in each execution mode. Its 43 rotations include only 17 that can share preparation. These measurements keep widths fixed, so they do not establish optimal widths for hoisting.
 
+### 7. Storage and request sizes
+
+The [isolated storage runs](phases/08.md) measured OpenFHE binary sizes in separate processes. Two fresh key sets per schedule gave identical lengths. At n=64, sharing rotations across Q, K and V did not change key bytes for a fixed b. In the BERT study the grouped plan added 15.00 MiB of rotation keys over unreplicated evaluation. Its three output ciphertexts were smaller by 786,726 bytes in total because the result consumed another level. We did not normalize outputs to a common remaining level.
+
+![Latency versus rotation key storage, two contexts](../results/report/storage.svg)
+
 ## Related work and limitations
 
 The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and existing [multi-matrix baby-step reuse](https://arxiv.org/html/2604.00546v1). [Rotom](https://www.usenix.org/conference/usenixsecurity26/presentation/chen-edward) addresses more general layout search. We implemented local baselines with the same [OpenFHE](https://github.com/openfheorg/openfhe-python) backend. These measurements do not compare against optimized external compilers or establish novelty. We use a single ciphertext per input and individual direct rotation keys. Multi-ciphertext layouts, physical memory and network transfer have not been benchmarked.
@@ -107,6 +113,7 @@ for workload in n64-b1 n64-b16 bert; do
   python -m benchmarks.gather "$workload" --output artifacts/new/phase6
 done
 python -m benchmarks.hoist --output artifacts/new/phase7/bert.csv
+python -m benchmarks.storage --output artifacts/new/phase8/storage.csv
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 

@@ -11,6 +11,7 @@ from statistics import median
 import numpy as np
 
 from benchmarks.bert import DIGEST, PLANS
+from benchmarks.budget import audit_storage
 from benchmarks.gather import WORKLOADS, plans
 from benchmarks.hoist import CASES
 from benchmarks.run import PILOT, variants
@@ -161,6 +162,7 @@ def audit_hoist(root, output):
         writer.writerows(rows)
     print(f"Hoisting: {sum(r['repeats'] for r in rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in rows))
+    return {case: summary[case, True] for case in CASES}
 
 
 def audit_search(directory):
@@ -230,7 +232,8 @@ def audit(root, output):
     all_rows = []
     def append(workload, table):
         all_rows.extend(dict(workload=workload, **row) for row in table.values())
-    append("pilot", audit_file(root / "phase2/pilot.csv", PILOT))
+    pilot = audit_file(root / "phase2/pilot.csv", PILOT)
+    append("pilot", pilot)
     for name in ("n16-b1", "n64-b1", "n64-b16"):
         append(name, audit_search(root / "phase4" / name))
     meta = json.loads((root / "phase5/bert.json").read_text())
@@ -246,7 +249,9 @@ def audit(root, output):
     if (root / "phase6").exists():
         audit_gather(root, output)
     if (root / "phase7").exists():
-        audit_hoist(root, output)
+        hoisted = audit_hoist(root, output)
+        if (root / "phase8").exists():
+            audit_storage(root, output, pilot, hoisted)
     print(f"{len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in all_rows))
 
