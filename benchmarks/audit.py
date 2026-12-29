@@ -17,6 +17,7 @@ from benchmarks.gather import WORKLOADS, plans
 from benchmarks.hoist import CASES
 from benchmarks import joint
 from benchmarks.run import PILOT, variants
+from benchmarks.routes import audit_routes
 from benchmarks.search import design
 from benchmarks.storage import TILE_SCHEDULES
 from benchmarks.tiles import tile_plans
@@ -415,6 +416,8 @@ def audit(root, output):
         audit_capacity(root / "phase10", output)
     if (root / "phase11").exists():
         audit_joint(root / "phase11", output)
+    if (root / "phase12").exists():
+        audit_routes(root)
     print(f"Phases 2, 4, 5: {len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in all_rows))
 

@@ -107,6 +107,12 @@ In the [hoisted scheduling study](phases/11.md) we timed rotation preparation an
 
 The model underestimated the median of every measured schedule. Across all 120 plans the median absolute percentage error was 8.57%. The [policy comparison](../results/report/policies.csv) includes actual timings, levels and offset counts. Several policies use the same plan, so their timings are identical by construction.
 
+### 11. Checking every term of the measured layouts
+
+The [independent routing check](phases/12.md) rebuilt all 141 schedules from phases 10 and 11. It tracked input identities through disjoint masks and traced output paths back to independently labelled weights. Every physical output slot had exactly one contribution from each input feature, with the correct token, projection and row. A second compilation verified the concrete values substituted for the labels, including the seven BERT schedules. In total the checker inspected [69,599,232 terms and 43,524,096 weight positions](../results/phase12/routes.csv).
+
+This result covers the reconstructed graphs under ideal arithmetic. The checker assumes disjoint routing before a weight product and only additions and rotations thereafter. It does not verify OpenFHE encoding, execution or approximation error.
+
 ## Related work and limitations
 
 The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and existing [multi-matrix baby-step reuse](https://arxiv.org/html/2604.00546v1). [Rotom](https://www.usenix.org/conference/usenixsecurity26/presentation/chen-edward) addresses more general layout search. We implemented local baselines with the same [OpenFHE](https://github.com/openfheorg/openfhe-python) backend. These measurements do not compare against optimized external compilers or establish novelty. We use a single ciphertext per input and individual direct rotation keys. Multi-ciphertext layouts, physical memory and network transfer have not been benchmarked.
@@ -142,6 +148,7 @@ done
 python -m benchmarks.storage --tiles --output artifacts/new/phase9/storage.csv
 python -m benchmarks.capacity --output artifacts/new/phase10
 python -m benchmarks.joint --output artifacts/new/phase11
+python -m benchmarks.routes --root artifacts/new --output artifacts/new/phase12/routes.csv
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 

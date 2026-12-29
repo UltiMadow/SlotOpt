@@ -8,6 +8,7 @@ from pathlib import Path
 import numpy as np
 
 from .compiler import Layout
+from .routing import DEFAULT_BUDGET, verify_routes, weight_labels
 from .schedule import candidates, choose, compile_case, estimate
 from .verify import verify
 
@@ -25,6 +26,8 @@ def main():
     parser.add_argument("--max-depth", type=int)
     parser.add_argument("--design", type=Path, help="design.json from benchmarks.search or benchmarks.joint")
     parser.add_argument("--verify", action="store_true", help="check a seeded integer fixture")
+    parser.add_argument("--verify-routes", action="store_true",
+                        help="check all symbolic weight routes for the chosen schedule")
     args = parser.parse_args()
     try:
         plans = list(candidates(args.n, args.batch, args.slots, fixed=args.fixed,
@@ -43,14 +46,22 @@ def main():
                       masks=stats[p].masks, depth=stats[p].depth)
         if model == "hoisted":
             result["estimated_online_ms"] = stats[p].score(costs, model)
-        if args.verify:
+        if args.verify or args.verify_routes:
             layout = Layout(args.n, args.batch, args.slots, p.r)
+            boundary = Layout(args.n, args.batch, args.slots) if args.fixed else layout
+        if args.verify_routes:
+            st = stats[p]
+            count = st.rotations + st.products + st.masks + st.additions + max(0, st.masks-1)
+            if (count + 3*args.n)*args.slots > DEFAULT_BUDGET:
+                raise ValueError("reduce dimensions for routing verification")
+            labelled = compile_case(weight_labels(args.n), layout, p)
+            result["routing"] = asdict(verify_routes(labelled, boundary))
+        if args.verify:
             if args.n*args.batch*args.slots > 1_048_576:
                 raise ValueError("reduce fixture dimensions for exact verification")
             rng = np.random.default_rng(7)
             w = rng.integers(-10, 11, (3, args.n, args.n))
             graph = compile_case(w, layout, p)
-            boundary = Layout(args.n, args.batch, args.slots) if args.fixed else layout
             witness = verify(graph, w, boundary)
             if witness is not None:
                 raise ArithmeticError(witness)

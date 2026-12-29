@@ -70,7 +70,15 @@ The first command minimizes rotations under an offset budget. The following two 
 .venv/bin/python -m slotopt --n 16 --max-offsets 6 --verify
 .venv/bin/python -m slotopt --n 16 --fixed --verify --design results/phase4/n16-b1/design.json
 .venv/bin/python -m slotopt --n 64 --fixed --gather-width 8 --design results/phase4/n64-b1/design.json
-.venv/bin/python -m slotopt --n 128 --batch 8 --fixed --shifted --gather-width 11 --design results/phase11/design.json
+.venv/bin/python -m slotopt --n 128 --batch 8 --fixed --shifted --gather-width 11 --design results/phase11/design.json --verify-routes
 ```
 
-The initial scope covers a single client, an honest-but-curious evaluator, public matrix dimensions and server-side plaintext weights. The [checker](docs/phases/03.md) covers ideal rational linear slot semantics for fixed weights. CKKS numerical error is measured independently. The [scheduler](docs/phases/04.md) compares the online costs of different input layouts.
+The initial scope covers a single client, an honest-but-curious evaluator, public matrix dimensions and server-side plaintext weights. The [scheduler](docs/phases/04.md) compares the online costs of different input layouts.
+
+## 4. Check a compiled schedule
+
+- `--verify` checks every input coefficient for a [small fixed integer instance](docs/phases/03.md).
+- `--verify-routes` checks [labelled weights and source features](docs/phases/12.md) at every output slot. It works at the BERT dimensions without downloading the model.
+- `python -m benchmarks.routes` also checks the concrete weight substitutions for the phase 10 and 11 schedules. Follow the [checkpoint setup](docs/report.md#reproduction) first.
+
+These checks cover ideal slot arithmetic. The CKKS benchmarks measure numerical error independently.
