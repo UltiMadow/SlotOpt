@@ -5,11 +5,13 @@ import csv
 import json
 import math
 from pathlib import Path
+import random
 from statistics import median
 
 import numpy as np
 
 from benchmarks.bert import DIGEST, PLANS
+from benchmarks.gather import WORKLOADS, plans
 from benchmarks.run import PILOT
 from benchmarks.search import design
 from slotopt.schedule import Case, estimate
@@ -36,6 +38,11 @@ def audit_file(path, expected_cases):
     errors = {}
     levels = {}
     n_batch = None
+    order = random.Random(meta["seed"])
+    rounds = {}
+    for iteration in range(-1, repeats):
+        rounds[iteration] = list(expected_cases)
+        order.shuffle(rounds[iteration])
     for row in records(path):
         n, batch, slots = (int(row[k]) for k in ("n", "batch", "slots"))
         if n_batch is None:
@@ -43,7 +50,8 @@ def audit_file(path, expected_cases):
         check((n, batch) == n_batch, "mixed shape")
         check(slots == meta["logical_slots"] and int(row["depth"]) == meta["depth"]
               and int(row["seed"]) == meta["seed"], "configuration mismatch")
-        case = Case(int(row["r"]), int(row["b"]), bool(int(row["share"])), bool(int(row["fixed"])))
+        case = Case(int(row["r"]), int(row["b"]), bool(int(row["share"])),
+                    bool(int(row["fixed"])), int(row.get("gather_width", 0)))
         check(case in samples, "unexpected schedule")
         stat = estimate(n, batch, slots, case)
         shifts.update(stat.offsets)
@@ -53,6 +61,7 @@ def audit_file(path, expected_cases):
         i, pos = int(row["iteration"]), int(row["position"])
         check(-1 <= i < repeats and 0 <= pos < len(samples), "invalid round or position")
         check((i, case) not in seen and (i, pos) not in position, "duplicate observation")
+        check(rounds[i][pos] == case, "order differs from recorded seed")
         seen.add((i, case))
         position.add((i, pos))
         error, ms = float(row["max_abs_error"]), float(row["online_ms"])
@@ -73,6 +82,40 @@ def audit_file(path, expected_cases):
                           output_level=next(iter(levels[p])), repeats=repeats,
                           q1_ms=q1, median_ms=mid, q3_ms=q3, max_abs_error=errors[p])
     return summary
+
+
+def audit_gather(root, output):
+    rows = []
+    for name, (n, batch, *_) in WORKLOADS.items():
+        path = root / "phase6" / (name + ".csv")
+        meta = json.loads(path.with_suffix(".json").read_text())
+        check(meta["depth"] == 2 and meta["logical_slots"] == 4096, "wrong context")
+        if name == "bert":
+            check(meta["source"]["sha256"] == DIGEST, "unexpected BERT checkpoint")
+        cases = plans(name)
+        summary = audit_file(path, cases)
+        baseline = min(cases[:-2], key=lambda p: summary[p]["median_ms"])
+        grouped = cases[-1]
+        times = {p: {} for p in cases}
+        for row in records(path):
+            i = int(row["iteration"])
+            case = Case(int(row["r"]), int(row["b"]), fixed=bool(int(row["fixed"])),
+                        gather_width=int(row["gather_width"]))
+            if i >= 0:
+                times[case][i] = float(row["online_ms"])
+        for case, result in summary.items():
+            check((result["n"], result["batch"]) == (n, batch), "unexpected workload")
+            wins = sum(times[grouped][i] < t for i, t in times[case].items())
+            rows.append(dict(workload=name, gather_width=case.gather_width, **result,
+                             reference_b=baseline.b, grouped_wins_vs_row=wins,
+                             median_over_grouped=result["median_ms"]/summary[grouped]["median_ms"]))
+    output.mkdir(parents=True, exist_ok=True)
+    with (output / "gather.csv").open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=rows[0], lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"Gather: {sum(r['repeats'] for r in rows)} timed runs")
+    print("Maximum error including warmups", max(r["max_abs_error"] for r in rows))
 
 
 def audit_search(directory):
@@ -155,6 +198,8 @@ def audit(root, output):
         writer.writeheader()
         writer.writerows(all_rows)
     (output / "bert.svg").write_text(plot_bert(bert), encoding="utf-8")
+    if (root / "phase6").exists():
+        audit_gather(root, output)
     print(f"{len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in all_rows))
 

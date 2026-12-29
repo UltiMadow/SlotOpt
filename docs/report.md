@@ -65,7 +65,13 @@ The [Google two-layer uncased BERT checkpoint](https://huggingface.co/google/ber
 | Client packs r=4, b=8 | 22 | 96 / 0 | 1 | 244.65 | 238.28–246.77 |
 | Server gathers r=4, b=8 | 149 | 96 / 128 | 2 | 968.44 | 965.33–970.03 |
 
-With this fixed example, sharing saved 9.4% of median projection time at b=11. Changing the client layout and projection schedule together gave a 3.19× ratio relative to shared b=11. Charging direct conversion to the server made the replicated path 23.9% slower than shared b=11. These ratios cannot be extrapolated to a full model or online service. A grouped gather is a natural next control.
+With this fixed example, sharing saved 9.4% of median projection time at b=11. Changing the client layout and projection schedule together gave a 3.19× ratio relative to shared b=11. Charging direct conversion to the server made the replicated path 23.9% slower than shared b=11. These ratios cannot be extrapolated to a full model or online service.
+
+### 5. Can encrypted replication still win?
+
+In a [separate paired experiment](phases/06.md) all schedules received the same unreplicated ciphertext in each round. Grouping the conversion reduced the BERT gather from 127 to 21 rotations. It retained 128 masks and used 96 weight products. The faster of two unreplicated baselines used 384 weight products. Even with 43 total rotations against the baseline's 36, conversion plus projection took **513.14 ms versus 764.37 ms**. The direct conversion path took 970.77 ms. The grouped path used 31 distinct offsets compared with 26 for the faster baseline, and returned level 2 instead of 1.
+
+The grouped path also won for two synthetic n=64 inputs. Ratios of unreplicated to grouped medians were 2.00× at B=1 and 1.46× at B=16. Each comparison used 15 measured rounds. The [summary](../results/report/gather.csv) includes all comparisons, paired wins, quartiles, counts and errors. These trials are separate from the first 800 measurements. We tested one gather width per dimension.
 
 ## Related work and limitations
 
@@ -91,6 +97,9 @@ mkdir -p artifacts/bert
 curl -fL --proto '=https' --proto-redir '=https' -o artifacts/bert/model.safetensors \
   https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/resolve/30b0a37ccaaa32f332884b96992754e246e48c5f/model.safetensors
 python -m benchmarks.bert --output artifacts/new/phase5/bert.csv
+for workload in n64-b1 n64-b16 bert; do
+  python -m benchmarks.gather "$workload" --output artifacts/new/phase6
+done
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 

@@ -10,6 +10,8 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 On eight positions from a public 128-wide BERT checkpoint, sharing rotations saved 9.4% of median evaluation time. Client packing gave a further 3.19× speedup. Direct server conversion erased that gain. These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention.
 
+**What if the input is already encrypted?** In a [second experiment with a fixed input layout](docs/phases/06.md), a grouped server conversion plus QKV took 513.14 ms versus 764.37 ms for the faster unreplicated baseline. The 1.49× speedup cost an extra product level and five more distinct rotation offsets.
+
 ## 1. Compare integer layouts
 
 Python 3.10 or newer is sufficient. No packages or keys are needed.
@@ -59,6 +61,7 @@ For a 16-dimensional projection, check an integer instance of the selected sched
 ```bash
 .venv/bin/python -m slotopt --n 16 --max-offsets 6 --verify
 .venv/bin/python -m slotopt --n 16 --fixed --verify --design results/phase4/n16-b1/design.json
+.venv/bin/python -m slotopt --n 64 --fixed --gather-width 8 --design results/phase4/n64-b1/design.json
 ```
 
 The initial scope covers a single client, an honest-but-curious evaluator, public matrix dimensions and server-side plaintext weights. The [checker](docs/phases/03.md) covers ideal rational linear slot semantics for fixed weights. CKKS numerical error is measured independently. The [scheduler](docs/phases/04.md) compares the online costs of different input layouts.

@@ -18,13 +18,16 @@ def main():
     parser.add_argument("--batch", type=int, default=1)
     parser.add_argument("--slots", type=int, default=4096)
     parser.add_argument("--fixed", action="store_true", help="charge for encrypted replication")
+    parser.add_argument("--gather-width", type=int, default=0,
+                        help="also try a grouped gather for --fixed (0 disables)")
     parser.add_argument("--max-offsets", type=int)
     parser.add_argument("--max-depth", type=int)
     parser.add_argument("--design", type=Path, help="design.json from benchmarks.search")
     parser.add_argument("--verify", action="store_true", help="check a seeded integer fixture")
     args = parser.parse_args()
     try:
-        plans = list(candidates(args.n, args.batch, args.slots, fixed=args.fixed))
+        plans = list(candidates(args.n, args.batch, args.slots, fixed=args.fixed,
+                                gather_width=args.gather_width))
         costs = json.loads(args.design.read_text())["costs"] if args.design else {}
         model = "full" if args.design else "rotations"
         stats = {p: estimate(args.n, args.batch, args.slots, p) for p in plans}

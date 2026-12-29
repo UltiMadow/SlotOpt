@@ -60,6 +60,8 @@ def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=
                           rotations=stats.rotations, offsets=len(stats.offsets),
                           products=stats.products, masks=stats.masks, additions=stats.additions,
                           peak_live=stats.peak_live)
+        if any(p.gather_width for p in cases):
+            info[case]["gather_width"] = case.gather_width
     details = metadata(client, seed, repeats)
     details["source"] = provenance if fixture is not None else "synthetic uniform [-1, 1]"
     details["offsets_union"] = sorted(client.offsets)

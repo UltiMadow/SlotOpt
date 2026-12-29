@@ -21,6 +21,7 @@ class TestMeasurements(unittest.TestCase):
             self.assertEqual(ElementTree.parse(output / "bert.svg").getroot().tag,
                              "{http://www.w3.org/2000/svg}svg")
             self.assertEqual((output / "bert.svg").read_bytes(), (ROOT / "report/bert.svg").read_bytes())
+            self.assertEqual((output / "gather.csv").read_bytes(), (ROOT / "report/gather.csv").read_bytes())
 
     def test_damaged_record(self):
         with tempfile.TemporaryDirectory() as tmp:
