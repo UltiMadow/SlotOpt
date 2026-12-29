@@ -12,6 +12,7 @@ import numpy as np
 
 from benchmarks.bert import DIGEST, PLANS
 from benchmarks.budget import audit_storage, validate_storage
+from benchmarks.capacity import manifest, workloads
 from benchmarks.gather import WORKLOADS, plans
 from benchmarks.hoist import CASES
 from benchmarks.run import PILOT, variants
@@ -203,6 +204,56 @@ def audit_tiles(root, output):
     print("Maximum error including warmups", max(r["max_abs_error"] for r in derived))
 
 
+def audit_capacity(directory, output):
+    design = json.loads((directory / "design.json").read_text())
+    check(design == manifest(), "unexpected capacity design")
+    groups = workloads(design)
+    expected_files = {f"n{n}-b{batch}.{ext}" for (n, batch), cases in groups.items()
+                      if cases for ext in ("csv", "json")} | {"design.json"}
+    found = {p.name for p in directory.iterdir() if p.suffix in (".csv", ".json")}
+    check(expected_files == found, "unexpected or missing capacity files")
+    stats = {}
+    for (n, batch), cases in groups.items():
+        if not cases:
+            continue
+        path = directory / f"n{n}-b{batch}.csv"
+        meta = json.loads(path.with_suffix(".json").read_text())
+        expected = dict(depth=design["depth"], logical_slots=design["slots"],
+                        seed=design["seed"], repeats=design["repeats"], warmup=1,
+                        source="synthetic uniform [-1, 1]", omp_threads="1", blas_threads="1")
+        check(all(meta[k] == value for k, value in expected.items()), "unexpected capacity settings")
+        summary = audit_file(path, cases, hoist_only=True)
+        paired = {p: {} for p in cases}
+        for row in records(path):
+            i = int(row["iteration"])
+            if i >= 0:
+                paired[record_key(row, False)][i] = float(row["online_ms"])
+        baseline = cases[0]
+        for case, result in summary.items():
+            check((result["n"], result["batch"]) == (n, batch), "incorrect capacity shape")
+            check(result["output_level"] == 1 + int(case.shifted), "unexpected output level")
+            wins = sum(t < paired[baseline][i] for i, t in paired[case].items())
+            ratio = summary[baseline]["median_ms"] / result["median_ms"]
+            stats[n, batch, case.r] = dict(**result, shifted=int(case.shifted),
+                                           gather_width=case.gather_width,
+                                           wins_vs_base=wins if case.shifted else None,
+                                           base_over_plan=ratio if case.shifted else None)
+    rows = []
+    for cell in design["cells"]:
+        n, batch, r = (cell[k] for k in ("n", "batch", "r"))
+        values = stats.get((n, batch, r), {})
+        row = dict(n=n, batch=batch, periods=design["slots"]//(n*batch), r=r, status=cell["status"])
+        row.update(values)
+        rows.append(row)
+    output.mkdir(exist_ok=True, parents=True)
+    with (output / "capacity.csv").open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=rows[0], lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"Capacity: {sum(s['repeats'] for s in stats.values())} timed runs")
+    print("Maximum error including warmups", max(s["max_abs_error"] for s in stats.values()))
+
+
 def audit_search(directory):
     specs = json.loads((directory / "design.json").read_text())
     meta = json.loads((directory / "timings.json").read_text())
@@ -292,7 +343,9 @@ def audit(root, output):
             audit_storage(root, output, pilot, hoisted)
     if (root / "phase9").exists():
         audit_tiles(root, output)
-    print(f"{len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
+    if (root / "phase10").exists():
+        audit_capacity(root / "phase10", output)
+    print(f"Phases 2, 4, 5: {len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in all_rows))
 
 

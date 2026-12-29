@@ -14,7 +14,7 @@ We evaluate three dense linear maps of a single encrypted input. A client retain
 
 Each program is a directed acyclic graph with an input, rotations, products by plaintext vectors (including masks), and additions. OpenFHE and NumPy share the graph. An execution schedule releases a register after its last consumer. Static peak liveness counts registers and excludes library buffers. Rotation CSE merges only nodes with the same source register and offset. Offline encoding is separate from the timed call.
 
-### Layout and correctness
+### Adjacent replication and correctness
 
 Let S be the logical slot count, r a power of two dividing n, and nBr a divisor of S. At slot t, set j = floor(t/B) and token l = t mod B. Pack X[floor(j/r) mod n, l] and target output (WX)[j mod n, l]. For each k in [0, n/r), use:
 
@@ -30,14 +30,18 @@ $$
 R=(b-1)+m(g-1+\log_2 r),\qquad P=mq.
 $$
 
-Independent projections pay m(b−1) for the small steps. Counts assume direct rotation keys. In the fixed-input experiment we add a masked gather before the projection. Each destination j selects one rotated copy of the input, at offset B times ((floor(j/r)−j) mod n). One mask selects all destinations using the same offset. This particular implementation adds n mask products and n−1 rotations for the tested powers of two with r>1. These costs are not a lower bound.
+Independent projections pay m(b−1) for the small steps. Counts assume direct rotation keys. In the first fixed-input experiment we add a masked gather before the projection. Each destination j selects one rotated copy of the input, at offset B times ((floor(j/r)−j) mod n). One mask selects all destinations using the same offset. This direct implementation adds n mask products and n−1 rotations for the tested powers of two with r>1.
+
+### Shifted tiles
+
+For the later fixed-input experiments each complete input copy occupies a tile of nB slots. Mask l selects tile numbers congruent to l modulo r. It takes values from the input rotated left by lqB. This uses r masks for r>1. Projection rotations now use stride B. At position j the coefficient for term k must read column (j+k+q floor((j+k)/n)) mod n. This adjustment tracks which tile supplied the data, including wraparound. See [the argument and negative control](phases/09.md). The gather consumes an extra plaintext product level. The input, intermediate and output remain single ciphertexts per vector.
 
 ### Experimental protocol
 
 - CPU identified by WSL as Intel Core Ultra 9 285H. Ubuntu x86-64, CPython 3.12.3, NumPy 2.6.0 and OpenFHE 1.6.2.0.24.4. OpenMP and OpenBLAS each used one thread. Ring dimension 16,384, logical slots 4,096, scaling modulus size 50, default OpenFHE security settings. Read the JSON for each run.
-- Each workload uses one warmup and ten recorded rounds per schedule in phases 2–5 or fifteen in phases 6–7. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round. The BERT fixture is fixed and re-encrypted each round.
+- The timing studies use one warmup per schedule followed by ten recorded rounds in phases 2, 4, 5 and 10 or fifteen in phases 6, 7 and 9. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round. The BERT fixture is fixed and re-encrypted each round.
 - Online wall time covers Python orchestration and homomorphic computation including any specified conversion. Offline weight encoding, client packing, encryption, key generation, decryption, validation and communication are excluded. A process uses the union of rotation keys for its cases. Offset counts describe requirements, not measured key bytes.
-- Every output slot, including padding by periodic copies, is compared with NumPy. Across **800 recorded** and **80 warmup** evaluations in phases 2, 4 and 5, the largest absolute error was below **7.8 × 10⁻¹¹**. This is an observation on the test inputs, not a worst-case error guarantee.
+- Every output slot, including padding by periodic copies, is compared with NumPy. Across **1,430 recorded** and **129 warmup** evaluations through phase 10, the largest absolute error was below **1.51 × 10⁻¹⁰**. This is an empirical observation on the test inputs. It does not bound the worst-case error.
 - Timings use medians and interquartile ranges. We make no significance claim for close medians. The original exploratory timings outside the repository are excluded.
 
 ## Results
@@ -91,6 +95,12 @@ The earlier conversion replicates each feature in adjacent slots. With four tile
 
 In the [new paired study](../results/report/tiles.csv), BERT conversion plus QKV took 222.65 ms with shifted tiles, compared with 481.09 ms for grouped adjacent replication and 739.14 ms for unreplicated b=22. All used hoisting. The two replication methods use the same product depth. Both shifted variants beat both controls in every measured round for each of three workloads. Direct and grouped shifted timings were close on BERT. We tested fixed widths here. These ratios do not characterize workloads lacking spare slots or a second available product level.
 
+### 9. When do the copies fit?
+
+The [held-out capacity study](phases/10.md) froze the schedules before timing. It varied feature width (32, 128 and 256) and batch size on synthetic inputs. At n=256 the observed ratio of baseline to shifted median was 3.49× with four copies at B=4 and 1.90× with two at B=8. At B=16 a single copy filled all 4,096 slots. At B=32 the input exceeded one ciphertext. We recorded unavailable schedules explicitly in the [capacity table](../results/report/capacity.csv).
+
+All 11 feasible shifted schedules beat the unreplicated control in ten of ten matched rounds. These are same-batch latency comparisons. More tokens per ciphertext may be preferable when optimizing throughput. Both shifted schedules require an additional product level.
+
 ## Related work and limitations
 
 The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and existing [multi-matrix baby-step reuse](https://arxiv.org/html/2604.00546v1). [Rotom](https://www.usenix.org/conference/usenixsecurity26/presentation/chen-edward) addresses more general layout search. We implemented local baselines with the same [OpenFHE](https://github.com/openfheorg/openfhe-python) backend. These measurements do not compare against optimized external compilers or establish novelty. We use a single ciphertext per input and individual direct rotation keys. Multi-ciphertext layouts, physical memory and network transfer have not been benchmarked.
@@ -124,6 +134,7 @@ for workload in n64-b1 n64-b16 bert; do
   python -m benchmarks.tiles "$workload" --output artifacts/new/phase9
 done
 python -m benchmarks.storage --tiles --output artifacts/new/phase9/storage.csv
+python -m benchmarks.capacity --output artifacts/new/phase10
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 

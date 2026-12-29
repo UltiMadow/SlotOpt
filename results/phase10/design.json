@@ -1,0 +1,429 @@
+{
+  "slots": 4096,
+  "depth": 2,
+  "hoist": true,
+  "seed": 523,
+  "repeats": 10,
+  "cells": [
+    {
+      "n": 32,
+      "batch": 4,
+      "r": 1,
+      "status": "feasible",
+      "plan": {
+        "r": 1,
+        "b": 8,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    {
+      "n": 32,
+      "batch": 4,
+      "r": 2,
+      "status": "feasible",
+      "plan": {
+        "r": 2,
+        "b": 8,
+        "share": true,
+        "fixed": true,
+        "gather_width": 0,
+        "shifted": true
+      }
+    },
+    {
+      "n": 32,
+      "batch": 4,
+      "r": 4,
+      "status": "feasible",
+      "plan": {
+        "r": 4,
+        "b": 4,
+        "share": true,
+        "fixed": true,
+        "gather_width": 2,
+        "shifted": true
+      }
+    },
+    {
+      "n": 32,
+      "batch": 32,
+      "r": 1,
+      "status": "feasible",
+      "plan": {
+        "r": 1,
+        "b": 8,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    {
+      "n": 32,
+      "batch": 32,
+      "r": 2,
+      "status": "feasible",
+      "plan": {
+        "r": 2,
+        "b": 8,
+        "share": true,
+        "fixed": true,
+        "gather_width": 0,
+        "shifted": true
+      }
+    },
+    {
+      "n": 32,
+      "batch": 32,
+      "r": 4,
+      "status": "feasible",
+      "plan": {
+        "r": 4,
+        "b": 4,
+        "share": true,
+        "fixed": true,
+        "gather_width": 2,
+        "shifted": true
+      }
+    },
+    {
+      "n": 32,
+      "batch": 64,
+      "r": 1,
+      "status": "feasible",
+      "plan": {
+        "r": 1,
+        "b": 8,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    {
+      "n": 32,
+      "batch": 64,
+      "r": 2,
+      "status": "feasible",
+      "plan": {
+        "r": 2,
+        "b": 8,
+        "share": true,
+        "fixed": true,
+        "gather_width": 0,
+        "shifted": true
+      }
+    },
+    {
+      "n": 32,
+      "batch": 64,
+      "r": 4,
+      "status": "too_few_tiles",
+      "plan": null
+    },
+    {
+      "n": 32,
+      "batch": 128,
+      "r": 1,
+      "status": "feasible",
+      "plan": {
+        "r": 1,
+        "b": 8,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    {
+      "n": 32,
+      "batch": 128,
+      "r": 2,
+      "status": "too_few_tiles",
+      "plan": null
+    },
+    {
+      "n": 32,
+      "batch": 128,
+      "r": 4,
+      "status": "too_few_tiles",
+      "plan": null
+    },
+    {
+      "n": 32,
+      "batch": 256,
+      "r": 1,
+      "status": "input_too_large",
+      "plan": null
+    },
+    {
+      "n": 32,
+      "batch": 256,
+      "r": 2,
+      "status": "input_too_large",
+      "plan": null
+    },
+    {
+      "n": 32,
+      "batch": 256,
+      "r": 4,
+      "status": "input_too_large",
+      "plan": null
+    },
+    {
+      "n": 128,
+      "batch": 4,
+      "r": 1,
+      "status": "feasible",
+      "plan": {
+        "r": 1,
+        "b": 16,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    {
+      "n": 128,
+      "batch": 4,
+      "r": 2,
+      "status": "feasible",
+      "plan": {
+        "r": 2,
+        "b": 13,
+        "share": true,
+        "fixed": true,
+        "gather_width": 0,
+        "shifted": true
+      }
+    },
+    {
+      "n": 128,
+      "batch": 4,
+      "r": 4,
+      "status": "feasible",
+      "plan": {
+        "r": 4,
+        "b": 8,
+        "share": true,
+        "fixed": true,
+        "gather_width": 2,
+        "shifted": true
+      }
+    },
+    {
+      "n": 128,
+      "batch": 16,
+      "r": 1,
+      "status": "feasible",
+      "plan": {
+        "r": 1,
+        "b": 16,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    {
+      "n": 128,
+      "batch": 16,
+      "r": 2,
+      "status": "feasible",
+      "plan": {
+        "r": 2,
+        "b": 13,
+        "share": true,
+        "fixed": true,
+        "gather_width": 0,
+        "shifted": true
+      }
+    },
+    {
+      "n": 128,
+      "batch": 16,
+      "r": 4,
+      "status": "too_few_tiles",
+      "plan": null
+    },
+    {
+      "n": 128,
+      "batch": 32,
+      "r": 1,
+      "status": "feasible",
+      "plan": {
+        "r": 1,
+        "b": 16,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    {
+      "n": 128,
+      "batch": 32,
+      "r": 2,
+      "status": "too_few_tiles",
+      "plan": null
+    },
+    {
+      "n": 128,
+      "batch": 32,
+      "r": 4,
+      "status": "too_few_tiles",
+      "plan": null
+    },
+    {
+      "n": 128,
+      "batch": 64,
+      "r": 1,
+      "status": "input_too_large",
+      "plan": null
+    },
+    {
+      "n": 128,
+      "batch": 64,
+      "r": 2,
+      "status": "input_too_large",
+      "plan": null
+    },
+    {
+      "n": 128,
+      "batch": 64,
+      "r": 4,
+      "status": "input_too_large",
+      "plan": null
+    },
+    {
+      "n": 256,
+      "batch": 4,
+      "r": 1,
+      "status": "feasible",
+      "plan": {
+        "r": 1,
+        "b": 26,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    {
+      "n": 256,
+      "batch": 4,
+      "r": 2,
+      "status": "feasible",
+      "plan": {
+        "r": 2,
+        "b": 16,
+        "share": true,
+        "fixed": true,
+        "gather_width": 0,
+        "shifted": true
+      }
+    },
+    {
+      "n": 256,
+      "batch": 4,
+      "r": 4,
+      "status": "feasible",
+      "plan": {
+        "r": 4,
+        "b": 13,
+        "share": true,
+        "fixed": true,
+        "gather_width": 2,
+        "shifted": true
+      }
+    },
+    {
+      "n": 256,
+      "batch": 8,
+      "r": 1,
+      "status": "feasible",
+      "plan": {
+        "r": 1,
+        "b": 26,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    {
+      "n": 256,
+      "batch": 8,
+      "r": 2,
+      "status": "feasible",
+      "plan": {
+        "r": 2,
+        "b": 16,
+        "share": true,
+        "fixed": true,
+        "gather_width": 0,
+        "shifted": true
+      }
+    },
+    {
+      "n": 256,
+      "batch": 8,
+      "r": 4,
+      "status": "too_few_tiles",
+      "plan": null
+    },
+    {
+      "n": 256,
+      "batch": 16,
+      "r": 1,
+      "status": "feasible",
+      "plan": {
+        "r": 1,
+        "b": 26,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    {
+      "n": 256,
+      "batch": 16,
+      "r": 2,
+      "status": "too_few_tiles",
+      "plan": null
+    },
+    {
+      "n": 256,
+      "batch": 16,
+      "r": 4,
+      "status": "too_few_tiles",
+      "plan": null
+    },
+    {
+      "n": 256,
+      "batch": 32,
+      "r": 1,
+      "status": "input_too_large",
+      "plan": null
+    },
+    {
+      "n": 256,
+      "batch": 32,
+      "r": 2,
+      "status": "input_too_large",
+      "plan": null
+    },
+    {
+      "n": 256,
+      "batch": 32,
+      "r": 4,
+      "status": "input_too_large",
+      "plan": null
+    }
+  ]
+}

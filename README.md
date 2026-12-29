@@ -16,6 +16,8 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention. See the [client packing experiment](docs/phases/05.md) for a separate comparison with flexible layouts.
 
+**When do the copies fit?** In a [held-out capacity study](docs/phases/10.md) at width 256, four tokens allowed four copies and a 3.49× speedup. Eight tokens allowed two copies and a 1.90× speedup. Sixteen tokens filled the 4,096 slots, leaving room for one copy only.
+
 ## 1. Compare integer layouts
 
 Python 3.10 or newer is sufficient. No packages or keys are needed.
