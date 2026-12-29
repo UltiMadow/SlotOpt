@@ -1,0 +1,104 @@
+{
+  "interleaved": {
+    "ones_match": true,
+    "random_match": true,
+    "witness": null
+  },
+  "blocked_masked": {
+    "ones_match": true,
+    "random_match": true,
+    "witness": null
+  },
+  "blocked_unmasked": {
+    "ones_match": true,
+    "random_match": false,
+    "witness": {
+      "feature": 0,
+      "token": 0,
+      "projection": 0,
+      "slot": 1,
+      "expected": 5,
+      "actual": 0
+    },
+    "encrypted_replay": {
+      "input": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected_Q": [
+        1,
+        5,
+        9,
+        13,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_Q": [
+        0.9999999999990549,
+        2.0756729668391927e-12,
+        -1.112887559884257e-12,
+        8.473222123939195e-13,
+        -1.4732659536775827e-13,
+        5.000000000001903,
+        8.999999999999986,
+        12.999999999995572
+      ]
+    }
+  },
+  "rotation_direction": {
+    "ones_match": true,
+    "random_match": false,
+    "witness": {
+      "feature": 0,
+      "token": 0,
+      "projection": 0,
+      "slot": 2,
+      "expected": 5,
+      "actual": 12
+    }
+  },
+  "mask_boundary": {
+    "ones_match": false,
+    "random_match": false,
+    "witness": {
+      "feature": 0,
+      "token": 0,
+      "projection": 0,
+      "slot": 7,
+      "expected": 0,
+      "actual": 13
+    }
+  },
+  "pre_rotation": {
+    "ones_match": false,
+    "random_match": false,
+    "witness": {
+      "feature": 0,
+      "token": 0,
+      "projection": 2,
+      "slot": 2,
+      "expected": 37,
+      "actual": 36
+    }
+  },
+  "tail": {
+    "ones_match": false,
+    "random_match": false,
+    "witness": {
+      "feature": 0,
+      "token": 0,
+      "projection": 2,
+      "slot": 2,
+      "expected": 37,
+      "actual": 0
+    }
+  }
+}

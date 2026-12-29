@@ -117,6 +117,12 @@ This result covers the reconstructed graphs under ideal arithmetic. The checker 
 
 The [side-by-side experiment](phases/13.md) uses four copies of the input for Q, K, V and a second K. It then masks and broadcasts each projection to restore the required output format. That cuts the BERT weight products from 384 for unreplicated BSGS to 128. Shifted tiles need 96 weight products plus four masks. Both paths return level 2. Across widths 32, 64, 128 and 256, the faster of two side-by-side widths took [1.26–1.31 times the shifted median](../results/report/stacked.csv). These comparisons require space for four complete input tiles. A system that accepts QKV in one ciphertext could omit unpacking, changing the comparison.
 
+### 13. Repeating the complete study
+
+A [clean-environment rerun](phases/14.md) reproduced the 1.29× BERT speed ratio against the side-by-side control. The new medians were 288.45 ms and 223.50 ms. The ratios across all four widths ranged from 1.21× to 1.31×. The phase 11 model chose the same five plans, while two of the six earlier phase 4 picks changed. The phase 11 median absolute prediction error increased from 8.57% to 11.21%.
+
+The [second set of raw records](../replications/phase14) has its own 2,870 timed evaluations and 265 warmups. The maximum observed absolute error was below 1.53 × 10⁻¹⁰. The comparison keeps this run separate from the first. Both ran on the same machine with the same seeds and software versions.
+
 ## Related work and limitations
 
 The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and the extended diagonals and reductions described in [GAZELLE](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-juvekar.pdf#page=11). The side-by-side baseline adapts the matrix packing in [HyDia §5.1](https://petsymposium.org/popets/2025/popets-2025-0146.pdf#page=7) and [De Micheli et al. §3.3](https://arxiv.org/html/2604.00546v1) to plaintext QKV weights and explicit output separation.
@@ -125,23 +131,43 @@ The shifted-tile index map is an instance of the [roll operation described by Ro
 
 ## Reproduction
 
-After [environment setup](../README.md), run these commands at the repository root. They use a separate output tree. The reported digests, token IDs, run order and measurements can be found in [the fixtures and raw data](../results). Each experiment creates fresh keys. Rerun the audit on the checked-in results to regenerate the checked-in figure and summary without downloading model weights.
+After [environment setup](../README.md), run these commands at the repository root. The [original raw data](../results) and [independent rerun](../replications/phase14) contain the reported digests, token IDs, run order and measurements. The audit and comparison below need no model download. The test suite uses fresh keys for small encrypted fixtures.
 
 ```bash
 source .venv/bin/activate
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 python -m unittest discover -v
 python -m benchmarks.audit --output artifacts/report
+python -m benchmarks.compare --output artifacts/comparison.json
+```
 
+### Fresh run
+
+The complete run needs the optional model reader and the pinned public model. Choose a new output directory for every run. Each study creates fresh keys. Calibration can change which programs are timed. The driver runs each command in sequence and stops on the first failure.
+
+```bash
+uv pip install --python .venv/bin/python -r requirements-bert.txt
+mkdir -p artifacts/bert
+curl -fL --proto '=https' --proto-redir '=https' -o artifacts/bert/model.safetensors \
+  https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/resolve/30b0a37ccaaa32f332884b96992754e246e48c5f/model.safetensors
+python -m benchmarks.reproduce --output artifacts/new
+python -m benchmarks.compare --replay artifacts/new --output artifacts/new/comparison.json
+```
+
+The BERT loader verifies the [published SHA-256 digest](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/blob/main/model.safetensors) before opening the file. The requirement files pin NumPy 2.6.0, OpenFHE 1.6.2.0.24.4 and safetensors 0.8.0. The comparison checks for the same phase 13 settings, including recorded software versions.
+
+<details>
+<summary>Individual commands used by the driver</summary>
+
+Use these commands in place of the driver if you plan to run individual studies. The final audit expects a complete study tree. The routing check uses the frozen choices from phases 10 and 11.
+
+```bash
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 python -m benchmarks.run --output artifacts/new/phase2/pilot.csv
 python -m benchmarks.verify --output artifacts/new/phase3/verification.json
 python -m benchmarks.search --n 16 --batch 1 --output artifacts/new/phase4/n16-b1
 python -m benchmarks.search --n 64 --batch 1 --output artifacts/new/phase4/n64-b1
 python -m benchmarks.search --n 64 --batch 16 --output artifacts/new/phase4/n64-b16
-uv pip install --python .venv/bin/python -r requirements-bert.txt
-mkdir -p artifacts/bert
-curl -fL --proto '=https' --proto-redir '=https' -o artifacts/bert/model.safetensors \
-  https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/resolve/30b0a37ccaaa32f332884b96992754e246e48c5f/model.safetensors
 python -m benchmarks.bert --output artifacts/new/phase5/bert.csv
 for workload in n64-b1 n64-b16 bert; do
   python -m benchmarks.gather "$workload" --output artifacts/new/phase6
@@ -159,4 +185,4 @@ python -m benchmarks.stacked --output artifacts/new/phase13
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 
-The BERT loader verifies the [published SHA-256 digest](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/blob/main/model.safetensors) before opening the file. For the exact Python dependencies measured here, use NumPy 2.6.0, the version in requirements-ckks.txt and safetensors 0.8.0.
+</details>

@@ -1,0 +1,7 @@
+n,batch,boundary,candidates,measured,model,r,b,median_ms,best_r,best_b,best_ms,gap_pct
+16,1,free,31,31,rotations,2,4,73.03404,8,2,43.9001305,66.36406126400922
+16,1,free,31,31,ignore_conversion,8,2,43.9001305,8,2,43.9001305,0.0
+16,1,free,31,31,full,8,2,43.9001305,8,2,43.9001305,0.0
+16,1,fixed,31,31,rotations,1,8,118.9100905,1,8,118.9100905,0.0
+16,1,fixed,31,31,ignore_conversion,8,2,126.6475015,1,8,118.9100905,6.506942318742914
+16,1,fixed,31,31,full,1,8,118.9100905,1,8,118.9100905,0.0

@@ -1,0 +1,227 @@
+{
+  "original": {
+    "timed": 2870,
+    "warmups": 265,
+    "max_abs_error": 1.5067558312154006e-10,
+    "phase4_selections": {
+      "16-b1-free": [
+        8,
+        2
+      ],
+      "16-b1-fixed": [
+        16,
+        1
+      ],
+      "64-b1-free": [
+        32,
+        2
+      ],
+      "64-b1-fixed": [
+        64,
+        1
+      ],
+      "64-b16-free": [
+        4,
+        8
+      ],
+      "64-b16-fixed": [
+        1,
+        13
+      ]
+    },
+    "joint_selections": {
+      "n8-b4": {
+        "r": 4,
+        "b": 2,
+        "shifted": 1,
+        "gather_width": 2
+      },
+      "n16-b2": {
+        "r": 4,
+        "b": 4,
+        "shifted": 1,
+        "gather_width": 2
+      },
+      "n64-b2": {
+        "r": 16,
+        "b": 4,
+        "shifted": 1,
+        "gather_width": 4
+      },
+      "n64-b32": {
+        "r": 2,
+        "b": 8,
+        "shifted": 1,
+        "gather_width": 0
+      },
+      "bert": {
+        "r": 4,
+        "b": 8,
+        "shifted": 1,
+        "gather_width": 2
+      }
+    },
+    "joint_gaps_pct": {
+      "n8-b4": 0.0,
+      "n16-b2": 0.0,
+      "n64-b2": 1.281031971010238,
+      "n64-b32": 0.0,
+      "bert": 0.07733519138106715
+    },
+    "joint_measured": 120,
+    "median_absolute_prediction_error_pct": 8.566176807302256,
+    "underpredictions": 120,
+    "route_checks": 141,
+    "matched_depth": {
+      "n32-b32": {
+        "stacked_b": 8,
+        "stacked_ms": 99.360904,
+        "shifted_ms": 78.884365,
+        "speed_ratio": 1.259576647412957,
+        "shifted_wins": 15,
+        "paired_rounds": 15
+      },
+      "n64-b16": {
+        "stacked_b": 8,
+        "stacked_ms": 161.309719,
+        "shifted_ms": 126.790777,
+        "speed_ratio": 1.2722512064106997,
+        "shifted_wins": 15,
+        "paired_rounds": 15
+      },
+      "bert": {
+        "stacked_b": 16,
+        "stacked_ms": 286.180812,
+        "shifted_ms": 221.770654,
+        "speed_ratio": 1.2904358932900113,
+        "shifted_wins": 15,
+        "paired_rounds": 15
+      },
+      "n256-b4": {
+        "stacked_b": 26,
+        "stacked_ms": 531.152097,
+        "shifted_ms": 403.997226,
+        "speed_ratio": 1.3147419408270888,
+        "shifted_wins": 15,
+        "paired_rounds": 15
+      }
+    }
+  },
+  "replay": {
+    "timed": 2870,
+    "warmups": 265,
+    "max_abs_error": 1.5269918662852433e-10,
+    "phase4_selections": {
+      "16-b1-free": [
+        8,
+        2
+      ],
+      "16-b1-fixed": [
+        1,
+        8
+      ],
+      "64-b1-free": [
+        32,
+        2
+      ],
+      "64-b1-fixed": [
+        1,
+        13
+      ],
+      "64-b16-free": [
+        4,
+        8
+      ],
+      "64-b16-fixed": [
+        1,
+        13
+      ]
+    },
+    "joint_selections": {
+      "n8-b4": {
+        "r": 4,
+        "b": 2,
+        "shifted": 1,
+        "gather_width": 2
+      },
+      "n16-b2": {
+        "r": 4,
+        "b": 4,
+        "shifted": 1,
+        "gather_width": 2
+      },
+      "n64-b2": {
+        "r": 16,
+        "b": 4,
+        "shifted": 1,
+        "gather_width": 4
+      },
+      "n64-b32": {
+        "r": 2,
+        "b": 8,
+        "shifted": 1,
+        "gather_width": 0
+      },
+      "bert": {
+        "r": 4,
+        "b": 8,
+        "shifted": 1,
+        "gather_width": 2
+      }
+    },
+    "joint_gaps_pct": {
+      "n8-b4": 0.0,
+      "n16-b2": 0.0,
+      "n64-b2": 0.0,
+      "n64-b32": 0.0,
+      "bert": 0.0
+    },
+    "joint_measured": 120,
+    "median_absolute_prediction_error_pct": 11.205861232672266,
+    "underpredictions": 120,
+    "route_checks": 141,
+    "matched_depth": {
+      "n32-b32": {
+        "stacked_b": 8,
+        "stacked_ms": 98.056175,
+        "shifted_ms": 80.819646,
+        "speed_ratio": 1.2132715231145654,
+        "shifted_wins": 15,
+        "paired_rounds": 15
+      },
+      "n64-b16": {
+        "stacked_b": 8,
+        "stacked_ms": 166.283408,
+        "shifted_ms": 130.898271,
+        "speed_ratio": 1.2703254728246183,
+        "shifted_wins": 15,
+        "paired_rounds": 15
+      },
+      "bert": {
+        "stacked_b": 16,
+        "stacked_ms": 288.447055,
+        "shifted_ms": 223.504702,
+        "speed_ratio": 1.2905636991923328,
+        "shifted_wins": 15,
+        "paired_rounds": 15
+      },
+      "n256-b4": {
+        "stacked_b": 26,
+        "stacked_ms": 563.170298,
+        "shifted_ms": 430.194794,
+        "speed_ratio": 1.3091053305493976,
+        "shifted_wins": 15,
+        "paired_rounds": 15
+      }
+    }
+  },
+  "changed_picks": {
+    "phase4_selections": [
+      "16-b1-fixed",
+      "64-b1-fixed"
+    ],
+    "joint_selections": []
+  },
+  "phase13_contract_match": true,
+  "same_serialized_sizes": true
+}

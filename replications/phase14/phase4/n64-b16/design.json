@@ -1,0 +1,123 @@
+{
+  "costs": {
+    "rot0": 4.416604,
+    "rot1": 3.270332,
+    "rot2": 1.905944,
+    "mul0": 1.531863,
+    "mul1": 1.587802,
+    "add1": 0.109147,
+    "add2": 0.077172
+  },
+  "measured_cases": [
+    {
+      "r": 1,
+      "b": 8,
+      "share": true,
+      "fixed": false,
+      "gather_width": 0,
+      "shifted": false
+    },
+    {
+      "r": 1,
+      "b": 13,
+      "share": true,
+      "fixed": false,
+      "gather_width": 0,
+      "shifted": false
+    },
+    {
+      "r": 1,
+      "b": 16,
+      "share": true,
+      "fixed": false,
+      "gather_width": 0,
+      "shifted": false
+    },
+    {
+      "r": 2,
+      "b": 8,
+      "share": true,
+      "fixed": false,
+      "gather_width": 0,
+      "shifted": false
+    },
+    {
+      "r": 2,
+      "b": 8,
+      "share": true,
+      "fixed": true,
+      "gather_width": 0,
+      "shifted": false
+    },
+    {
+      "r": 4,
+      "b": 8,
+      "share": true,
+      "fixed": false,
+      "gather_width": 0,
+      "shifted": false
+    },
+    {
+      "r": 4,
+      "b": 8,
+      "share": true,
+      "fixed": true,
+      "gather_width": 0,
+      "shifted": false
+    }
+  ],
+  "selected": {
+    "free": {
+      "rotations": {
+        "r": 4,
+        "b": 8,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      },
+      "ignore_conversion": {
+        "r": 4,
+        "b": 8,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      },
+      "full": {
+        "r": 4,
+        "b": 8,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    },
+    "fixed": {
+      "rotations": {
+        "r": 1,
+        "b": 13,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      },
+      "ignore_conversion": {
+        "r": 4,
+        "b": 8,
+        "share": true,
+        "fixed": true,
+        "gather_width": 0,
+        "shifted": false
+      },
+      "full": {
+        "r": 1,
+        "b": 13,
+        "share": true,
+        "fixed": false,
+        "gather_width": 0,
+        "shifted": false
+      }
+    }
+  }
+}

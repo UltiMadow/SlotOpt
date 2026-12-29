@@ -64,7 +64,7 @@ def controls(w, layout):
         yield name, replace(graph, ops=tuple(ops)), kind == "mask"
 
 
-def probes():
+def probes(*, encrypted=True):
     layout = Layout(4, 2, 8)
     w = np.arange(1, 49).reshape(3, 4, 4)
     rng = np.random.default_rng(7)
@@ -83,16 +83,30 @@ def probes():
             raise AssertionError("counterexample did not replay")
         data[name] = dict(ones_match=matches(examples[0]), random_match=matches(examples[1]),
                           witness=asdict(witness) if witness else None)
-        if name == "blocked_unmasked":
+        if name == "blocked_unmasked" and encrypted:
             client = Client(8)
-            encrypted = client.prepare(graph)
+            run_ckks = client.prepare(graph)
             x = witness.input(layout)
-            values = encrypted(client.encrypt(pack(x)))
+            values = run_ckks(client.encrypt(pack(x)))
             observed = np.stack([client.decode(y) for y in values])
             np.testing.assert_allclose(observed, run(pack(x)), atol=1e-6, rtol=0)
             data[name]["encrypted_replay"] = dict(input=pack(x).tolist(),
                 expected_Q=reference(x)[0].tolist(), actual_Q=observed[0].tolist())
     return data
+
+
+def audit_probes(path):
+    """Recompute exact controls without creating any new encryption keys."""
+    data = json.loads(path.read_text())
+    replay = data["blocked_unmasked"].pop("encrypted_replay")
+    if data != probes(encrypted=False):
+        raise ValueError("negative controls or witnesses changed")
+    # Token zero has a unit coordinate. Token one has only zeros.
+    if replay["input"] != [1, 0, 0, 0, 0, 0, 0, 0] or replay["expected_Q"] != [1, 5, 9, 13, 0, 0, 0, 0]:
+        raise ValueError("unexpected witness input or reference")
+    got = np.asarray(replay["actual_Q"])
+    if got.shape != (8,) or not np.allclose(got, [1, 0, 0, 0, 0, 5, 9, 13], atol=1e-6, rtol=0):
+        raise ValueError("incorrect encrypted witness replay")
 
 
 if __name__ == "__main__":

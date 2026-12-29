@@ -21,6 +21,7 @@ from benchmarks.routes import audit_routes
 from benchmarks.search import design
 from benchmarks.storage import TILE_SCHEDULES
 from benchmarks.tiles import tile_plans
+from benchmarks.verify import audit_probes
 from slotopt.schedule import Case, estimate
 
 
@@ -442,6 +443,8 @@ def audit(root, output):
         all_rows.extend(dict(workload=workload, **row) for row in table.values())
     pilot = audit_file(root / "phase2/pilot.csv", PILOT)
     append("pilot", pilot)
+    if (root / "phase3").exists():
+        audit_probes(root / "phase3/verification.json")
     for name in ("n16-b1", "n64-b1", "n64-b16"):
         append(name, audit_search(root / "phase4" / name))
     meta = json.loads((root / "phase5/bert.json").read_text())

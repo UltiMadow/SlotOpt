@@ -14,7 +14,7 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 | Side-by-side QKV, faster of two widths | 286.18 | 24 | 2 |
 | Grouped shifted tiles | **221.77** | **14** | 2 |
 
-These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention. All implementations are local. See [prior work and baseline definitions](docs/phases/13.md), [key sizes](docs/phases/08.md) and the [client packing experiment](docs/phases/05.md).
+The [clean rerun on the same CPU](docs/phases/14.md) measured 288.45 ms versus 223.50 ms, again 1.29×. These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention. All implementations are local. See [prior work and baseline definitions](docs/phases/13.md), [key sizes](docs/phases/08.md) and the [client packing experiment](docs/phases/05.md).
 
 **When do the copies fit?** In a [held-out capacity study](docs/phases/10.md) at width 256, four tokens allowed four copies and a 3.49× speedup. Eight tokens allowed two copies and a 1.90× speedup. Sixteen tokens filled the 4,096 slots, leaving room for one copy only.
 
@@ -82,3 +82,13 @@ The initial scope covers a single client, an honest-but-curious evaluator, publi
 - `python -m benchmarks.routes` also checks the concrete weight substitutions for the phase 10 and 11 schedules. Follow the [checkpoint setup](docs/report.md#reproduction) first.
 
 These checks cover ideal slot arithmetic. The CKKS benchmarks measure numerical error independently.
+
+## 5. Reproduce the evidence
+
+After base setup, compare the published measurements with a [second run from a clean checkout](docs/phases/14.md). This reads local CSVs and manifests. It requires neither the BERT checkpoint nor a long timing run.
+
+```bash
+.venv/bin/python -m benchmarks.compare --output artifacts/comparison.json
+```
+
+To repeat all the experiments with fresh keys, install the optional dependencies and fetch the pinned public checkpoint as shown in [Reproduction](docs/report.md#reproduction). Then run `.venv/bin/python -m benchmarks.reproduce --output artifacts/new`. Choose a fresh output path each time.
