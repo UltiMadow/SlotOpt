@@ -4,7 +4,7 @@
 
 SlotOpt studies linear maps with encrypted inputs and plaintext weights. The first experiment compares three ways to compute a matrix–vector product using packed slots. The next step is to measure which schedules save time on actual ciphertexts and check that layout changes preserve the intended linear map.
 
-**Status** — The slot IR supports plaintext and OpenFHE execution. The first milestone checks a four-slot encrypted dot product and a 64 × 64 diagonal transform. Run `OMP_NUM_THREADS=1 .venv/bin/python -m unittest discover -v` from the repository root after setup.
+**Status** — The slot IR supports plaintext and OpenFHE execution. See the [paired QKV experiment](docs/phases/02.md) for replication and rotation-sharing results. Run `OMP_NUM_THREADS=1 .venv/bin/python -m unittest discover -v` from the repository root after setup.
 
 ## 1. Compare integer layouts
 

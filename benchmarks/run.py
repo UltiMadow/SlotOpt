@@ -1,0 +1,114 @@
+"""Reproducible paired CKKS projection measurements. Run as a module."""
+
+import argparse
+import csv
+from dataclasses import dataclass
+from importlib.metadata import version
+import json
+import os
+from pathlib import Path
+import platform
+import random
+import time
+
+import numpy as np
+
+from slotopt.ckks import Client
+from slotopt.compiler import Layout, compile_projections
+
+
+@dataclass(frozen=True)
+class Case:
+    r: int
+    b: int
+    share: bool = True
+    fixed: bool = False
+
+
+PILOT = (Case(1, 8, False), Case(1, 8), Case(1, 13), Case(1, 16),
+         Case(8, 8), Case(16, 4), Case(32, 2), Case(64, 1))
+
+
+def compile_case(w, layout, case):
+    return compile_projections(w, layout, case.b, share=case.share)
+
+
+def metadata(client, seed, repeats):
+    return dict(openfhe=version("openfhe"), numpy=np.__version__,
+                python=platform.python_version(), system=platform.system(),
+                machine=platform.machine(), ring_dimension=client.cc.GetRingDimension(),
+                logical_slots=client.width, depth=client.depth, scale_mod_size=50,
+                omp_threads=os.getenv("OMP_NUM_THREADS", "default"),
+                blas_threads=os.getenv("OPENBLAS_NUM_THREADS", "default"),
+                seed=seed, warmup=1, repeats=repeats, security="OpenFHE default",
+                timing="online evaluation only, wall ms, randomized order per round",
+                key_scope="union of the offsets in this run")
+
+
+def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=10,
+            compiler=compile_case):
+    """Pair plans by workload, sharing a fresh encryption per distinct input layout."""
+    if repeats < 1 or not cases or len(set(cases)) != len(cases):
+        raise ValueError("expected positive repeats and distinct cases")
+    dest = Path(dest)
+    dest.parent.mkdir(exist_ok=True, parents=True)
+    rng, order = np.random.default_rng(seed), random.Random(seed)
+    w = rng.uniform(-1, 1, (3, n, n))
+    client = Client(slots, depth)
+    plans, layouts, info = {}, {}, {}
+    for case in cases:
+        layout = Layout(n, batch, slots, case.r)
+        graph = compiler(w, layout, case)
+        plans[case] = client.prepare(graph)
+        layouts[case] = Layout(n, batch, slots) if case.fixed else layout
+        stats = graph.counts()
+        info[case] = dict(n=n, batch=batch, slots=slots, depth=depth, seed=seed,
+                          r=case.r, b=case.b, share=int(case.share), fixed=int(case.fixed),
+                          rotations=stats.rotations, offsets=len(stats.offsets),
+                          products=stats.products, masks=stats.masks, additions=stats.additions,
+                          peak_live=stats.peak_live)
+    details = metadata(client, seed, repeats)
+    details["offsets_union"] = sorted(client.offsets)
+    dest.with_suffix(".json").write_text(json.dumps(details, indent=2) + "\n")
+    samples = {case: [] for case in cases}
+    with dest.open("w", newline="") as stream:
+        writer = None
+        for iteration in range(-1, repeats):
+            x = rng.uniform(-1, 1, (n, batch))
+            ref = Layout(n, batch, slots).expected(w @ x)
+            encrypted = {l: client.encrypt(l.pack(x)) for l in dict.fromkeys(layouts.values())}
+            queue = list(cases)
+            order.shuffle(queue)
+            for position, case in enumerate(queue):
+                run, ct = plans[case], encrypted[layouts[case]]
+                start = time.perf_counter_ns()
+                outputs = run(ct)
+                elapsed = (time.perf_counter_ns() - start) / 1e6
+                actual = np.array([client.decode(y) for y in outputs])
+                if actual.shape != ref.shape:
+                    raise ValueError("invalid output shape")
+                error = np.max(np.abs(actual - ref))
+                if not error < 1e-6:
+                    raise ArithmeticError(f"{case}, round {iteration}, max abs error {error}")
+                row = dict(**info[case], iteration=iteration, position=position,
+                           online_ms=elapsed, max_abs_error=float(error),
+                           output_level=outputs[0].GetLevel())
+                if writer is None:
+                    writer = csv.DictWriter(stream, fieldnames=row, lineterminator="\n")
+                    writer.writeheader()
+                writer.writerow(row)
+                if iteration >= 0:
+                    samples[case].append(elapsed)
+                del outputs
+            stream.flush()
+    for case, values in samples.items():
+        print(case, "Q1 / median / Q3 (ms)", np.round(np.percentile(values, [25, 50, 75]), 3))
+    return samples
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", default="artifacts/pilot.csv")
+    parser.add_argument("--repeats", type=int, default=10)
+    args = parser.parse_args()
+    measure(args.output, PILOT, repeats=args.repeats)
