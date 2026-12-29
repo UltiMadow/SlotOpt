@@ -1,0 +1,97 @@
+# When does replication help encrypted QKV?
+
+**Technical report · SlotOpt · CPU, single thread**
+
+A client can use spare CKKS slots to send several copies of each input feature. This reduces the number of encrypted products required to project the same hidden states into Q, K and V. If an earlier layer supplies a fixed layout, the evaluator must account for the cost of creating those copies. In our eight-position BERT example, the same replicated projection took **244.7 ms** with client packing and **968.4 ms** with a direct encrypted gather. Shared, unreplicated BSGS took **781.6 ms**. This result motivates comparing layout conversions as well as projection algorithms.
+
+![Median online latency and interquartile range](../results/report/bert.svg)
+
+## Scope and method
+
+We evaluate three dense linear maps of a single encrypted input. A client retains the secret key. The evaluator follows the circuit using plaintext weights and evaluation keys. The input has n features and B tokens. All candidates return three ciphertexts in the same repeated, token-interleaved output order. One-stage and two-stage schedules may leave different modulus levels. A downstream layer may need to align them.
+
+Each program is a directed acyclic graph with an input, rotations, products by plaintext vectors (including masks), and additions. OpenFHE and NumPy share the graph. An execution schedule releases a register after its last consumer. Static peak liveness counts registers and excludes library buffers. Rotation CSE merges only nodes with the same source register and offset. Offline encoding is separate from the timed call.
+
+### Layout and correctness
+
+Let S be the logical slot count, r a power of two dividing n, and nBr a divisor of S. At slot t, set j = floor(t/B) and token l = t mod B. Pack X[floor(j/r) mod n, l] and target output (WX)[j mod n, l]. For each k in [0, n/r), use:
+
+- a left rotation of the input by kBr slots,
+- a plaintext coefficient W[j mod n, (floor(j/r) + k) mod n],
+- and summation across the k terms.
+
+Before grouping, each slot accumulates a contiguous segment of n/r columns cyclically. Moving by nB slots preserves the output row and token and advances the input column by n/r. The r such segments partition all n columns. Successive rotate-and-add operations at offsets nB, 2nB, … complete the sum. The result repeats the full output block. At r=1 this is diagonal evaluation. At r=n it is column packing.
+
+For baby width b, replace a rotation k=s+i with a shared small rotation i and an outer rotation s of the group sum, in units of Br. Pre-rotate the group's plaintexts by −sBr. With m projections, q=n/r and g=ceil(q/b), the shared schedule uses
+
+$$
+R=(b-1)+m(g-1+\log_2 r),\qquad P=mq.
+$$
+
+Independent projections pay m(b−1) for the small steps. Counts assume direct rotation keys. In the fixed-input experiment we add a masked gather before the projection. Each destination j selects one rotated copy of the input, at offset B times ((floor(j/r)−j) mod n). One mask selects all destinations using the same offset. This particular implementation adds n mask products and n−1 rotations for the tested powers of two with r>1. These costs are not a lower bound.
+
+### Experimental protocol
+
+- CPU identified by WSL as Intel Core Ultra 9 285H. Ubuntu x86-64, CPython 3.12.3, NumPy 2.6.0 and OpenFHE 1.6.2.0.24.4. OpenMP and OpenBLAS each used one thread. Ring dimension 16,384, logical slots 4,096, scaling modulus size 50, default OpenFHE security settings. Read the JSON for each run.
+- Each workload uses one warmup and ten recorded rounds per schedule. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round. The BERT fixture is fixed and re-encrypted each round.
+- Online wall time covers Python orchestration and homomorphic computation including any specified conversion. Offline weight encoding, client packing, encryption, key generation, decryption, validation and communication are excluded. A process uses the union of rotation keys for its cases. Offset counts describe requirements, not measured key bytes.
+- Every output slot, including padding by periodic copies, is compared with NumPy. Across **800 recorded** and **80 warmup** evaluations in phases 2, 4 and 5, the largest absolute error was below **7.8 × 10⁻¹¹**. This is an observation on the test inputs, not a worst-case error guarantee.
+- Timings use medians and interquartile ranges. We make no significance claim for close medians. The original exploratory timings outside the repository are excluded.
+
+## Results
+
+### 1. Sharing versus changing the layout
+
+[Depth-one pilot](phases/02.md) · n=64, B=1. At b=8, rotation sharing removed 14 of 42 rotations and reduced median latency from 344.34 to 298.27 ms. Searching b among 8, 13 and 16 had a smaller effect. The 15-rotation r=16 case took 47.54 ms. The 18-rotation r=64 case required only three weight products, down from twelve, and took 36.12 ms. Minimizing rotations alone missed this tradeoff.
+
+### 2. Testing the scheduling model
+
+[Depth-two policy study](phases/04.md) · The estimator times rotations, products and additions separately at the relevant product depths. Each primitive cost is the median of 25 measured calls after warmup. We freeze selections before timing full plans. The calibrated model selected the lowest measured median in five of six comparisons. At n=64, B=1, fixed input, it missed by 1.30%. Ignoring layout conversion produced a 21.59% gap at n=64, B=16, fixed input.
+
+Only the two n=16 comparisons cover every shared schedule in our restricted template. The n=64 comparisons use predeclared shortlists of 9/127 or 5/112 schedules per boundary, including model picks. The minimum in a shortlist does not establish a global optimum. The model has no explicit cache or key-traffic term. Calibration and evaluation use the same CPU.
+
+### 3. What the checker establishes
+
+[Exact checker and negative controls](phases/03.md) · Propagating integer or rational input coefficients checks every logical column for the given weights. Two valid layouts passed. All five deliberate mistakes produced concrete witnesses. A seeded random input also exposed all five on this fixture. All-ones missed a reversed rotation and cross-token mixing. One failing unit input was replayed under CKKS. The proof covers ideal rational linear maps. We do not claim a symbolic proof for floating-point model weights.
+
+### 4. Held-out pretrained weights
+
+The [Google two-layer uncased BERT checkpoint](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/tree/30b0a37ccaaa32f332884b96992754e246e48c5f) provides the embedding tables, layer-normalization parameters and first-layer Q/K/V matrices. We form eight embedded positions from fixed example token IDs in segment zero, use float64 layer normalization with epsilon 1e-12 and disable dropout. We omit the three output biases, attention, and subsequent layers. This measures the linear components only. The model license is marked Apache-2.0 on the [model page](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2). Neither weights nor activations are included in Git.
+
+| Strategy | Rotations | Weight / mask products | Output level | Median ms | Q1–Q3 ms |
+|---|---:|---:|---:|---:|---:|
+| Independent b=11 | 63 | 384 / 0 | 1 | 862.32 | 850.36–865.78 |
+| Shared b=11 | 43 | 384 / 0 | 1 | 781.59 | 775.27–786.92 |
+| Client packs r=4, b=8 | 22 | 96 / 0 | 1 | 244.65 | 238.28–246.77 |
+| Server gathers r=4, b=8 | 149 | 96 / 128 | 2 | 968.44 | 965.33–970.03 |
+
+With this fixed example, sharing saved 9.4% of median projection time at b=11. Changing the client layout and projection schedule together gave a 3.19× ratio relative to shared b=11. Charging direct conversion to the server made the replicated path 23.9% slower than shared b=11. These ratios cannot be extrapolated to a full model or online service. A grouped gather is a natural next control.
+
+## Related work and limitations
+
+The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and existing [multi-matrix baby-step reuse](https://arxiv.org/html/2604.00546v1). [Rotom](https://www.usenix.org/conference/usenixsecurity26/presentation/chen-edward) addresses more general layout search. We implemented local baselines with the same [OpenFHE](https://github.com/openfheorg/openfhe-python) backend. These measurements do not compare against optimized external compilers or establish novelty. We use a single ciphertext per input and individual direct rotations. Hoisted evaluation, multi-ciphertext layouts, physical memory and network transfer have not been benchmarked.
+
+## Reproduction
+
+After [environment setup](../README.md), run these commands at the repository root. They use a separate output tree. The reported digests, token IDs, run order and measurements can be found in [the fixtures and raw data](../results). Each experiment creates fresh keys. Rerun the audit on the checked-in results to regenerate the checked-in figure and summary without downloading model weights.
+
+```bash
+source .venv/bin/activate
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python -m unittest discover -v
+python -m benchmarks.audit --output artifacts/report
+
+python -m benchmarks.run --output artifacts/new/phase2/pilot.csv
+python -m benchmarks.verify --output artifacts/new/phase3/verification.json
+python -m benchmarks.search --n 16 --batch 1 --output artifacts/new/phase4/n16-b1
+python -m benchmarks.search --n 64 --batch 1 --output artifacts/new/phase4/n64-b1
+python -m benchmarks.search --n 64 --batch 16 --output artifacts/new/phase4/n64-b16
+uv pip install --python .venv/bin/python -r requirements-bert.txt
+mkdir -p artifacts/bert
+curl -fL --proto '=https' --proto-redir '=https' -o artifacts/bert/model.safetensors \
+  https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/resolve/30b0a37ccaaa32f332884b96992754e246e48c5f/model.safetensors
+python -m benchmarks.bert --output artifacts/new/phase5/bert.csv
+python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
+```
+
+The BERT loader verifies the [published SHA-256 digest](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/blob/main/model.safetensors) before opening the file. For the exact Python dependencies measured here, use NumPy 2.6.0, the version in requirements-ckks.txt and safetensors 0.8.0.

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" role="img">
+<title>Online latency for three encrypted BERT projections, eight tokens</title>
+<rect width="920" height="340" rx="12" fill="#f8fafc"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#192e43">
+<text x="24" y="34" font-size="21" font-weight="bold">BERT QKV · online latency</text>
+<text x="24" y="58" font-size="14">128 features, 8 tokens, one CPU thread · median of 10 runs, whiskers show the middle 50%</text>
+<path d="M265.0 84V282" stroke="#d8e1eb"/>
+<text x="265.0" y="303" font-size="13" text-anchor="middle">0</text>
+<path d="M397.5 84V282" stroke="#d8e1eb"/>
+<text x="397.5" y="303" font-size="13" text-anchor="middle">250</text>
+<path d="M530.0 84V282" stroke="#d8e1eb"/>
+<text x="530.0" y="303" font-size="13" text-anchor="middle">500</text>
+<path d="M662.5 84V282" stroke="#d8e1eb"/>
+<text x="662.5" y="303" font-size="13" text-anchor="middle">750</text>
+<path d="M795.0 84V282" stroke="#d8e1eb"/>
+<text x="795.0" y="303" font-size="13" text-anchor="middle">1000</text>
+<text x="24" y="111" font-size="16">Independent BSGS</text>
+<rect x="265" y="94" width="457.030643835" height="24" fill="#73869c"/>
+<path d="M715.6918156125 106H723.8639620649999 M715.6918156125 99v14 M723.8639620649999 99v14" stroke="#0b1c27" stroke-width="2"/>
+<text x="898" y="111" text-anchor="end" font-size="16">862.3 ms</text>
+<text x="24" y="161" font-size="16">Shared BSGS</text>
+<rect x="265" y="144" width="414.243677585" height="24" fill="#3a628c"/>
+<path d="M675.8950441725 156H682.0680686525 M675.8950441725 149v14 M682.0680686525 149v14" stroke="#0b1c27" stroke-width="2"/>
+<text x="898" y="161" text-anchor="end" font-size="16">781.6 ms</text>
+<text x="24" y="211" font-size="16">Client packs replicas</text>
+<rect x="265" y="194" width="129.666097155" height="24" fill="#007865"/>
+<path d="M391.29054491 206H395.786376175 M391.29054491 199v14 M395.786376175 199v14" stroke="#0b1c27" stroke-width="2"/>
+<text x="898" y="211" text-anchor="end" font-size="16">244.7 ms</text>
+<text x="24" y="261" font-size="16">Server creates replicas</text>
+<rect x="265" y="244" width="513.2716394150001" height="24" fill="#aa4e25"/>
+<path d="M776.623636215 256H779.11346995 M776.623636215 249v14 M779.11346995 249v14" stroke="#0b1c27" stroke-width="2"/>
+<text x="898" y="261" text-anchor="end" font-size="16">968.4 ms</text>
+<text x="24" y="326" font-size="13">First-layer linear maps only. Client preparation, network and decryption excluded.</text></g></svg>

@@ -1,0 +1,167 @@
+"""Validate raw timing records and regenerate summary and plot without a secret key."""
+
+import argparse
+import csv
+import json
+import math
+from pathlib import Path
+from statistics import median
+
+import numpy as np
+
+from benchmarks.bert import DIGEST, PLANS
+from benchmarks.run import PILOT
+from benchmarks.search import design
+from slotopt.schedule import Case, estimate
+
+
+def check(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def records(path):
+    with path.open(newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def audit_file(path, expected_cases):
+    meta = json.loads(path.with_suffix(".json").read_text())
+    repeats = meta["repeats"]
+    samples = {p: [] for p in expected_cases}
+    seen = set()
+    position = set()
+    details = {}
+    shifts = set()
+    errors = {}
+    levels = {}
+    n_batch = None
+    for row in records(path):
+        n, batch, slots = (int(row[k]) for k in ("n", "batch", "slots"))
+        if n_batch is None:
+            n_batch = (n, batch)
+        check((n, batch) == n_batch, "mixed shape")
+        check(slots == meta["logical_slots"] and int(row["depth"]) == meta["depth"]
+              and int(row["seed"]) == meta["seed"], "configuration mismatch")
+        case = Case(int(row["r"]), int(row["b"]), bool(int(row["share"])), bool(int(row["fixed"])))
+        check(case in samples, "unexpected schedule")
+        stat = estimate(n, batch, slots, case)
+        shifts.update(stat.offsets)
+        counts = dict(rotations=stat.rotations, offsets=len(stat.offsets), products=stat.products,
+                      masks=stat.masks, additions=stat.additions + max(0, stat.masks-1))
+        check(all(int(row[k]) == v for k, v in counts.items()), "operation count mismatch")
+        i, pos = int(row["iteration"]), int(row["position"])
+        check(-1 <= i < repeats and 0 <= pos < len(samples), "invalid round or position")
+        check((i, case) not in seen and (i, pos) not in position, "duplicate observation")
+        seen.add((i, case))
+        position.add((i, pos))
+        error, ms = float(row["max_abs_error"]), float(row["online_ms"])
+        check(0 <= error < 1e-6 and 0 < ms < math.inf, "invalid error or timing")
+        details[case] = counts
+        errors[case] = max(errors.get(case, 0), error)
+        levels.setdefault(case, set()).add(int(row["output_level"]))
+        if i >= 0:
+            samples[case].append(ms)
+    check(len(seen) == len(samples)*(repeats+1), "missing measurement")
+    check(sorted(shifts) == meta["offsets_union"], "wrong key union")
+    summary = {}
+    for p, times in samples.items():
+        check(len(levels[p]) == 1, "inconsistent level")
+        q1, mid, q3 = np.percentile(times, [25, 50, 75])
+        summary[p] = dict(n=n, batch=batch, depth=meta["depth"], r=p.r, b=p.b,
+                          share=int(p.share), fixed=int(p.fixed), **details[p],
+                          output_level=next(iter(levels[p])), repeats=repeats,
+                          q1_ms=q1, median_ms=mid, q3_ms=q3, max_abs_error=errors[p])
+    return summary
+
+
+def audit_search(directory):
+    specs = json.loads((directory / "design.json").read_text())
+    meta = json.loads((directory / "timings.json").read_text())
+    costs = specs["costs"]
+    records_cal = records(directory / "calibration.csv")
+    for op, value in costs.items():
+        measurements = [float(row["ms"]) for row in records_cal
+                        if row["op"] == op and int(row["iteration"]) >= 0]
+        check(len(measurements) == 25 and median(measurements) == value, "invalid calibration")
+    measured = [Case(**d) for d in specs["measured_cases"]]
+    result = audit_file(directory / "timings.csv", measured)
+    first = next(iter(result.values()))
+    n, batch = first["n"], first["batch"]
+    all_plans, pools, picks = design(n, batch, meta["logical_slots"], costs, n <= 16)
+    check(set(measured) == pools["free"] | pools["fixed"], "wrong measured pool")
+    selected = records(directory / "selection.csv")
+    check(len(selected) == 6 and len({(r["boundary"],r["model"]) for r in selected}) == 6,
+          "incomplete model comparisons")
+    for row in selected:
+        mode, model = row["boundary"], row["model"]
+        check(int(row["candidates"]) == len(all_plans[mode]) and
+              int(row["measured"]) == len(pools[mode]), "incorrect pool size")
+        chosen = picks[mode][model]
+        check(Case(**specs["selected"][mode][model]) == chosen, "selection changed")
+        check((chosen.r, chosen.b) == (int(row["r"]), int(row["b"])), "schedule mismatch")
+        best = min(sorted(pools[mode]), key=lambda p: result[p]["median_ms"])
+        check((best.r, best.b) == (int(row["best_r"]), int(row["best_b"])), "winner mismatch")
+        a, b = result[chosen]["median_ms"], result[best]["median_ms"]
+        check(abs(a-float(row["median_ms"])) < 1e-8 and abs(b-float(row["best_ms"])) < 1e-8
+              and abs(100*(a/b-1)-float(row["gap_pct"])) < 1e-8, "invalid gap")
+    return result
+
+
+def plot_bert(summary):
+    """Horizontal bars and IQR whiskers, in milliseconds."""
+    ceiling = 250 * math.ceil(max(v["q3_ms"] for v in summary.values()) / 250)
+    left, span = 265, 530
+    def x(value):
+        return left + span * value/ceiling
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" role="img">',
+           '<title>Online latency for three encrypted BERT projections, eight tokens</title>',
+           '<rect width="920" height="340" rx="12" fill="#f8fafc"/>',
+           '<g font-family="Helvetica,Arial,sans-serif" fill="#192e43">',
+           '<text x="24" y="34" font-size="21" font-weight="bold">BERT QKV · online latency</text>',
+           '<text x="24" y="58" font-size="14">128 features, 8 tokens, one CPU thread · median of 10 runs, whiskers show the middle 50%</text>']
+    for i in range(5):
+        value = ceiling*i/4
+        svg.extend([f'<path d="M{x(value)} 84V282" stroke="#d8e1eb"/>',
+                    f'<text x="{x(value)}" y="303" font-size="13" text-anchor="middle">{value:g}</text>'])
+    labels = ["Independent BSGS", "Shared BSGS", "Client packs replicas", "Server creates replicas"]
+    for i, (plan, name) in enumerate(zip(PLANS, labels, strict=True)):
+        v = summary[plan]
+        lo, mid, hi = [x(v[k]) for k in ("q1_ms", "median_ms", "q3_ms")]
+        y = 106 + 50*i
+        color = ("#73869c", "#3a628c", "#007865", "#aa4e25")[i]
+        svg.extend([f'<text x="24" y="{y+5}" font-size="16">{name}</text>',
+                    f'<rect x="{left}" y="{y-12}" width="{mid-left}" height="24" fill="{color}"/>',
+                    f'<path d="M{lo} {y}H{hi} M{lo} {y-7}v14 M{hi} {y-7}v14" stroke="#0b1c27" stroke-width="2"/>',
+                    f'<text x="898" y="{y+5}" text-anchor="end" font-size="16">{v["median_ms"]:.1f} ms</text>'])
+    svg.append('<text x="24" y="326" font-size="13">First-layer linear maps only. Client preparation, network and decryption excluded.</text></g></svg>')
+    return "\n".join(svg) + "\n"
+
+
+def audit(root, output):
+    all_rows = []
+    def append(workload, table):
+        all_rows.extend(dict(workload=workload, **row) for row in table.values())
+    append("pilot", audit_file(root / "phase2/pilot.csv", PILOT))
+    for name in ("n16-b1", "n64-b1", "n64-b16"):
+        append(name, audit_search(root / "phase4" / name))
+    meta = json.loads((root / "phase5/bert.json").read_text())
+    check(meta["source"]["sha256"] == DIGEST, "unexpected BERT checkpoint")
+    bert = audit_file(root / "phase5/bert.csv", PLANS)
+    append("bert", bert)
+    output.mkdir(parents=True, exist_ok=True)
+    with (output / "summary.csv").open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=all_rows[0].keys(), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(all_rows)
+    (output / "bert.svg").write_text(plot_bert(bert), encoding="utf-8")
+    print(f"{len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
+    print("Maximum error including warmups", max(r["max_abs_error"] for r in all_rows))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=Path("results"))
+    parser.add_argument("--output", type=Path, default=Path("artifacts/report"))
+    args = parser.parse_args()
+    audit(args.root, args.output)

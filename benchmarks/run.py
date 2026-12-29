@@ -34,14 +34,19 @@ def metadata(client, seed, repeats):
 
 
 def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=10,
-            compiler=compile_case):
+            compiler=compile_case, fixture=None):
     """Pair plans by workload, sharing a fresh encryption per distinct input layout."""
     if repeats < 1 or not cases or len(set(cases)) != len(cases):
         raise ValueError("expected positive repeats and distinct cases")
     dest = Path(dest)
     dest.parent.mkdir(exist_ok=True, parents=True)
     rng, order = np.random.default_rng(seed), random.Random(seed)
-    w = rng.uniform(-1, 1, (3, n, n))
+    if fixture is None:
+        w = rng.uniform(-1, 1, (3, n, n))
+    else:
+        w, features, provenance = fixture
+        if w.shape != (3, n, n) or features.shape != (n, batch):
+            raise ValueError("incompatible weight or activation fixture")
     client = Client(slots, depth)
     plans, layouts, info = {}, {}, {}
     for case in cases:
@@ -56,13 +61,14 @@ def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=
                           products=stats.products, masks=stats.masks, additions=stats.additions,
                           peak_live=stats.peak_live)
     details = metadata(client, seed, repeats)
+    details["source"] = provenance if fixture is not None else "synthetic uniform [-1, 1]"
     details["offsets_union"] = sorted(client.offsets)
     dest.with_suffix(".json").write_text(json.dumps(details, indent=2) + "\n")
     samples = {case: [] for case in cases}
     with dest.open("w", newline="") as stream:
         writer = None
         for iteration in range(-1, repeats):
-            x = rng.uniform(-1, 1, (n, batch))
+            x = features if fixture is not None else rng.uniform(-1, 1, (n, batch))
             ref = Layout(n, batch, slots).expected(w @ x)
             encrypted = {l: client.encrypt(l.pack(x)) for l in dict.fromkeys(layouts.values())}
             queue = list(cases)

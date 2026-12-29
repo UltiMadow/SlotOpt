@@ -2,9 +2,13 @@
 
 **How should a CKKS implementation pack inputs and reuse rotations across the Q, K and V projections of a Transformer?**
 
-SlotOpt studies linear maps with encrypted inputs and plaintext weights. The first experiment compares three ways to compute a matrix–vector product using packed slots. The next step is to measure which schedules save time on actual ciphertexts and check that layout changes preserve the intended linear map.
+SlotOpt compiles linear maps with encrypted inputs and plaintext weights into rotations, products and additions. Run the same graph on NumPy or OpenFHE, verify fixed rational instances exactly, and compare CPU timings under different input layouts.
 
-**Status** — The slot IR supports plaintext and OpenFHE execution. See the [paired QKV experiment](docs/phases/02.md) for replication and rotation-sharing results. Run `OMP_NUM_THREADS=1 .venv/bin/python -m unittest discover -v` from the repository root after setup.
+**[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
+
+![BERT QKV online latency with client packing or direct server gather](results/report/bert.svg)
+
+On eight positions from a public 128-wide BERT checkpoint, sharing rotations saved 9.4% of median evaluation time. Client packing gave a further 3.19× speedup. Direct server conversion erased that gain. These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention.
 
 ## 1. Compare integer layouts
 
@@ -31,6 +35,7 @@ The [OpenFHE wheel](https://pypi.org/project/openfhe/1.6.2.0.24.4/) used here wa
 ```bash
 uv venv --python /usr/bin/python3.12 .venv
 uv pip install --python .venv/bin/python -r requirements-ckks.txt
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -m unittest discover -v
 ```
 
 With that environment in place, run either example input.
