@@ -31,6 +31,7 @@ def commands(root, model):
     yield job("joint", "phase11", *checkpoint)
     yield job("routes", "phase12/routes.csv", "--root", str(root), *checkpoint)
     yield job("stacked", "phase13", *checkpoint)
+    yield job("routes", "phase15/routes.csv", "--controls", *checkpoint)
     yield job("audit", "report", "--root", str(root))
 
 

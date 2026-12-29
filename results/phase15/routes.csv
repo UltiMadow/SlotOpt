@@ -1,0 +1,17 @@
+phase,workload,plan_id,n,batch,source,r,b,share,fixed,gather_width,shifted,stacked,slots,projections,terms,weight_entries,substitutions_checked
+13,n32-b32,0,32,32,uniform-seed-733,1,8,True,False,0,False,False,4096,3,393216,393216,True
+13,n32-b32,1,32,32,uniform-seed-733,4,4,True,True,2,True,False,4096,3,393216,98304,True
+13,n32-b32,2,32,32,uniform-seed-733,1,4,True,False,0,False,True,4096,3,393216,131072,True
+13,n32-b32,3,32,32,uniform-seed-733,1,8,True,False,0,False,True,4096,3,393216,131072,True
+13,n64-b16,0,64,16,uniform-seed-733,1,13,True,False,0,False,False,4096,3,786432,786432,True
+13,n64-b16,1,64,16,uniform-seed-733,4,8,True,True,2,True,False,4096,3,786432,196608,True
+13,n64-b16,2,64,16,uniform-seed-733,1,8,True,False,0,False,True,4096,3,786432,262144,True
+13,n64-b16,3,64,16,uniform-seed-733,1,13,True,False,0,False,True,4096,3,786432,262144,True
+13,bert,0,128,8,7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414,1,22,True,False,0,False,False,4096,3,1572864,1572864,True
+13,bert,1,128,8,7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414,4,8,True,True,2,True,False,4096,3,1572864,393216,True
+13,bert,2,128,8,7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414,1,11,True,False,0,False,True,4096,3,1572864,524288,True
+13,bert,3,128,8,7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414,1,16,True,False,0,False,True,4096,3,1572864,524288,True
+13,n256-b4,0,256,4,uniform-seed-733,1,26,True,False,0,False,False,4096,3,3145728,3145728,True
+13,n256-b4,1,256,4,uniform-seed-733,4,13,True,True,2,True,False,4096,3,3145728,786432,True
+13,n256-b4,2,256,4,uniform-seed-733,1,16,True,False,0,False,True,4096,3,3145728,1048576,True
+13,n256-b4,3,256,4,uniform-seed-733,1,26,True,False,0,False,True,4096,3,3145728,1048576,True

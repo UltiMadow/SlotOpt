@@ -473,6 +473,9 @@ def audit(root, output):
         audit_routes(root)
     if (root / "phase13").exists():
         audit_stacked(root / "phase13", output)
+    if (root / "phase15").exists():
+        check((root / "phase13").is_dir(), "missing phase 13 comparison for routing checks")
+        audit_routes(root, controls=True)
     print(f"Phases 2, 4, 5: {len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in all_rows))
 

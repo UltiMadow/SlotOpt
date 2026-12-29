@@ -111,11 +111,13 @@ The model underestimated the median of every measured schedule. Across all 120 p
 
 The [independent routing check](phases/12.md) rebuilt all 141 schedules from phases 10 and 11. It tracked input identities through disjoint masks and traced output paths back to independently labelled weights. Every physical output slot had exactly one contribution from each input feature, with the correct token, projection and row. A second compilation verified the concrete values substituted for the labels, including the seven BERT schedules. In total the checker inspected [69,599,232 terms and 43,524,096 weight positions](../results/phase12/routes.csv).
 
-This result covers the reconstructed graphs under ideal arithmetic. The checker assumes disjoint routing before a weight product and only additions and rotations thereafter. It does not verify OpenFHE encoding, execution or approximation error.
+This result covers the reconstructed graphs under ideal arithmetic. These schedules use disjoint routing before a weight product and only additions and rotations thereafter. The checker does not verify OpenFHE encoding, execution or approximation error.
 
 ### 12. A stronger control that packs multiple outputs
 
 The [side-by-side experiment](phases/13.md) uses four copies of the input for Q, K, V and a second K. It then masks and broadcasts each projection to restore the required output format. That cuts the BERT weight products from 384 for unreplicated BSGS to 128. Shifted tiles need 96 weight products plus four masks. Both paths return level 2. Across widths 32, 64, 128 and 256, the faster of two side-by-side widths took [1.26–1.31 times the shifted median](../results/report/stacked.csv). These comparisons require space for four complete input tiles. A system that accepts QKV in one ciphertext could omit unpacking, changing the comparison.
+
+A [follow-up check of output separation](phases/15.md) tracked which physical slots survived each mask, including rotations that cross tile boundaries. All [16 comparison schedules](../results/phase15/routes.csv) passed the route and weight substitution checks, covering 23,592,960 terms. This includes both side-by-side widths for each workload.
 
 ### 13. Repeating the complete study
 
@@ -159,7 +161,7 @@ The BERT loader verifies the [published SHA-256 digest](https://huggingface.co/g
 <details>
 <summary>Individual commands used by the driver</summary>
 
-Use these commands in place of the driver if you plan to run individual studies. The final audit expects a complete study tree. The routing check uses the frozen choices from phases 10 and 11.
+Use these commands in place of the driver if you plan to run individual studies. The final audit expects a complete study tree. The two routing checks use the frozen choices from phases 10 and 11 and the comparison schedules from phase 13. The second check was added after the phase 14 replay.
 
 ```bash
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
@@ -182,6 +184,7 @@ python -m benchmarks.capacity --output artifacts/new/phase10
 python -m benchmarks.joint --output artifacts/new/phase11
 python -m benchmarks.routes --root artifacts/new --output artifacts/new/phase12/routes.csv
 python -m benchmarks.stacked --output artifacts/new/phase13
+python -m benchmarks.routes --controls --output artifacts/new/phase15/routes.csv
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 

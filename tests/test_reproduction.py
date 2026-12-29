@@ -25,10 +25,11 @@ class TestReproduction(unittest.TestCase):
     def test_order_and_model(self):
         dest, model = Path("artifacts/custom"), Path("artifacts/new weights.safetensors")
         jobs = list(commands(dest, model))
-        self.assertEqual(len(jobs), 20)
+        self.assertEqual(len(jobs), 21)
+        self.assertEqual(jobs[-2][3:5], ["benchmarks.routes", "--controls"])
         self.assertEqual(jobs[-1][3], "benchmarks.audit")
         targets = {Path(cmd[-1]).relative_to(dest).parts[0] for cmd in jobs}
-        self.assertEqual(targets, {"report"} | {f"phase{i}" for i in range(2, 14)})
+        self.assertEqual(targets, {"report", "phase15"} | {f"phase{i}" for i in range(2, 14)})
         for cmd in jobs:
             if cmd[3].split(".")[-1] in ("bert", "gather", "hoist", "storage", "tiles",
                                          "joint", "routes", "stacked"):

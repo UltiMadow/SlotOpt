@@ -1,4 +1,5 @@
 from dataclasses import replace
+from itertools import product
 from pathlib import Path
 import tempfile
 import unittest
@@ -10,6 +11,7 @@ from slotopt.compiler import Layout
 from slotopt.ir import Builder
 from slotopt.routing import RouteError, verify_routes, weight_labels
 from slotopt.schedule import Case, candidates, compile_case
+from slotopt.stacked import compile_stacked
 from slotopt.verify import verify
 
 
@@ -105,8 +107,87 @@ class TestRouting(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "overlapping"):
             verify_routes(b.finish(b.mul(b.add(0, 0), [1])), shape)
         b = Builder(1)
-        with self.assertRaisesRegex(ValueError, "after"):
-            verify_routes(b.finish(b.mul(b.mul(0, [1]), [1], mask=True)), shape)
+        with self.assertRaisesRegex(ValueError, "mixed"):
+            verify_routes(b.finish(b.add(b.mul(0, [1]), 0)), shape)
+        with self.assertRaisesRegex(RouteError, "unweighted"):
+            verify_routes(Builder(1).finish(0), shape)
+
+    def test_all_mask_pairs_against_exact_checker(self):
+        shape = Layout(1, 2, 4)
+        # Rotate one masked path by one two-token tile, then add the other.
+        # The same weight product can reach every output along either path.
+        valid = 0
+        for x, y in product(product((0, 1), repeat=4), repeat=2):
+            b = Builder(4)
+            w = b.mul(0, [1]*4)
+            a = b.rotate(b.mul(w, x, mask=True), 2)
+            c = b.mul(b.mul(w, y, mask=True), [1]*4, mask=True)
+            graph = b.finish(b.add(a, c))
+            if verify(graph, weight_labels(1, 1), shape) is None:
+                valid += 1
+                self.assertEqual(verify_routes(graph, shape).terms, 4)
+            else:
+                with self.assertRaisesRegex(RouteError, "duplicate|missing"):
+                    verify_routes(graph, shape)
+        self.assertEqual(valid, 16)
+
+    def test_stacked_against_exact_checker(self):
+        rng = np.random.default_rng(733)
+        for n in (2, 4, 8):
+            shape = Layout(n, 2, 16*n)
+            labels = weight_labels(n)
+            w = rng.integers(-5, 6, labels.shape)
+            for width in range(1, n+1):
+                tagged = compile_stacked(labels, shape, width)
+                actual = compile_stacked(w, shape, width)
+                result = verify_routes(tagged, shape, concrete=actual, weights=w)
+                self.assertEqual(result.weight_entries, n*shape.slots)
+                self.assertIsNone(verify(actual, w, shape))
+
+    def test_output_mask_faults(self):
+        shape = Layout(8, 2, 128)
+        labels = weight_labels(8)
+        tagged = compile_stacked(labels, shape, 3)
+        w = np.linspace(-1, 1, labels.size).reshape(labels.shape)
+        actual = compile_stacked(w, shape, 3)
+        # Losing position 67 before broadcast affects output slots 19, 35, 51 and 67.
+        def hole(op):
+            mask = list(op.weights)
+            mask[67] = 0
+            return replace(op, weights=tuple(mask))
+        broken = change_first(tagged, "mask", hole)
+        with self.assertRaisesRegex(RouteError, "slot 19: missing feature"):
+            verify_routes(broken, shape)
+        self.assertEqual(verify(broken, labels, shape).slot, 19)
+        with self.assertRaisesRegex(RouteError, "mask changed"):
+            verify_routes(tagged, shape, concrete=change_first(actual, "mask", hole), weights=w)
+        swapped = change_first(tagged, "mask", lambda op: replace(
+            op, weights=op.weights[32:] + op.weights[:32]))
+        with self.assertRaisesRegex(RouteError, "wrong weight label"):
+            verify_routes(swapped, shape)
+        self.assertIsNotNone(verify(swapped, labels, shape))
+
+    def test_path_budget_with_shared_masked_branch(self):
+        b = Builder(4)
+        value = b.mul(0, [1]*4)
+        empty = b.mul(value, [0]*4, mask=True)
+        for _ in range(6):
+            empty = b.add(empty, empty)
+        graph = b.finish(b.add(value, empty))
+        self.assertEqual(verify_routes(graph, Layout(1, 1, 4)).terms, 4)
+        with self.assertRaisesRegex(ValueError, "path work budget"):
+            verify_routes(graph, Layout(1, 1, 4), budget=64)
+
+    def test_controls_audit(self):
+        original = Path(__file__).resolve().parents[1] / "results"
+        audit_routes(original, controls=True)
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp) / "phase15/routes.csv"
+            dest.parent.mkdir()
+            records = (original / "phase15/routes.csv").read_text()
+            dest.write_text(records.replace(",True,4096,", ",False,4096,", 1))
+            with self.assertRaisesRegex(ValueError, "coverage"):
+                audit_routes(Path(tmp), controls=True)
 
     def test_coverage_audit(self):
         original = Path(__file__).resolve().parents[1] / "results"

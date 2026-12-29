@@ -79,7 +79,7 @@ The initial scope covers a single client, an honest-but-curious evaluator, publi
 
 - `--verify` checks every input coefficient for a [small fixed integer instance](docs/phases/03.md).
 - `--verify-routes` checks [labelled weights and source features](docs/phases/12.md) at every output slot. It works at the BERT dimensions without downloading the model.
-- `python -m benchmarks.routes` also checks the concrete weight substitutions for the phase 10 and 11 schedules. Follow the [checkpoint setup](docs/report.md#reproduction) first.
+- `python -m benchmarks.routes` also checks the concrete weight substitutions for the phase 10 and 11 schedules. Add `--controls` to check the [16 schedules in the side-by-side comparison](docs/phases/15.md), including output separation and broadcast. Follow the [checkpoint setup](docs/report.md#reproduction) first.
 
 These checks cover ideal slot arithmetic. The CKKS benchmarks measure numerical error independently.
 

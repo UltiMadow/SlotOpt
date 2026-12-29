@@ -45,8 +45,8 @@ def verify_routes(graph, layout, *, concrete=None, weights=None, budget=DEFAULT_
     """Validate a graph compiled using weight_labels, with optional exact substitution.
 
     Before each labelled product, a slot must route at most one input via
-    rotations, disjoint addition and binary masks. After it, only sums and
-    rotations are supported. The layout specifies the packed input boundary.
+    rotations, disjoint addition and binary masks. Sums, rotations and binary
+    masks can then route products. The layout specifies the packed input boundary.
     """
     n, batch, slots = layout.n, layout.batch, layout.slots
     m = len(graph.outputs)
@@ -60,13 +60,13 @@ def verify_routes(graph, layout, *, concrete=None, weights=None, budget=DEFAULT_
     # Input identity is feature * batch + token. A masked-out slot uses -1.
     sources = {0: (pos // (batch * layout.replication) % n)*batch + lane}
     products = {}
-    # Zero denotes a pre-product value. Saturation bounds malformed DAGs.
-    paths = [0]
+    output_masks = {}
+    weighted = [False]
     for reg, op in enumerate(graph.ops, 1):
         a = op.args[0]
-        count = paths[a]
+        after_product = weighted[a]
         if op.kind == "mul":
-            if count:
+            if after_product:
                 raise ValueError("nested weight products are unsupported")
             tags = np.asarray(op.weights)
             if tags.dtype.kind not in "iu" or tags.min() < 1 or tags.max() > m*n*n:
@@ -77,60 +77,66 @@ def verify_routes(graph, layout, *, concrete=None, weights=None, budget=DEFAULT_
                 if actual.dtype != values.dtype or not np.array_equal(actual, values[tags]):
                     raise RouteError(f"register {reg}: incorrect weight substitution")
             products[reg] = (sources[a], tags)
-            count = 1
+            after_product = True
         elif op.kind == "mask":
-            if count:
-                raise ValueError("masks after a labelled product are unsupported")
-            sources[reg] = np.where(np.asarray(op.weights, dtype=bool), sources[a], -1)
+            mask = np.asarray(op.weights, dtype=bool)
+            if after_product:
+                output_masks[reg] = mask
+            else:
+                sources[reg] = np.where(mask, sources[a], -1)
         elif op.kind == "rotate":
-            if not count:
+            if not after_product:
                 sources[reg] = sources[a][(pos + op.shift) % slots]
         elif op.kind == "add":
             b = op.args[1]
-            if bool(count) != bool(paths[b]):
+            if after_product != weighted[b]:
                 raise ValueError("mixed weighted and unweighted addition")
-            if count:
-                count = min(n+1, count + paths[b])
-            else:
+            if not after_product:
                 x, y = sources[a], sources[b]
                 if np.any((x >= 0) & (y >= 0)):
                     raise ValueError("overlapping sources before a product are unsupported")
                 sources[reg] = np.maximum(x, y)
-        paths.append(count)
+        weighted.append(after_product)
 
     output_row = (pos // batch) % n
-    # Expand output paths iteratively. Each leaf covers every slot at once.
+    # Keep original output indices even when a mask drops part of a path.
     visits = 0
     for proj, out in enumerate(graph.outputs):
-        if paths[out] != n:
-            raise RouteError(f"projection {proj}: expected exactly {n} product paths")
+        if not weighted[out]:
+            raise RouteError(f"projection {proj}: unweighted output")
         seen = np.zeros((slots, n), dtype=bool)
-        stack = [(out, 0)]
+        stack = [(out, 0, pos)]
         while stack:
-            visits += 1
+            reg, shift, active = stack.pop()
+            visits += active.size
             if visits > budget:
                 raise ValueError("route check exceeds the path work budget")
-            reg, shift = stack.pop()
             op = graph.ops[reg-1]
             if op.kind == "add":
-                stack.extend((arg, shift) for arg in op.args)
+                stack.extend((arg, shift, active) for arg in op.args)
             elif op.kind == "rotate":
-                stack.append((op.args[0], (shift + op.shift) % slots))
+                stack.append((op.args[0], (shift + op.shift) % slots, active))
+            elif op.kind == "mask":
+                keep = output_masks[reg][(active + shift) % slots]
+                if keep.any():
+                    stack.append((op.args[0], shift, active[keep]))
             else:
                 src, tags = products[reg]
-                indices = (pos + shift) % slots
+                indices = (active + shift) % slots
                 identity = src[indices]
                 col = identity // batch
-                expected = (proj*n + output_row)*n + col
+                expected = (proj*n + output_row[active])*n + col
                 for reason, invalid in (
                     ("missing input", identity < 0),
-                    ("wrong token", identity % batch != lane),
+                    ("wrong token", identity % batch != lane[active]),
                     ("wrong weight label", tags[indices] != expected),
-                    ("duplicate feature", seen[pos, col]),
+                    ("duplicate feature", seen[active, col]),
                 ):
                     if invalid.any():
-                        t = int(invalid.argmax())
+                        t = int(active[invalid.argmax()])
                         raise RouteError(f"projection {proj}, slot {t}, register {reg}: {reason}")
-                seen[pos, col] = True
-        # n distinct columns in [0,n) imply full coverage.
+                seen[active, col] = True
+        if not seen.all():
+            t, j = divmod(int(seen.argmin()), n)
+            raise RouteError(f"projection {proj}, slot {t}: missing feature {j}, expected exactly {n}")
     return Coverage(slots, m, m*slots*n, slots*len(products), values is not None)
