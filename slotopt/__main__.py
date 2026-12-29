@@ -23,14 +23,17 @@ def main():
                         help="also try a grouped gather for --fixed (0 disables)")
     parser.add_argument("--max-offsets", type=int)
     parser.add_argument("--max-depth", type=int)
-    parser.add_argument("--design", type=Path, help="design.json from benchmarks.search")
+    parser.add_argument("--design", type=Path, help="design.json from benchmarks.search or benchmarks.joint")
     parser.add_argument("--verify", action="store_true", help="check a seeded integer fixture")
     args = parser.parse_args()
     try:
         plans = list(candidates(args.n, args.batch, args.slots, fixed=args.fixed,
                                 gather_width=args.gather_width, shifted=args.shifted))
-        costs = json.loads(args.design.read_text())["costs"] if args.design else {}
-        model = "full" if args.design else "rotations"
+        design = json.loads(args.design.read_text()) if args.design else {}
+        costs = design["costs"] if args.design else {}
+        model = design.get("model", "full") if args.design else "rotations"
+        if "slots" in design and args.slots != design["slots"]:
+            raise ValueError("slot count differs from the calibration")
         stats = {p: estimate(args.n, args.batch, args.slots, p) for p in plans}
         p = choose(plans, stats, costs, model=model, max_offsets=args.max_offsets,
                    max_depth=args.max_depth)
@@ -38,6 +41,8 @@ def main():
                       candidates=len(plans), selected=asdict(p), rotations=stats[p].rotations,
                       offsets=len(stats[p].offsets), weight_products=stats[p].products,
                       masks=stats[p].masks, depth=stats[p].depth)
+        if model == "hoisted":
+            result["estimated_online_ms"] = stats[p].score(costs, model)
         if args.verify:
             layout = Layout(args.n, args.batch, args.slots, p.r)
             if args.n*args.batch*args.slots > 1_048_576:

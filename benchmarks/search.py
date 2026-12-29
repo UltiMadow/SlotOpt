@@ -10,7 +10,7 @@ import time
 
 import numpy as np
 
-from benchmarks.run import measure
+from benchmarks.run import measure, metadata
 from slotopt.ckks import Client
 from slotopt.schedule import candidates, choose, estimate
 
@@ -18,7 +18,7 @@ from slotopt.schedule import candidates, choose, estimate
 MODELS = ("rotations", "ignore_conversion", "full")
 
 
-def calibrate(path, slots, seed):
+def calibrate(path, slots, seed, *, hoisting=False):
     """Suffix 0/1/2 counts preceding plaintext products, not modulus levels."""
     client = Client(slots, depth=2)
     ev = client.evaluator
@@ -38,6 +38,15 @@ def calibrate(path, slots, seed):
         "add1": lambda k: ev.add(y, y),
         "add2": lambda k: ev.add(z, z),
     }
+    if hoisting:
+        digits_x, digits_y = ev.precompute(x), ev.precompute(y)
+        ops.update(prep0=lambda k: ev.precompute(x), prep1=lambda k: ev.precompute(y),
+                   fast0=lambda k: ev.fast_rotate(x, k, digits_x),
+                   fast1=lambda k: ev.fast_rotate(y, k, digits_y))
+        config = metadata(client, seed, 25)
+        config.update(warmup=len(offsets), offsets=offsets, key_scope="calibration offsets",
+                      timing="one primitive, wall ms, randomized order per round")
+        path.with_suffix(".json").write_text(json.dumps(config, indent=2) + "\n")
     samples = {key: [] for key in ops}
     with path.open("w", newline="") as f:
         writer = csv.writer(f, lineterminator="\n")
@@ -51,7 +60,7 @@ def calibrate(path, slots, seed):
                 out = ops[name](k)
                 ms = (time.perf_counter_ns() - start) / 1e6
                 del out
-                writer.writerow([name, iteration, k if name.startswith("rot") else 0, ms])
+                writer.writerow([name, iteration, k if name.startswith(("rot", "fast")) else 0, ms])
                 if iteration >= 0:
                     samples[name].append(ms)
     return {key: float(np.median(v)) for key, v in samples.items()}

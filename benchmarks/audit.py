@@ -15,6 +15,7 @@ from benchmarks.budget import audit_storage, validate_storage
 from benchmarks.capacity import manifest, workloads
 from benchmarks.gather import WORKLOADS, plans
 from benchmarks.hoist import CASES
+from benchmarks import joint
 from benchmarks.run import PILOT, variants
 from benchmarks.search import design
 from benchmarks.storage import TILE_SCHEDULES
@@ -254,6 +255,73 @@ def audit_capacity(directory, output):
     print("Maximum error including warmups", max(s["max_abs_error"] for s in stats.values()))
 
 
+def audit_joint(directory, output):
+    meta = json.loads((directory / "calibration.json").read_text())
+    expected = dict(offsets=[1, 3, 16, 64, 512], repeats=25, warmup=5, seed=joint.CAL_SEED,
+                    logical_slots=joint.SLOTS, depth=2, omp_threads="1", blas_threads="1")
+    check(all(meta[k] == v for k, v in expected.items()), "wrong joint calibration settings")
+    order = random.Random(joint.CAL_SEED)
+    samples = {op: [] for op in joint.OPS}
+    raw = records(directory / "calibration.csv")
+    check(len(raw) == len(samples)*30, "wrong number of calibration calls")
+    rows = iter(raw)
+    for i in range(-5, 25):
+        ops = list(joint.OPS)
+        order.shuffle(ops)
+        for op in ops:
+            row = next(rows)
+            k = meta["offsets"][i % 5] if op.startswith(("fast", "rot")) else 0
+            check(row["op"] == op and int(row["iteration"]) == i and int(row["rotation_offset"]) == k,
+                  "unexpected calibration call")
+            ms = float(row["ms"])
+            check(0 < ms < math.inf, "invalid calibration duration")
+            if i >= 0:
+                samples[op].append(ms)
+    costs = {op: median(times) for op, times in samples.items()}
+    frozen = json.loads((directory / "design.json").read_text())
+    check(frozen == joint.design(costs), "joint selection differs from calibration")
+    plans, policies = [], []
+    for name, spec in frozen["workloads"].items():
+        path = directory / (name + ".csv")
+        run = json.loads(path.with_suffix(".json").read_text())
+        for field in ("openfhe", "python", "numpy", "ring_dimension", "logical_slots",
+                      "depth", "scale_mod_size", "security", "omp_threads", "blas_threads"):
+            check(run[field] == meta[field], "calibration and run disagree")
+        check(run["seed"] == joint.SEED and run["repeats"] == joint.REPEATS and run["warmup"] == 1,
+              "wrong schedule trial settings")
+        if name == "bert":
+            check(run["source"]["sha256"] == DIGEST, "unexpected checkpoint")
+        else:
+            check(run["source"] == "synthetic uniform [-1, 1]", "unexpected synthetic source")
+        cases = joint.measured(spec)
+        result = audit_file(path, cases, hoist_only=True)
+        best = min(range(len(cases)), key=lambda i: result[cases[i]]["median_ms"])
+        lowest = result[cases[best]]["median_ms"]
+        group = []
+        for i, p in enumerate(cases):
+            values = result[p]
+            check((values["n"], values["batch"]) == joint.WORKLOADS[name], "wrong joint shape")
+            check(values["output_level"] == 1 + int(p.fixed), "incorrect product level")
+            predicted = spec["measured"][i]["predicted_ms"]
+            actual = values["median_ms"]
+            group.append(dict(workload=name, exhaustive=int(spec["exhaustive"]),
+                              candidates=spec["candidates"], measured=len(cases), plan_id=i,
+                              shifted=int(p.shifted), gather_width=p.gather_width, **values,
+                              predicted_ms=predicted, prediction_error_pct=100*(predicted/actual-1),
+                              best_id=best, best_ms=lowest, gap_pct=100*(actual/lowest-1)))
+        plans.extend(group)
+        for policy, i in spec["selected"].items():
+            policies.append(dict(policy=policy, **group[i]))
+    output.mkdir(exist_ok=True, parents=True)
+    for name, entries in (("joint", plans), ("policies", policies)):
+        with (output / (name + ".csv")).open("w", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=entries[0], lineterminator="\n")
+            writer.writeheader()
+            writer.writerows(entries)
+    print(f"Joint search: {len(plans)} plans, {sum(p['repeats'] for p in plans)} timed runs")
+    print("Maximum error including warmups", max(p["max_abs_error"] for p in plans))
+
+
 def audit_search(directory):
     specs = json.loads((directory / "design.json").read_text())
     meta = json.loads((directory / "timings.json").read_text())
@@ -345,6 +413,8 @@ def audit(root, output):
         audit_tiles(root, output)
     if (root / "phase10").exists():
         audit_capacity(root / "phase10", output)
+    if (root / "phase11").exists():
+        audit_joint(root / "phase11", output)
     print(f"Phases 2, 4, 5: {len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in all_rows))
 

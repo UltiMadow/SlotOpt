@@ -96,16 +96,21 @@ class Estimate:
     def score(self, costs, model="full"):
         if model == "rotations":
             return self.rotations
-        if model not in ("full", "ignore_conversion"):
+        if model not in ("full", "ignore_conversion", "hoisted"):
             raise ValueError("unknown scheduling model")
-        use_gather = bool(self.masks and model == "full")
+        def same_source(count, depth):
+            if model == "hoisted" and count > 1:
+                return costs[f"prep{depth}"] + count * costs[f"fast{depth}"]
+            return count * costs[f"rot{depth}"]
+
+        use_gather = bool(self.masks and model != "ignore_conversion")
         level = int(use_gather)
-        score = (self.early * costs[f"rot{level}"]
+        score = (same_source(self.early, level)
                  + self.products * costs[f"mul{level}"]
                  + self.late * costs[f"rot{level+1}"]
                  + self.additions * costs[f"add{level+1}"])
         if use_gather:
-            score += ((self.gather_rotations - self.gather_outer) * costs["rot0"]
+            score += (same_source(self.gather_rotations - self.gather_outer, 0)
                       + self.gather_outer * costs["rot1"] + self.masks * costs["mul0"]
                       + (self.masks - 1) * costs["add1"])
         return score

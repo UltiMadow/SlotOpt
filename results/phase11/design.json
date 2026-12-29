@@ -1,0 +1,1432 @@
+{
+  "model": "hoisted",
+  "slots": 4096,
+  "depth": 2,
+  "seed": 617,
+  "repeats": 10,
+  "costs": {
+    "rot0": 3.820061,
+    "rot1": 3.082891,
+    "rot2": 1.776263,
+    "mul0": 1.389706,
+    "mul1": 1.465466,
+    "add1": 0.124136,
+    "add2": 0.088951,
+    "prep0": 1.415409,
+    "prep1": 1.080098,
+    "fast0": 2.455554,
+    "fast1": 1.999959
+  },
+  "workloads": {
+    "n8-b4": {
+      "n": 8,
+      "batch": 4,
+      "candidates": 32,
+      "exhaustive": true,
+      "measured": [
+        {
+          "plan": {
+            "r": 1,
+            "b": 1,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 100.700511
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 2,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 67.52588
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 3,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 60.783663000000004
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 4,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 53.99054400000001
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 5,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 56.446098
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 6,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 58.901652000000006
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 7,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 61.357206
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 8,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 54.564087
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 70.55904699999999
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 46.691768999999994
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": false
+          },
+          "predicted_ms": 65.023494
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 62.984359999999995
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 39.117081999999996
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": false
+          },
+          "predicted_ms": 57.448806999999995
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 3,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 64.98148499999999
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 3,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 41.11420699999999
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 3,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": false
+          },
+          "predicted_ms": 59.445932
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 61.652654999999996
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 37.785377
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": false
+          },
+          "predicted_ms": 56.117102
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 56.170609
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 40.293025
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": false
+          },
+          "predicted_ms": 50.635056
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 38.413906
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 53.924711
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 38.047127
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": false
+          },
+          "predicted_ms": 48.389158
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 36.168008
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 51.774211
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 51.774211
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": false
+          },
+          "predicted_ms": 46.238658
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 46.238658
+        }
+      ],
+      "selected": {
+        "default": 1,
+        "grouping": 3,
+        "layout": 27,
+        "layout_then_grouping": 27,
+        "grouping_then_layout": 27,
+        "joint": 27,
+        "ordinary": 27,
+        "rotations": 3
+      }
+    },
+    "n16-b2": {
+      "n": 16,
+      "batch": 2,
+      "candidates": 68,
+      "exhaustive": true,
+      "measured": [
+        {
+          "plan": {
+            "r": 1,
+            "b": 1,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 211.02210300000002
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 2,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 140.85278
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 3,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 124.86188999999999
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 4,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 108.820098
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 5,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 111.275652
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 6,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 104.48253299999999
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 7,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 106.938087
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 8,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 100.14496799999999
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 9,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 102.60052199999998
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 10,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 105.05607599999999
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 11,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 107.51163
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 12,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 109.96718399999999
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 13,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 112.422738
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 14,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 114.87829199999999
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 15,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 117.333846
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 16,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 110.54072699999999
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 142.28237499999997
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 86.65992899999998
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 122.06439999999998
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 124.05011
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 68.42766400000001
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 103.83213500000001
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 3,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 120.718446
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 3,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 65.096
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 3,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 100.500471
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 117.38961599999999
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 61.76716999999999
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 97.171641
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 5,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 119.38957500000001
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 5,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 63.767129
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 5,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 99.17160000000001
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 6,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 121.389534
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 6,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 65.767088
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 6,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 101.171559
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 7,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 123.389493
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 7,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 67.767047
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 7,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 103.171518
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 8,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 120.060663
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 8,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 64.438217
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 8,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 99.84268800000001
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 107.90985699999999
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 60.27710499999999
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 58.397985999999996
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 87.69188199999999
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 100.33517
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 52.702417999999994
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 50.823299
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 80.11719500000001
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 3,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 102.332295
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 3,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 54.699543000000006
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 3,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 52.820424
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 3,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 82.11432
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 99.003465
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 51.370712999999995
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 49.491594
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 78.78549000000001
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 93.521419
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 61.766251
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 56.230698000000004
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 73.303444
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 91.275521
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 59.520353
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 53.98480000000001
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 71.057546
+        },
+        {
+          "plan": {
+            "r": 16,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 89.125021
+        },
+        {
+          "plan": {
+            "r": 16,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 89.125021
+        },
+        {
+          "plan": {
+            "r": 16,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": false
+          },
+          "predicted_ms": 68.90704600000001
+        },
+        {
+          "plan": {
+            "r": 16,
+            "b": 1,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": true
+          },
+          "predicted_ms": 68.90704600000001
+        }
+      ],
+      "selected": {
+        "default": 3,
+        "grouping": 7,
+        "layout": 54,
+        "layout_then_grouping": 54,
+        "grouping_then_layout": 54,
+        "joint": 54,
+        "ordinary": 46,
+        "rotations": 26
+      }
+    },
+    "n64-b2": {
+      "n": 64,
+      "batch": 2,
+      "candidates": 280,
+      "exhaustive": false,
+      "measured": [
+        {
+          "plan": {
+            "r": 1,
+            "b": 8,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 373.630254
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 13,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 358.16200499999997
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 16,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 356.279994
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 8,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 192.342608
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 8,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 118.77923100000001
+        },
+        {
+          "plan": {
+            "r": 8,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 91.290179
+        },
+        {
+          "plan": {
+            "r": 16,
+            "b": 4,
+            "share": true,
+            "fixed": true,
+            "gather_width": 4,
+            "shifted": true
+          },
+          "predicted_ms": 89.976774
+        },
+        {
+          "plan": {
+            "r": 32,
+            "b": 2,
+            "share": true,
+            "fixed": true,
+            "gather_width": 5,
+            "shifted": true
+          },
+          "predicted_ms": 118.174529
+        }
+      ],
+      "selected": {
+        "default": 0,
+        "grouping": 2,
+        "layout": 6,
+        "layout_then_grouping": 6,
+        "grouping_then_layout": 6,
+        "joint": 6,
+        "ordinary": 5,
+        "rotations": 4
+      }
+    },
+    "n64-b32": {
+      "n": 64,
+      "batch": 32,
+      "candidates": 160,
+      "exhaustive": false,
+      "measured": [
+        {
+          "plan": {
+            "r": 1,
+            "b": 8,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 373.630254
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 13,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 358.16200499999997
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 16,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 356.279994
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 8,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 192.342608
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 16,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 197.68470200000002
+        }
+      ],
+      "selected": {
+        "default": 0,
+        "grouping": 2,
+        "layout": 3,
+        "layout_then_grouping": 3,
+        "grouping_then_layout": 4,
+        "joint": 3,
+        "ordinary": 3,
+        "rotations": 3
+      }
+    },
+    "bert": {
+      "n": 128,
+      "batch": 8,
+      "candidates": 448,
+      "exhaustive": false,
+      "measured": [
+        {
+          "plan": {
+            "r": 1,
+            "b": 11,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 708.6492720000001
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 16,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 683.93235
+        },
+        {
+          "plan": {
+            "r": 1,
+            "b": 22,
+            "share": true,
+            "fixed": false,
+            "gather_width": 0,
+            "shifted": false
+          },
+          "predicted_ms": 680.168328
+        },
+        {
+          "plan": {
+            "r": 2,
+            "b": 13,
+            "share": true,
+            "fixed": true,
+            "gather_width": 0,
+            "shifted": true
+          },
+          "predicted_ms": 356.895224
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 8,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 204.048825
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 11,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 204.719913
+        },
+        {
+          "plan": {
+            "r": 4,
+            "b": 22,
+            "share": true,
+            "fixed": true,
+            "gather_width": 2,
+            "shifted": true
+          },
+          "predicted_ms": 221.390673
+        }
+      ],
+      "selected": {
+        "default": 0,
+        "grouping": 2,
+        "layout": 5,
+        "layout_then_grouping": 4,
+        "grouping_then_layout": 6,
+        "joint": 4,
+        "ordinary": 4,
+        "rotations": 4
+      }
+    }
+  }
+}

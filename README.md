@@ -18,6 +18,8 @@ These single-threaded measurements cover the linear parts of Q, K and V. They ex
 
 **When do the copies fit?** In a [held-out capacity study](docs/phases/10.md) at width 256, four tokens allowed four copies and a 3.49× speedup. Eight tokens allowed two copies and a 1.90× speedup. Sixteen tokens filled the 4,096 slots, leaving room for one copy only.
 
+**How well did the scheduler choose?** The [policy study](docs/phases/11.md) compared eight selection rules across five workloads. Joint search and tuning the layout first chose the same schedules. The model found the fastest observed median in both small exhaustive studies, but underestimated absolute latency across all 120 tested plans.
+
 ## 1. Compare integer layouts
 
 Python 3.10 or newer is sufficient. No packages or keys are needed.
@@ -62,13 +64,13 @@ The plaintext row is always `[1, 2, 3, 4]`. The two expected dot products are 30
 
 ## 3. Choose a schedule
 
-For a 16-dimensional projection, check an integer instance of the selected schedule. The first command minimizes rotations under a key budget. The second charges for encrypted layout conversion and uses the included depth-two calibration. Calibrate locally before using the timing model for deployment.
+The first command minimizes rotations under an offset budget. The following two compare encrypted input layouts using an ordinary-rotation calibration. The last searches the BERT shape with [hoisting costs](docs/phases/11.md). It uses only the public shape and primitive cost estimates. Calibrate locally before using a timing model for deployment.
 
 ```bash
 .venv/bin/python -m slotopt --n 16 --max-offsets 6 --verify
 .venv/bin/python -m slotopt --n 16 --fixed --verify --design results/phase4/n16-b1/design.json
 .venv/bin/python -m slotopt --n 64 --fixed --gather-width 8 --design results/phase4/n64-b1/design.json
-.venv/bin/python -m slotopt --n 64 --batch 16 --fixed --shifted --gather-width 8 --design results/phase4/n64-b16/design.json
+.venv/bin/python -m slotopt --n 128 --batch 8 --fixed --shifted --gather-width 11 --design results/phase11/design.json
 ```
 
 The initial scope covers a single client, an honest-but-curious evaluator, public matrix dimensions and server-side plaintext weights. The [checker](docs/phases/03.md) covers ideal rational linear slot semantics for fixed weights. CKKS numerical error is measured independently. The [scheduler](docs/phases/04.md) compares the online costs of different input layouts.

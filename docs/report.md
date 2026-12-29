@@ -39,9 +39,9 @@ For the later fixed-input experiments each complete input copy occupies a tile o
 ### Experimental protocol
 
 - CPU identified by WSL as Intel Core Ultra 9 285H. Ubuntu x86-64, CPython 3.12.3, NumPy 2.6.0 and OpenFHE 1.6.2.0.24.4. OpenMP and OpenBLAS each used one thread. Ring dimension 16,384, logical slots 4,096, scaling modulus size 50, default OpenFHE security settings. Read the JSON for each run.
-- The timing studies use one warmup per schedule followed by ten recorded rounds in phases 2, 4, 5 and 10 or fifteen in phases 6, 7 and 9. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round. The BERT fixture is fixed and re-encrypted each round.
+- The timing studies use one warmup per schedule followed by ten recorded rounds in phases 2, 4, 5, 10 and 11 or fifteen in phases 6, 7 and 9. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round. The BERT fixture is fixed and re-encrypted each round.
 - Online wall time covers Python orchestration and homomorphic computation including any specified conversion. Offline weight encoding, client packing, encryption, key generation, decryption, validation and communication are excluded. A process uses the union of rotation keys for its cases. Offset counts describe requirements, not measured key bytes.
-- Every output slot, including padding by periodic copies, is compared with NumPy. Across **1,430 recorded** and **129 warmup** evaluations through phase 10, the largest absolute error was below **1.51 × 10⁻¹⁰**. This is an empirical observation on the test inputs. It does not bound the worst-case error.
+- Every output slot, including padding by periodic copies, is compared with NumPy. Across **2,630 recorded** and **249 warmup** evaluations through phase 11, the largest absolute error was below **1.51 × 10⁻¹⁰**. This is an empirical observation on the test inputs. It does not bound the worst-case error.
 - Timings use medians and interquartile ranges. We make no significance claim for close medians. The original exploratory timings outside the repository are excluded.
 
 ## Results
@@ -101,6 +101,12 @@ The [held-out capacity study](phases/10.md) froze the schedules before timing. I
 
 All 11 feasible shifted schedules beat the unreplicated control in ten of ten matched rounds. These are same-batch latency comparisons. More tokens per ciphertext may be preferable when optimizing throughput. Both shifted schedules require an additional product level.
 
+### 10. Does joint tuning help?
+
+In the [hoisted scheduling study](phases/11.md) we timed rotation preparation and fast applications separately, then froze eight selection policies before running full QKV circuits. The joint model picked the lowest measured median on both exhaustive small studies (32 and 68 schedules). Its gaps on three larger shortlists were 1.28%, 0% and 0.08%. Choosing the layout first and then tuning the projection width returned the same five plans as joint search. The experiments support tuning the layout. They provide no evidence here that joint search improves on the layout-first policy.
+
+The model underestimated the median of every measured schedule. Across all 120 plans the median absolute percentage error was 8.57%. The [policy comparison](../results/report/policies.csv) includes actual timings, levels and offset counts. Several policies use the same plan, so their timings are identical by construction.
+
 ## Related work and limitations
 
 The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and existing [multi-matrix baby-step reuse](https://arxiv.org/html/2604.00546v1). [Rotom](https://www.usenix.org/conference/usenixsecurity26/presentation/chen-edward) addresses more general layout search. We implemented local baselines with the same [OpenFHE](https://github.com/openfheorg/openfhe-python) backend. These measurements do not compare against optimized external compilers or establish novelty. We use a single ciphertext per input and individual direct rotation keys. Multi-ciphertext layouts, physical memory and network transfer have not been benchmarked.
@@ -135,6 +141,7 @@ for workload in n64-b1 n64-b16 bert; do
 done
 python -m benchmarks.storage --tiles --output artifacts/new/phase9/storage.csv
 python -m benchmarks.capacity --output artifacts/new/phase10
+python -m benchmarks.joint --output artifacts/new/phase11
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 
