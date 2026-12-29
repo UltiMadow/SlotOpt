@@ -40,7 +40,7 @@ class TestMeasurements(unittest.TestCase):
             self.assertEqual((output / "bert.svg").read_bytes(), (ROOT / "report/bert.svg").read_bytes())
             self.assertEqual((output / "gather.csv").read_bytes(), (ROOT / "report/gather.csv").read_bytes())
             self.assertEqual((output / "hoist.csv").read_bytes(), (ROOT / "report/hoist.csv").read_bytes())
-            for name in ("storage.csv", "storage.svg"):
+            for name in ("storage.csv", "storage.svg", "tiles.csv"):
                 self.assertEqual((output / name).read_bytes(), (ROOT / "report" / name).read_bytes())
             self.assertEqual(ElementTree.parse(output / "storage.svg").getroot().tag,
                              "{http://www.w3.org/2000/svg}svg")

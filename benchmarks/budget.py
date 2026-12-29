@@ -7,24 +7,26 @@ import math
 from benchmarks.storage import SCHEDULES, spec
 
 
-def validate_storage(rows, metadata, medians):
+def validate_storage(rows, metadata, medians, schedules=SCHEDULES):
     result = {}
     observed = set()
     for row in rows:
         name = row["schedule"]
-        if name not in SCHEDULES or row["trial"] not in ("0", "1"):
+        if name not in schedules or row["trial"] not in ("0", "1"):
             raise ValueError("unexpected storage measurement")
         key = name, row["trial"]
         if key in observed:
             raise ValueError("duplicate storage measurement")
         observed.add(key)
-        case = SCHEDULES[name]
+        case = schedules[name]
         n, batch, depth, hoist = spec(name)
         meta, timing = metadata[depth], medians[depth][case]
         expected = dict(n=n, batch=batch, depth=depth, hoist=int(hoist), r=case.r, b=case.b,
                         fixed=int(case.fixed), share=int(case.share), gather_width=case.gather_width,
                         rotations=timing["rotations"], offsets=timing["offsets"],
                         slots=meta["logical_slots"], ring_dimension=meta["ring_dimension"])
+        if case.shifted:
+            expected["shifted"] = 1
         if (any(int(row[k]) != v for k, v in expected.items()) or row["openfhe"] != meta["openfhe"]
                 or any(timing[k] != expected[k] for k in ("n", "batch", "depth"))
                 or not 0 <= float(row["max_abs_error"]) < 1e-6):
@@ -38,9 +40,9 @@ def validate_storage(rows, metadata, medians):
                             key_mib=sizes["rotation_key_bytes"] / 2**20,
                             median_ms=timing["median_ms"], q1_ms=timing["q1_ms"],
                             q3_ms=timing["q3_ms"])
-    if len(observed) != 2 * len(SCHEDULES):
+    if len(observed) != 2 * len(schedules):
         raise ValueError("incomplete storage runs")
-    return [result[name] for name in SCHEDULES]
+    return [result[name] for name in schedules]
 
 
 def figure(data):

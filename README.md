@@ -6,9 +6,13 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
-![Latency vs. rotation key storage for ordinary and hoisted rotations](results/report/storage.svg)
+**What if the input is already encrypted?** On eight positions from a public 128-wide BERT checkpoint, [shifting four complete input tiles](docs/phases/09.md) reduced the server's conversion to four masks. Each schedule received the same ciphertext and used [hoisted rotations](docs/phases/07.md).
 
-**What if the input is already encrypted?** On eight positions from a public 128-wide BERT checkpoint, [grouped server conversion](docs/phases/06.md) plus QKV took 491.11 ms versus 736.57 ms for unreplicated QKV. Both used [hoisted rotations](docs/phases/07.md). The 1.50× speedup cost an extra product level and [15.00 MiB more rotation keys](docs/phases/08.md).
+| Server strategy | Median online ms | Rotation keys | Product levels |
+|---|---:|---:|---:|
+| Shared BSGS | 739.14 | 78.02 MiB | 1 |
+| Grouped adjacent replication | 481.09 | 93.03 MiB | 2 |
+| Grouped shifted tiles | **222.65** | **42.01 MiB** | 2 |
 
 These single-threaded measurements cover the linear parts of Q, K and V. They exclude client work, network transfer and attention. See the [client packing experiment](docs/phases/05.md) for a separate comparison with flexible layouts.
 
@@ -62,6 +66,7 @@ For a 16-dimensional projection, check an integer instance of the selected sched
 .venv/bin/python -m slotopt --n 16 --max-offsets 6 --verify
 .venv/bin/python -m slotopt --n 16 --fixed --verify --design results/phase4/n16-b1/design.json
 .venv/bin/python -m slotopt --n 64 --fixed --gather-width 8 --design results/phase4/n64-b1/design.json
+.venv/bin/python -m slotopt --n 64 --batch 16 --fixed --shifted --gather-width 8 --design results/phase4/n64-b16/design.json
 ```
 
 The initial scope covers a single client, an honest-but-curious evaluator, public matrix dimensions and server-side plaintext weights. The [checker](docs/phases/03.md) covers ideal rational linear slot semantics for fixed weights. CKKS numerical error is measured independently. The [scheduler](docs/phases/04.md) compares the online costs of different input layouts.

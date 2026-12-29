@@ -13,6 +13,7 @@ import numpy as np
 from benchmarks.bert import load_fixture
 from benchmarks.hoist import CASES
 from benchmarks.run import PILOT
+from benchmarks.tiles import tile_plans
 from slotopt.ckks import Client
 from slotopt.compiler import Layout
 from slotopt.schedule import compile_case, estimate
@@ -20,10 +21,11 @@ from slotopt.schedule import compile_case, estimate
 
 SCHEDULES = dict(zip(("independent8", "shared8", "shared13", "shared16",
                       "unreplicated", "direct", "grouped"), PILOT[:4] + CASES, strict=True))
+TILE_SCHEDULES = dict(zip(("tiles_direct", "tiles_grouped"), tile_plans("bert")[2:], strict=True))
 
 
 def spec(name):
-    if SCHEDULES[name] in CASES:
+    if name in TILE_SCHEDULES or SCHEDULES[name] in CASES:
         return 128, 8, 2, True
     return 64, 1, 1, False
 
@@ -31,7 +33,7 @@ def spec(name):
 def isolated(name, model):
     import openfhe as fhe
 
-    case = SCHEDULES[name]
+    case = (SCHEDULES | TILE_SCHEDULES)[name]
     n, batch, depth, hoist = spec(name)
     if hoist:
         w, x, _ = load_fixture(model)
@@ -65,16 +67,18 @@ def isolated(name, model):
                 output_bytes_total=sum(output_bytes), max_abs_error=float(error))
 
 
-def measure(dest, model):
+def measure(dest, model, *, tiles=False):
     dest.parent.mkdir(exist_ok=True, parents=True)
     with dest.open("w", newline="") as stream:
         writer = None
         for trial in range(2):
-            for name in SCHEDULES:
+            for name in (TILE_SCHEDULES if tiles else SCHEDULES):
                 output = subprocess.check_output(
                     [sys.executable, "-m", "benchmarks.storage", "--worker", name,
                      "--model", str(model)], text=True)
                 row = dict(trial=trial, **json.loads(output))
+                if tiles:
+                    row["shifted"] = int(TILE_SCHEDULES[name].shifted)
                 if writer is None:
                     writer = csv.DictWriter(stream, fieldnames=row, lineterminator="\n")
                     writer.writeheader()
@@ -87,9 +91,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", type=Path, default=Path("artifacts/bert/model.safetensors"))
     parser.add_argument("--output", type=Path, default=Path("artifacts/storage.csv"))
-    parser.add_argument("--worker", choices=SCHEDULES, help=argparse.SUPPRESS)
+    parser.add_argument("--tiles", action="store_true", help="measure only shifted BERT plans")
+    parser.add_argument("--worker", choices=SCHEDULES | TILE_SCHEDULES, help=argparse.SUPPRESS)
     args = parser.parse_args()
     if args.worker:
         print(json.dumps(isolated(args.worker, args.model)))
     else:
-        measure(args.output, args.model)
+        measure(args.output, args.model, tiles=args.tiles)

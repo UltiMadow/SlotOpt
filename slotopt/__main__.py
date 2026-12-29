@@ -18,6 +18,7 @@ def main():
     parser.add_argument("--batch", type=int, default=1)
     parser.add_argument("--slots", type=int, default=4096)
     parser.add_argument("--fixed", action="store_true", help="charge for encrypted replication")
+    parser.add_argument("--shifted", action="store_true", help="also try shifting complete tiles with --fixed")
     parser.add_argument("--gather-width", type=int, default=0,
                         help="also try a grouped gather for --fixed (0 disables)")
     parser.add_argument("--max-offsets", type=int)
@@ -27,7 +28,7 @@ def main():
     args = parser.parse_args()
     try:
         plans = list(candidates(args.n, args.batch, args.slots, fixed=args.fixed,
-                                gather_width=args.gather_width))
+                                gather_width=args.gather_width, shifted=args.shifted))
         costs = json.loads(args.design.read_text())["costs"] if args.design else {}
         model = "full" if args.design else "rotations"
         stats = {p: estimate(args.n, args.batch, args.slots, p) for p in plans}

@@ -2,7 +2,7 @@
 
 **Technical report · SlotOpt · CPU, single thread**
 
-On the same encrypted input, grouping the server's layout conversion and then evaluating three BERT projections took **491.1 ms** versus **736.6 ms** for an unreplicated baseline. Both used OpenFHE's hoisted rotations. This **1.50×** CPU speedup required one more plaintext product level and five more rotation offsets. The measurement covers eight positions from one checkpoint. See [the paired comparison](phases/07.md).
+Starting with the same encrypted input, shifting four complete tiles and then evaluating three BERT projections took **222.65 ms** versus **739.14 ms** for shared, unreplicated BSGS. Both used OpenFHE's hoisted rotations. This **3.32×** CPU speedup required one more plaintext product level and reduced serialized rotation keys from 78.02 to 42.01 MiB. The measurement covers eight positions from one checkpoint. See [the paired comparison](phases/09.md).
 
 The first experiment below explains why the implementation of conversion matters. Client packing into spare CKKS slots reduces the number of products. If an earlier layer supplies a fixed layout, forming those copies on the server can cost more than the savings. The chart uses ordinary rotations and the direct gather.
 
@@ -85,6 +85,12 @@ The [isolated storage runs](phases/08.md) measured OpenFHE binary sizes in separ
 
 ![Latency versus rotation key storage, two contexts](../results/report/storage.svg)
 
+### 8. Change the intermediate layout
+
+The earlier conversion replicates each feature in adjacent slots. With four tiled copies already present, an alternative is to rotate entire tiles by 0, 32, 64 and 96 features, respectively. This needs only four masks. A subsequent projection rotation can cross a tile boundary. We compensate by changing the plaintext weight indices. The [derivation and tests](phases/09.md) include a negative control for omitting this adjustment.
+
+In the [new paired study](../results/report/tiles.csv), BERT conversion plus QKV took 222.65 ms with shifted tiles, compared with 481.09 ms for grouped adjacent replication and 739.14 ms for unreplicated b=22. All used hoisting. The two replication methods use the same product depth. Both shifted variants beat both controls in every measured round for each of three workloads. Direct and grouped shifted timings were close on BERT. We tested fixed widths here. These ratios do not characterize workloads lacking spare slots or a second available product level.
+
 ## Related work and limitations
 
 The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and existing [multi-matrix baby-step reuse](https://arxiv.org/html/2604.00546v1). [Rotom](https://www.usenix.org/conference/usenixsecurity26/presentation/chen-edward) addresses more general layout search. We implemented local baselines with the same [OpenFHE](https://github.com/openfheorg/openfhe-python) backend. These measurements do not compare against optimized external compilers or establish novelty. We use a single ciphertext per input and individual direct rotation keys. Multi-ciphertext layouts, physical memory and network transfer have not been benchmarked.
@@ -114,6 +120,10 @@ for workload in n64-b1 n64-b16 bert; do
 done
 python -m benchmarks.hoist --output artifacts/new/phase7/bert.csv
 python -m benchmarks.storage --output artifacts/new/phase8/storage.csv
+for workload in n64-b1 n64-b16 bert; do
+  python -m benchmarks.tiles "$workload" --output artifacts/new/phase9
+done
+python -m benchmarks.storage --tiles --output artifacts/new/phase9/storage.csv
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 

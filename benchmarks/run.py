@@ -41,8 +41,10 @@ def variants(cases, compare_hoisting):
 
 
 def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=10,
-            compiler=compile_case, fixture=None, compare_hoisting=False):
+            compiler=compile_case, fixture=None, compare_hoisting=False, hoist_only=False):
     """Pair plans by workload, sharing a fresh encryption per distinct input layout."""
+    if compare_hoisting and hoist_only:
+        raise ValueError("choose one hoisting experiment")
     if repeats < 1 or not cases or len(set(cases)) != len(cases):
         raise ValueError("expected positive repeats and distinct cases")
     dest = Path(dest)
@@ -69,9 +71,13 @@ def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=
                           peak_live=stats.peak_live)
         if any(p.gather_width for p in cases):
             info[case]["gather_width"] = case.gather_width
+        if any(p.shifted for p in cases):
+            info[case]["shifted"] = int(case.shifted)
     details = metadata(client, seed, repeats)
     if compare_hoisting:
         details["hoisting"] = "paired, per-source precomputation inside online evaluation"
+    if hoist_only:
+        details["hoisting"] = "all schedules, per-source precomputation inside online evaluation"
     details["source"] = provenance if fixture is not None else "synthetic uniform [-1, 1]"
     details["offsets_union"] = sorted(client.offsets)
     dest.with_suffix(".json").write_text(json.dumps(details, indent=2) + "\n")
@@ -85,7 +91,7 @@ def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=
             queue = list(samples)
             order.shuffle(queue)
             for position, key in enumerate(queue):
-                case, hoist = key if compare_hoisting else (key, False)
+                case, hoist = key if compare_hoisting else (key, hoist_only)
                 run, ct = plans[case], encrypted[layouts[case]]
                 start = time.perf_counter_ns()
                 outputs = run(ct, hoist=hoist)
@@ -101,7 +107,7 @@ def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=
                            output_level=outputs[0].GetLevel())
                 if any(y.GetLevel() != row["output_level"] for y in outputs):
                     raise ValueError("inconsistent QKV levels")
-                if compare_hoisting:
+                if compare_hoisting or hoist_only:
                     row.update(hoist=int(hoist),
                                precomputations=len(run.last_rotation) if hoist else 0,
                                fast_rotations=run.fast_rotations if hoist else 0)

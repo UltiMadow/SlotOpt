@@ -81,7 +81,7 @@ def row_dots(weights, layout):
     return b.finish(*outputs)
 
 
-def lower_projections(builder, x, weights, layout, baby):
+def lower_projections(builder, x, weights, layout, baby, *, shifted=False):
     """Emit independent BSGS projections from register x in the requested layout."""
     n, batch, r = layout.n, layout.batch, layout.replication
     terms = n // r
@@ -90,7 +90,7 @@ def lower_projections(builder, x, weights, layout, baby):
     if builder.width != layout.slots:
         raise ValueError("layout does not fit graph")
     j = np.arange(layout.slots) // batch
-    stride = batch * r
+    stride = batch if shifted else batch * r
     outputs = []
     for matrix in _weights(weights, layout):
         # Each block of r slots serves r output rows at the same feature.
@@ -99,7 +99,9 @@ def lower_projections(builder, x, weights, layout, baby):
         for s in range(0, terms, baby):
             part = None
             for k in range(s, min(s + baby, terms)):
-                d = matrix[j % n, (j // r + k) % n]
+                # A rotation crossing a tile boundary changes the source tile.
+                column = j+k + terms*((j+k)//n) if shifted else j//r + k
+                d = matrix[j % n, column % n]
                 # Offline right rotation compensates the online giant left step.
                 term = builder.mul(small[k - s], np.roll(d, s * stride))
                 part = term if part is None else builder.add(part, term)

@@ -11,11 +11,13 @@ from statistics import median
 import numpy as np
 
 from benchmarks.bert import DIGEST, PLANS
-from benchmarks.budget import audit_storage
+from benchmarks.budget import audit_storage, validate_storage
 from benchmarks.gather import WORKLOADS, plans
 from benchmarks.hoist import CASES
 from benchmarks.run import PILOT, variants
 from benchmarks.search import design
+from benchmarks.storage import TILE_SCHEDULES
+from benchmarks.tiles import tile_plans
 from slotopt.schedule import Case, estimate
 
 
@@ -31,15 +33,17 @@ def records(path):
 
 def record_key(row, compare_hoisting):
     check(all(row[k] in ("0", "1") for k in ("share", "fixed")), "invalid case flag")
+    check(row.get("shifted", "0") in ("0", "1"), "invalid tile flag")
     case = Case(int(row["r"]), int(row["b"]), bool(int(row["share"])),
-                bool(int(row["fixed"])), int(row.get("gather_width", 0)))
+                bool(int(row["fixed"])), int(row.get("gather_width", 0)),
+                bool(int(row.get("shifted", 0))))
     if compare_hoisting:
         check(row["hoist"] in ("0", "1"), "invalid hoist flag")
         return case, bool(int(row["hoist"]))
     return case
 
 
-def audit_file(path, expected_cases, *, compare_hoisting=False):
+def audit_file(path, expected_cases, *, compare_hoisting=False, hoist_only=False):
     meta = json.loads(path.with_suffix(".json").read_text())
     repeats = meta["repeats"]
     samples = {p: [] for p in variants(expected_cases, compare_hoisting)}
@@ -64,12 +68,12 @@ def audit_file(path, expected_cases, *, compare_hoisting=False):
               and int(row["seed"]) == meta["seed"], "configuration mismatch")
         case = record_key(row, compare_hoisting)
         check(case in samples, "unexpected schedule")
-        plan, hoist = case if compare_hoisting else (case, False)
+        plan, hoist = case if compare_hoisting else (case, hoist_only)
         stat = estimate(n, batch, slots, plan)
         shifts.update(stat.offsets)
         counts = dict(rotations=stat.rotations, offsets=len(stat.offsets), products=stat.products,
                       masks=stat.masks, additions=stat.additions + max(0, stat.masks-1))
-        if compare_hoisting:
+        if compare_hoisting or hoist_only:
             sources = [stat.early, stat.gather_rotations - stat.gather_outer]
             active = [count for count in sources if count > 1 and hoist]
             counts.update(hoist=int(hoist), precomputations=len(active), fast_rotations=sum(active))
@@ -165,6 +169,40 @@ def audit_hoist(root, output):
     return {case: summary[case, True] for case in CASES}
 
 
+def audit_tiles(root, output):
+    derived = []
+    for name, (n, batch, *_) in WORKLOADS.items():
+        path = root / "phase9" / (name + ".csv")
+        meta = json.loads(path.with_suffix(".json").read_text())
+        check(meta["depth"] == 2 and meta["logical_slots"] == 4096, "wrong context")
+        cases = tile_plans(name)
+        summary = audit_file(path, cases, hoist_only=True)
+        if name == "bert":
+            check(meta["source"]["sha256"] == DIGEST, "unexpected BERT checkpoint")
+            sizes = validate_storage(records(root / "phase9/storage.csv"),
+                                     {2: meta}, {2: summary}, TILE_SCHEDULES)
+            print("Tile key sizes (MiB)", {v["schedule"]: v["key_mib"] for v in sizes})
+        times = {p: {} for p in cases}
+        for row in records(path):
+            i = int(row["iteration"])
+            if i >= 0:
+                times[record_key(row, False)][i] = float(row["online_ms"])
+        for p, result in summary.items():
+            check((result["n"], result["batch"]) == (n, batch), "unexpected workload")
+            wins = {label: sum(t < times[other][i] for i, t in times[p].items())
+                    for label, other in zip(("wins_vs_base", "wins_vs_adjacent",
+                                             "wins_vs_direct_tiles", "wins_vs_grouped_tiles"),
+                                            cases, strict=True)}
+            derived.append(dict(workload=name, shifted=int(p.shifted), gather_width=p.gather_width,
+                                **result, **wins))
+    with (output / "tiles.csv").open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=derived[0], lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(derived)
+    print(f"Tiles: {sum(r['repeats'] for r in derived)} timed runs")
+    print("Maximum error including warmups", max(r["max_abs_error"] for r in derived))
+
+
 def audit_search(directory):
     specs = json.loads((directory / "design.json").read_text())
     meta = json.loads((directory / "timings.json").read_text())
@@ -252,6 +290,8 @@ def audit(root, output):
         hoisted = audit_hoist(root, output)
         if (root / "phase8").exists():
             audit_storage(root, output, pilot, hoisted)
+    if (root / "phase9").exists():
+        audit_tiles(root, output)
     print(f"{len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in all_rows))
 
