@@ -2,7 +2,6 @@
 
 import argparse
 import csv
-from dataclasses import dataclass
 from importlib.metadata import version
 import json
 import os
@@ -14,23 +13,12 @@ import time
 import numpy as np
 
 from slotopt.ckks import Client
-from slotopt.compiler import Layout, compile_projections
-
-
-@dataclass(frozen=True)
-class Case:
-    r: int
-    b: int
-    share: bool = True
-    fixed: bool = False
+from slotopt.compiler import Layout
+from slotopt.schedule import Case, compile_case
 
 
 PILOT = (Case(1, 8, False), Case(1, 8), Case(1, 13), Case(1, 16),
          Case(8, 8), Case(16, 4), Case(32, 2), Case(64, 1))
-
-
-def compile_case(w, layout, case):
-    return compile_projections(w, layout, case.b, share=case.share)
 
 
 def metadata(client, seed, repeats):

@@ -1,0 +1,145 @@
+{
+  "costs": {
+    "rot0": 3.938153,
+    "rot1": 3.14979,
+    "rot2": 1.846934,
+    "mul0": 1.465908,
+    "mul1": 1.545472,
+    "add1": 0.129714,
+    "add2": 0.089664
+  },
+  "measured_cases": [
+    {
+      "r": 1,
+      "b": 8,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 1,
+      "b": 13,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 1,
+      "b": 16,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 2,
+      "b": 8,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 2,
+      "b": 8,
+      "share": true,
+      "fixed": true
+    },
+    {
+      "r": 4,
+      "b": 8,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 4,
+      "b": 8,
+      "share": true,
+      "fixed": true
+    },
+    {
+      "r": 8,
+      "b": 4,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 8,
+      "b": 4,
+      "share": true,
+      "fixed": true
+    },
+    {
+      "r": 16,
+      "b": 4,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 16,
+      "b": 4,
+      "share": true,
+      "fixed": true
+    },
+    {
+      "r": 32,
+      "b": 2,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 32,
+      "b": 2,
+      "share": true,
+      "fixed": true
+    },
+    {
+      "r": 64,
+      "b": 1,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 64,
+      "b": 1,
+      "share": true,
+      "fixed": true
+    }
+  ],
+  "selected": {
+    "free": {
+      "rotations": {
+        "r": 8,
+        "b": 4,
+        "share": true,
+        "fixed": false
+      },
+      "ignore_conversion": {
+        "r": 32,
+        "b": 2,
+        "share": true,
+        "fixed": false
+      },
+      "full": {
+        "r": 32,
+        "b": 2,
+        "share": true,
+        "fixed": false
+      }
+    },
+    "fixed": {
+      "rotations": {
+        "r": 1,
+        "b": 13,
+        "share": true,
+        "fixed": false
+      },
+      "ignore_conversion": {
+        "r": 32,
+        "b": 2,
+        "share": true,
+        "fixed": true
+      },
+      "full": {
+        "r": 64,
+        "b": 1,
+        "share": true,
+        "fixed": true
+      }
+    }
+  }
+}

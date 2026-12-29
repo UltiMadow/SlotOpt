@@ -1,0 +1,97 @@
+{
+  "costs": {
+    "rot0": 4.033783,
+    "rot1": 3.15525,
+    "rot2": 1.86684,
+    "mul0": 1.384932,
+    "mul1": 1.495315,
+    "add1": 0.114599,
+    "add2": 0.085507
+  },
+  "measured_cases": [
+    {
+      "r": 1,
+      "b": 8,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 1,
+      "b": 13,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 1,
+      "b": 16,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 2,
+      "b": 8,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 2,
+      "b": 8,
+      "share": true,
+      "fixed": true
+    },
+    {
+      "r": 4,
+      "b": 8,
+      "share": true,
+      "fixed": false
+    },
+    {
+      "r": 4,
+      "b": 8,
+      "share": true,
+      "fixed": true
+    }
+  ],
+  "selected": {
+    "free": {
+      "rotations": {
+        "r": 4,
+        "b": 8,
+        "share": true,
+        "fixed": false
+      },
+      "ignore_conversion": {
+        "r": 4,
+        "b": 8,
+        "share": true,
+        "fixed": false
+      },
+      "full": {
+        "r": 4,
+        "b": 8,
+        "share": true,
+        "fixed": false
+      }
+    },
+    "fixed": {
+      "rotations": {
+        "r": 1,
+        "b": 13,
+        "share": true,
+        "fixed": false
+      },
+      "ignore_conversion": {
+        "r": 4,
+        "b": 8,
+        "share": true,
+        "fixed": true
+      },
+      "full": {
+        "r": 1,
+        "b": 13,
+        "share": true,
+        "fixed": false
+      }
+    }
+  }
+}

@@ -47,4 +47,13 @@ The plaintext row is always `[1, 2, 3, 4]`. The two expected dot products are 30
 - [学习清单与第一个矩阵乘法例子](docs/learning-path.md)
 - [研究路线、实验基线与验收条件](docs/research-plan.md)
 
-The initial scope covers a single client, an honest-but-curious evaluator, public matrix dimensions and server-side plaintext weights. The planned checker covers ideal linear slot semantics. CKKS numerical error will be measured independently.
+## 3. Choose a schedule
+
+For a 16-dimensional projection, check an integer instance of the selected schedule. The first command minimizes rotations under a key budget. The second charges for encrypted layout conversion and uses the included depth-two calibration. Calibrate locally before using the timing model for deployment.
+
+```bash
+.venv/bin/python -m slotopt --n 16 --max-offsets 6 --verify
+.venv/bin/python -m slotopt --n 16 --fixed --verify --design results/phase4/n16-b1/design.json
+```
+
+The initial scope covers a single client, an honest-but-curious evaluator, public matrix dimensions and server-side plaintext weights. The [checker](docs/phases/03.md) covers ideal rational linear slot semantics for fixed weights. CKKS numerical error is measured independently. The [scheduler](docs/phases/04.md) compares the online costs of different input layouts.
