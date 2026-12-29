@@ -4,9 +4,9 @@
 
 SlotOpt studies linear maps with encrypted inputs and plaintext weights. The first experiment compares three ways to compute a matrix–vector product using packed slots. The next step is to measure which schedules save time on actual ciphertexts and check that layout changes preserve the intended linear map.
 
-**Status** — The integer slot example runs locally. The CKKS backend, optimizer and equivalence checker are planned. No encrypted performance results are reported yet.
+**Status** — The slot IR supports plaintext and OpenFHE execution. The first milestone checks a four-slot encrypted dot product and a 64 × 64 diagonal transform. Run `OMP_NUM_THREADS=1 .venv/bin/python -m unittest discover -v` from the repository root after setup.
 
-## Run the example
+## 1. Compare integer layouts
 
 Python 3.10 or newer is sufficient. No packages or keys are needed.
 
@@ -23,6 +23,24 @@ For a four-dimensional input, the program checks that three layouts produce the 
 | Cyclic diagonals | 4 | 4 | 3 | One vector with the four outputs |
 
 These are operation counts for the illustrated algorithms. The input is assumed to arrive in the specified layout. The counts exclude packing, output conversion and communication. More logical slots do not imply a proportional increase in ciphertext size. A fair benchmark must state the physical slot capacity and the required output format.
+
+## 2. Trace an encrypted dot product
+
+The [OpenFHE wheel](https://pypi.org/project/openfhe/1.6.2.0.24.4/) used here was tested on Ubuntu 24.04 x86-64 with CPython 3.12. For a fresh checkout with [uv](https://docs.astral.sh/uv/) installed, run the setup once.
+
+```bash
+uv venv --python /usr/bin/python3.12 .venv
+uv pip install --python .venv/bin/python -r requirements-ckks.txt
+```
+
+With that environment in place, run either example input.
+
+```bash
+.venv/bin/python examples/ckks_dot.py
+.venv/bin/python examples/ckks_dot.py --x 0 0 1 0
+```
+
+The plaintext row is always `[1, 2, 3, 4]`. The two expected dot products are 30 and 3, respectively, each replicated in all four logical slots. Each run uses fresh keys. For this local diagnostic the client decrypts each intermediate after evaluation and checks every slot against an independent arithmetic reference. The absolute tolerance of `1e-6` is specific to these small inputs. No keys are saved. This trace is for correctness checks only.
 
 ## Project notes
 

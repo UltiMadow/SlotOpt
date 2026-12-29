@@ -1,0 +1,2 @@
+# Tested on Ubuntu 24.04 x86-64, CPython 3.12.
+openfhe==1.6.2.0.24.4
