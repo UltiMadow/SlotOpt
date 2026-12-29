@@ -1,0 +1,432 @@
+{
+  "n": 128,
+  "batch": 8,
+  "slots": 4096,
+  "repeats": 15,
+  "studies": [
+    {
+      "source": {
+        "distribution": "uniform [-1, 1]",
+        "seed": 941,
+        "matrices": 4,
+        "prefix": 1,
+        "input": "one fixed feature array drawn after four matrices"
+      },
+      "plans": [
+        {
+          "stacked": false,
+          "r": 4,
+          "b": 8,
+          "share": true,
+          "fixed": true,
+          "gather_width": 2,
+          "shifted": true,
+          "slots": 4096,
+          "projections": 1,
+          "terms": 524288,
+          "weight_entries": 131072,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 11,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 1,
+          "terms": 524288,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 16,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 1,
+          "terms": 524288,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        }
+      ]
+    },
+    {
+      "source": {
+        "distribution": "uniform [-1, 1]",
+        "seed": 941,
+        "matrices": 4,
+        "prefix": 2,
+        "input": "one fixed feature array drawn after four matrices"
+      },
+      "plans": [
+        {
+          "stacked": false,
+          "r": 4,
+          "b": 8,
+          "share": true,
+          "fixed": true,
+          "gather_width": 2,
+          "shifted": true,
+          "slots": 4096,
+          "projections": 2,
+          "terms": 1048576,
+          "weight_entries": 262144,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 11,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 2,
+          "terms": 1048576,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 16,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 2,
+          "terms": 1048576,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        }
+      ]
+    },
+    {
+      "source": {
+        "distribution": "uniform [-1, 1]",
+        "seed": 941,
+        "matrices": 4,
+        "prefix": 3,
+        "input": "one fixed feature array drawn after four matrices"
+      },
+      "plans": [
+        {
+          "stacked": false,
+          "r": 4,
+          "b": 8,
+          "share": true,
+          "fixed": true,
+          "gather_width": 2,
+          "shifted": true,
+          "slots": 4096,
+          "projections": 3,
+          "terms": 1572864,
+          "weight_entries": 393216,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 11,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 3,
+          "terms": 1572864,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 16,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 3,
+          "terms": 1572864,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        }
+      ]
+    },
+    {
+      "source": {
+        "distribution": "uniform [-1, 1]",
+        "seed": 941,
+        "matrices": 4,
+        "prefix": 4,
+        "input": "one fixed feature array drawn after four matrices"
+      },
+      "plans": [
+        {
+          "stacked": false,
+          "r": 4,
+          "b": 8,
+          "share": true,
+          "fixed": true,
+          "gather_width": 2,
+          "shifted": true,
+          "slots": 4096,
+          "projections": 4,
+          "terms": 2097152,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 11,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 4,
+          "terms": 2097152,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 16,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 4,
+          "terms": 2097152,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        }
+      ]
+    },
+    {
+      "source": {
+        "distribution": "uniform [-1, 1]",
+        "seed": 947,
+        "matrices": 4,
+        "prefix": 4,
+        "input": "one fixed feature array drawn after four matrices"
+      },
+      "plans": [
+        {
+          "stacked": false,
+          "r": 4,
+          "b": 8,
+          "share": true,
+          "fixed": true,
+          "gather_width": 2,
+          "shifted": true,
+          "slots": 4096,
+          "projections": 4,
+          "terms": 2097152,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 11,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 4,
+          "terms": 2097152,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 16,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 4,
+          "terms": 2097152,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        }
+      ]
+    },
+    {
+      "source": {
+        "distribution": "uniform [-1, 1]",
+        "seed": 947,
+        "matrices": 4,
+        "prefix": 3,
+        "input": "one fixed feature array drawn after four matrices"
+      },
+      "plans": [
+        {
+          "stacked": false,
+          "r": 4,
+          "b": 8,
+          "share": true,
+          "fixed": true,
+          "gather_width": 2,
+          "shifted": true,
+          "slots": 4096,
+          "projections": 3,
+          "terms": 1572864,
+          "weight_entries": 393216,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 11,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 3,
+          "terms": 1572864,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 16,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 3,
+          "terms": 1572864,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        }
+      ]
+    },
+    {
+      "source": {
+        "distribution": "uniform [-1, 1]",
+        "seed": 947,
+        "matrices": 4,
+        "prefix": 2,
+        "input": "one fixed feature array drawn after four matrices"
+      },
+      "plans": [
+        {
+          "stacked": false,
+          "r": 4,
+          "b": 8,
+          "share": true,
+          "fixed": true,
+          "gather_width": 2,
+          "shifted": true,
+          "slots": 4096,
+          "projections": 2,
+          "terms": 1048576,
+          "weight_entries": 262144,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 11,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 2,
+          "terms": 1048576,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 16,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 2,
+          "terms": 1048576,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        }
+      ]
+    },
+    {
+      "source": {
+        "distribution": "uniform [-1, 1]",
+        "seed": 947,
+        "matrices": 4,
+        "prefix": 1,
+        "input": "one fixed feature array drawn after four matrices"
+      },
+      "plans": [
+        {
+          "stacked": false,
+          "r": 4,
+          "b": 8,
+          "share": true,
+          "fixed": true,
+          "gather_width": 2,
+          "shifted": true,
+          "slots": 4096,
+          "projections": 1,
+          "terms": 524288,
+          "weight_entries": 131072,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 11,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 1,
+          "terms": 524288,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        },
+        {
+          "stacked": true,
+          "r": 1,
+          "b": 16,
+          "share": true,
+          "fixed": false,
+          "gather_width": 0,
+          "shifted": false,
+          "slots": 4096,
+          "projections": 1,
+          "terms": 524288,
+          "weight_entries": 524288,
+          "substitutions_checked": true
+        }
+      ]
+    }
+  ]
+}

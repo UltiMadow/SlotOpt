@@ -15,7 +15,7 @@ from benchmarks.budget import audit_storage, validate_storage
 from benchmarks.capacity import manifest, workloads
 from benchmarks.gather import WORKLOADS, plans
 from benchmarks.hoist import CASES
-from benchmarks import joint, stacked
+from benchmarks import joint, projections, stacked
 from benchmarks.run import PILOT, variants
 from benchmarks.routes import audit_routes
 from benchmarks.search import design
@@ -49,21 +49,29 @@ def record_key(row, compare_hoisting):
     return case
 
 
-def operation_counts(n, batch, slots, plan):
+def operation_counts(n, batch, slots, plan, projections=3):
     if isinstance(plan, stacked.Stacked):
-        # One packed projection, then three masks and 2+1+2 broadcast steps.
+        # Singletons need two broadcasts each and alternating copies need one.
+        if projections not in (1, 2, 3, 4):
+            raise ValueError("unsupported number of packed projections")
+        broadcasts = (0, 2, 5, 8)[projections-1]
         b = plan.b
-        offsets = set(range(1, b)) | set(range(b, n, b)) | {n, 2*n}
-        counts = dict(rotations=b-1+(n-1)//b+5, offsets=len(offsets),
-                      products=n, masks=3, additions=n+4)
+        offsets = set(range(1, b)) | set(range(b, n, b))
+        if projections > 1:
+            offsets.add(n)
+        if projections > 2:
+            offsets.add(2*n)
+        counts = dict(rotations=b-1+(n-1)//b+broadcasts, offsets=len(offsets),
+                      products=n, masks=projections if projections > 1 else 0,
+                      additions=n-1+broadcasts)
         return counts, {k*batch for k in offsets}, [b-1]
-    stat = estimate(n, batch, slots, plan)
+    stat = estimate(n, batch, slots, plan, projections=projections)
     counts = dict(rotations=stat.rotations, offsets=len(stat.offsets), products=stat.products,
                   masks=stat.masks, additions=stat.additions + max(0, stat.masks-1))
     return counts, stat.offsets, [stat.early, stat.gather_rotations - stat.gather_outer]
 
 
-def audit_file(path, expected_cases, *, compare_hoisting=False, hoist_only=False):
+def audit_file(path, expected_cases, *, compare_hoisting=False, hoist_only=False, projections=3):
     meta = json.loads(path.with_suffix(".json").read_text())
     repeats = meta["repeats"]
     samples = {p: [] for p in variants(expected_cases, compare_hoisting)}
@@ -89,7 +97,7 @@ def audit_file(path, expected_cases, *, compare_hoisting=False, hoist_only=False
         case = record_key(row, compare_hoisting)
         check(case in samples, "unexpected schedule")
         plan, hoist = case if compare_hoisting else (case, hoist_only)
-        counts, offsets, sources = operation_counts(n, batch, slots, plan)
+        counts, offsets, sources = operation_counts(n, batch, slots, plan, projections)
         shifts.update(offsets)
         if compare_hoisting or hoist_only:
             active = [count for count in sources if count > 1 and hoist]
@@ -337,6 +345,24 @@ def audit_joint(directory, output):
     print("Maximum error including warmups", max(p["max_abs_error"] for p in plans))
 
 
+def paired_comparison(path, cases, shifted, n, batch, levels, m=None):
+    table = audit_file(path, cases, hoist_only=True, projections=3 if m is None else m)
+    times = {p: {} for p in cases}
+    for row in records(path):
+        check(row.get("projections") == (None if m is None else str(m)), "incorrect projection count")
+        i = int(row["iteration"])
+        if i >= 0:
+            times[record_key(row, False)][i] = float(row["online_ms"])
+    for p, result in table.items():
+        check((result["n"], result["batch"]) == (n, batch), "incorrect stacked shape")
+        check(result["output_level"] == levels[p], "incorrect stacked level")
+        wins = sum(times[shifted][i] < t for i, t in times[p].items())
+        yield dict(stacked=int(isinstance(p, stacked.Stacked)), shifted=int(p.shifted),
+                   gather_width=p.gather_width, **result,
+                   shifted_wins_vs_row=wins if p != shifted else None,
+                   median_over_shifted=result["median_ms"]/table[shifted]["median_ms"])
+
+
 def audit_stacked(directory, output):
     derived = []
     for name, (n, batch, *_) in stacked.WORKLOADS.items():
@@ -350,27 +376,40 @@ def audit_stacked(directory, output):
         else:
             check(meta["source"] == "synthetic uniform [-1, 1]", "unexpected synthetic source")
         cases = stacked.plans(name)
-        table = audit_file(path, cases, hoist_only=True)
-        times = {p: {} for p in cases}
-        for row in records(path):
-            i = int(row["iteration"])
-            if i >= 0:
-                times[record_key(row, False)][i] = float(row["online_ms"])
-        shifted = cases[1]
-        for p, result in table.items():
-            check((result["n"], result["batch"]) == (n, batch), "incorrect stacked shape")
-            check(result["output_level"] == 1 + int(p != cases[0]), "incorrect stacked level")
-            wins = sum(times[shifted][i] < t for i, t in times[p].items())
-            derived.append(dict(workload=name, stacked=int(isinstance(p, stacked.Stacked)),
-                                shifted=int(p.shifted), gather_width=p.gather_width, **result,
-                                shifted_wins_vs_row=wins if p != shifted else None,
-                                median_over_shifted=result["median_ms"]/table[shifted]["median_ms"]))
+        levels = {p: 1 + int(p != cases[0]) for p in cases}
+        for row in paired_comparison(path, cases, cases[1], n, batch, levels):
+            derived.append(dict(workload=name, **row))
     output.mkdir(exist_ok=True, parents=True)
     with (output / "stacked.csv").open("w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=derived[0], lineterminator="\n")
         writer.writeheader()
         writer.writerows(derived)
     print(f"Side-by-side: {sum(r['repeats'] for r in derived)} timed runs")
+    print("Maximum error including warmups", max(r["max_abs_error"] for r in derived))
+
+
+def audit_projections(directory, output):
+    check(json.loads((directory / "design.json").read_text()) == projections.design(verify=False),
+          "incorrect projection design or routing coverage")
+    derived = []
+    cases = projections.CASES
+    for seed, m in projections.TRIALS:
+        path = directory / f"seed{seed}-m{m}.csv"
+        meta = json.loads(path.with_suffix(".json").read_text())
+        expected = dict(depth=2, logical_slots=4096, seed=seed, warmup=1, repeats=15,
+                        omp_threads="1", blas_threads="1", source=projections.source(seed, m),
+                        ring_dimension=16384, scale_mod_size=50,
+                        hoisting="all schedules, per-source precomputation inside online evaluation")
+        check(all(meta[k] == v for k, v in expected.items()), "incorrect projection settings")
+        levels = {p: 2 if p.shifted or m > 1 else 1 for p in cases}
+        for row in paired_comparison(path, cases, cases[0], 128, 8, levels, m):
+            derived.append(dict(seed=seed, projections=m, **row))
+    output.mkdir(exist_ok=True, parents=True)
+    with (output / "projections.csv").open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=derived[0], lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(derived)
+    print(f"Projection count: {sum(r['repeats'] for r in derived)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in derived))
 
 
@@ -476,6 +515,8 @@ def audit(root, output):
     if (root / "phase15").exists():
         check((root / "phase13").is_dir(), "missing phase 13 comparison for routing checks")
         audit_routes(root, controls=True)
+    if (root / "phase16").exists():
+        audit_projections(root / "phase16", output)
     print(f"Phases 2, 4, 5: {len(all_rows)} schedules, {sum(r['repeats'] for r in all_rows)} timed runs")
     print("Maximum error including warmups", max(r["max_abs_error"] for r in all_rows))
 

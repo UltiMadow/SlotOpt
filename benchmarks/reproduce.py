@@ -32,11 +32,14 @@ def commands(root, model):
     yield job("routes", "phase12/routes.csv", "--root", str(root), *checkpoint)
     yield job("stacked", "phase13", *checkpoint)
     yield job("routes", "phase15/routes.csv", "--controls", *checkpoint)
+    yield job("projections", "phase16")
     yield job("audit", "report", "--root", str(root))
 
 
-def require_studies(root):
-    missing = [f"phase{i}" for i in range(2, 14) if not (root / f"phase{i}").is_dir()]
+def require_studies(root, *, supplements=False):
+    # The historical replication covers phases 2 through 13.
+    required = list(range(2, 14)) + ([15, 16] if supplements else [])
+    missing = [f"phase{i}" for i in required if not (root / f"phase{i}").is_dir()]
     if missing:
         raise ValueError(f"missing studies: {missing}")
 
@@ -51,7 +54,7 @@ def run(root, model):
     jobs = list(commands(root, model))
     for i, cmd in enumerate(jobs, 1):
         if cmd[3] == "benchmarks.audit":
-            require_studies(root)
+            require_studies(root, supplements=True)
         print(f"[{i}/{len(jobs)}] {cmd[3]} -> {cmd[-1]}", flush=True)
         subprocess.run(cmd, env=env, check=True)
 

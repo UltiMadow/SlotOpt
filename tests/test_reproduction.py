@@ -25,11 +25,12 @@ class TestReproduction(unittest.TestCase):
     def test_order_and_model(self):
         dest, model = Path("artifacts/custom"), Path("artifacts/new weights.safetensors")
         jobs = list(commands(dest, model))
-        self.assertEqual(len(jobs), 21)
-        self.assertEqual(jobs[-2][3:5], ["benchmarks.routes", "--controls"])
+        self.assertEqual(len(jobs), 22)
+        self.assertEqual(jobs[-3][3:5], ["benchmarks.routes", "--controls"])
+        self.assertEqual(jobs[-2][3], "benchmarks.projections")
         self.assertEqual(jobs[-1][3], "benchmarks.audit")
         targets = {Path(cmd[-1]).relative_to(dest).parts[0] for cmd in jobs}
-        self.assertEqual(targets, {"report", "phase15"} | {f"phase{i}" for i in range(2, 14)})
+        self.assertEqual(targets, {"report", "phase15", "phase16"} | {f"phase{i}" for i in range(2, 14)})
         for cmd in jobs:
             if cmd[3].split(".")[-1] in ("bert", "gather", "hoist", "storage", "tiles",
                                          "joint", "routes", "stacked"):
@@ -47,6 +48,10 @@ class TestReproduction(unittest.TestCase):
             self.assertFalse((root / "fresh").exists())
             with self.assertRaisesRegex(ValueError, "missing studies"):
                 require_studies(root)
+        require_studies(REPLAY)
+        with self.assertRaisesRegex(ValueError, "phase15.*phase16"):
+            require_studies(REPLAY, supplements=True)
+        require_studies(REFERENCE, supplements=True)
 
     def test_worker_failure_stops_the_driver(self):
         with tempfile.TemporaryDirectory() as tmp, patch("benchmarks.bert.load_fixture"), \

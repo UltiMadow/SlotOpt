@@ -8,7 +8,7 @@ The input and output layouts matter. When the client controls packing, it can pl
 
 ## Scope and method
 
-We evaluate three dense linear maps of a single encrypted input. A client retains the secret key. The evaluator follows the circuit using plaintext weights and evaluation keys. The input has n features and B tokens. All candidates return three ciphertexts in the same repeated, token-interleaved output order. One-stage and two-stage schedules may leave different modulus levels. A downstream layer may need to align them.
+The main study evaluates three dense linear maps of a single encrypted input. A client retains the secret key. The evaluator follows the circuit using plaintext weights and evaluation keys. The input has n features and B tokens. All candidates return one ciphertext per projection in the same repeated, token-interleaved output order. A supplemental experiment varies the number of projections from one to four. One-stage and two-stage schedules may leave different modulus levels. A downstream layer may need to align them.
 
 Each program is a directed acyclic graph with an input, rotations, products by plaintext vectors (including masks), and additions. OpenFHE and NumPy share the graph. An execution schedule releases a register after its last consumer. Static peak liveness counts registers and excludes library buffers. Rotation CSE merges only nodes with the same source register and offset. Offline encoding is separate from the timed call.
 
@@ -37,7 +37,7 @@ For the later fixed-input experiments each complete input copy occupies a tile o
 ### Experimental protocol
 
 - CPU identified by WSL as Intel Core Ultra 9 285H. Ubuntu x86-64, CPython 3.12.3, NumPy 2.6.0 and OpenFHE 1.6.2.0.24.4. OpenMP and OpenBLAS each used one thread. Ring dimension 16,384, logical slots 4,096, scaling modulus size 50, default OpenFHE security settings. Read the JSON for each run.
-- The timing studies use one warmup per schedule followed by ten recorded rounds in phases 2, 4, 5, 10 and 11 or fifteen in phases 6, 7, 9 and 13. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round. The BERT fixture is fixed and re-encrypted each round.
+- The timing studies use one warmup per schedule followed by ten recorded rounds in phases 2, 4, 5, 10 and 11 or fifteen in phases 6, 7, 9, 13 and 16. Plan order is shuffled within every round. Equal input layouts share the same fresh ciphertext in a round. Synthetic features change per round except in phase 16, which fixes the input across projection counts. The BERT fixture is fixed and re-encrypted each round.
 - Online wall time covers Python orchestration and homomorphic computation including any specified conversion. Offline weight encoding, client packing, encryption, key generation, decryption, validation and communication are excluded. A process uses the union of rotation keys for its cases. Offset counts describe requirements, not measured key bytes.
 - Every output slot, including padding by periodic copies, is compared with NumPy. Across **2,870 recorded** and **265 warmup** evaluations through phase 13, the largest absolute error was below **1.51 × 10⁻¹⁰**. This is an empirical observation on the test inputs. It does not bound the worst-case error.
 - Timings use medians and interquartile ranges. We make no significance claim for close medians. The original exploratory timings outside the repository are excluded.
@@ -125,6 +125,12 @@ A [clean-environment rerun](phases/14.md) reproduced the 1.29× BERT speed ratio
 
 The [second set of raw records](../replications/phase14) has its own 2,870 timed evaluations and 265 warmups. The maximum observed absolute error was below 1.53 × 10⁻¹⁰. The comparison keeps this run separate from the first. Both ran on the same machine with the same seeds and software versions.
 
+### 14. Filling the fourth tile
+
+The [projection-count experiment](phases/16.md) holds n=128 and B=8 fixed. It adds independent outputs to the same input, using prefixes of four synthetic matrices. For three outputs, the faster side-by-side median divided by the shifted median was 1.286 and 1.268 across the two fixtures. With four distinct outputs, both families need 128 weight products and four masks. The ratios fell to **1.019 and 1.020**. Their interquartile ranges overlap. The three-output gain depends on how much work each tile can do.
+
+This separate study adds [360 timed evaluations and 24 warmups](../results/report/projections.csv) with maximum observed absolute error below 1.09 × 10⁻¹⁰. It reuses the phase 13 grouping choices. The fourth output is synthetic and has no counterpart in the BERT QKV fixture.
+
 ## Related work and limitations
 
 The experiment builds on [CKKS](https://doi.org/10.1007/978-3-319-70694-8_15), [Halevi and Shoup's linear transforms](https://eprint.iacr.org/2018/244.pdf) and the extended diagonals and reductions described in [GAZELLE](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-juvekar.pdf#page=11). The side-by-side baseline adapts the matrix packing in [HyDia §5.1](https://petsymposium.org/popets/2025/popets-2025-0146.pdf#page=7) and [De Micheli et al. §3.3](https://arxiv.org/html/2604.00546v1) to plaintext QKV weights and explicit output separation.
@@ -161,7 +167,7 @@ The BERT loader verifies the [published SHA-256 digest](https://huggingface.co/g
 <details>
 <summary>Individual commands used by the driver</summary>
 
-Use these commands in place of the driver if you plan to run individual studies. The final audit expects a complete study tree. The two routing checks use the frozen choices from phases 10 and 11 and the comparison schedules from phase 13. The second check was added after the phase 14 replay.
+Use these commands in place of the driver if you plan to run individual studies. The final audit expects a complete study tree. The two routing checks use the frozen choices from phases 10 and 11 and the comparison schedules from phase 13. The second check and the projection-count experiment were added after the phase 14 replay.
 
 ```bash
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
@@ -185,6 +191,7 @@ python -m benchmarks.joint --output artifacts/new/phase11
 python -m benchmarks.routes --root artifacts/new --output artifacts/new/phase12/routes.csv
 python -m benchmarks.stacked --output artifacts/new/phase13
 python -m benchmarks.routes --controls --output artifacts/new/phase15/routes.csv
+python -m benchmarks.projections --output artifacts/new/phase16
 python -m benchmarks.audit --root artifacts/new --output artifacts/new/report
 ```
 

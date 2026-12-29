@@ -59,8 +59,9 @@ class TestStacked(unittest.TestCase):
         for shape in (Layout(4, 2, 16), Layout(4, 2, 32, 2)):
             with self.assertRaises(ValueError):
                 compile_stacked(w, shape, 3)
-        with self.assertRaises(ValueError):
-            compile_stacked(w[:2], Layout(4, 2, 32), 3)
+        for m in (0, 5):
+            with self.assertRaises(ValueError):
+                compile_stacked(np.ones((m, 4, 4)), Layout(4, 2, 32), 3)
         self.assertEqual(len(set(plans("bert"))), 4)
 
     def test_replay_and_wrong_contract(self):

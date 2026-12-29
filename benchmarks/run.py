@@ -42,20 +42,21 @@ def variants(cases, compare_hoisting):
 
 def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=10,
             compiler=compile_case, fixture=None, compare_hoisting=False, hoist_only=False,
-            case_fields=None):
+            case_fields=None, projections=3):
     """Pair plans by workload, sharing a fresh encryption per distinct input layout."""
     if compare_hoisting and hoist_only:
         raise ValueError("choose one hoisting experiment")
-    if repeats < 1 or not cases or len(set(cases)) != len(cases):
-        raise ValueError("expected positive repeats and distinct cases")
+    if (type(projections) is not int or projections < 1 or repeats < 1
+            or not cases or len(set(cases)) != len(cases)):
+        raise ValueError("expected positive projection count, positive repeats and distinct cases")
     dest = Path(dest)
     dest.parent.mkdir(exist_ok=True, parents=True)
     rng, order = np.random.default_rng(seed), random.Random(seed)
     if fixture is None:
-        w = rng.uniform(-1, 1, (3, n, n))
+        w = rng.uniform(-1, 1, (projections, n, n))
     else:
         w, features, provenance = fixture
-        if w.shape != (3, n, n) or features.shape != (n, batch):
+        if w.shape != (projections, n, n) or features.shape != (n, batch):
             raise ValueError("incompatible weight or activation fixture")
     client = Client(slots, depth)
     plans, layouts, info = {}, {}, {}
@@ -109,7 +110,7 @@ def measure(dest, cases, *, n=64, batch=1, slots=4096, depth=1, seed=7, repeats=
                            online_ms=elapsed, max_abs_error=float(error),
                            output_level=outputs[0].GetLevel())
                 if any(y.GetLevel() != row["output_level"] for y in outputs):
-                    raise ValueError("inconsistent QKV levels")
+                    raise ValueError("inconsistent projection levels")
                 if compare_hoisting or hoist_only:
                     row.update(hoist=int(hoist),
                                precomputations=len(run.last_rotation) if hoist else 0,

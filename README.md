@@ -18,6 +18,8 @@ The [clean rerun on the same CPU](docs/phases/14.md) measured 288.45 ms versus 2
 
 **When do the copies fit?** In a [held-out capacity study](docs/phases/10.md) at width 256, four tokens allowed four copies and a 3.49× speedup. Eight tokens allowed two copies and a 1.90× speedup. Sixteen tokens filled the 4,096 slots, leaving room for one copy only.
 
+**What if there are four projections?** With four available tiles, the side-by-side control can assign a different matrix to every tile. In a [synthetic comparison](docs/phases/16.md) the time ratio fell from 1.27–1.29× for three outputs to about 1.02× for four. The four-output interquartile ranges overlap.
+
 **How well did the scheduler choose?** The [policy study](docs/phases/11.md) compared eight selection rules across five workloads. Joint search and tuning the layout first chose the same schedules. The model found the fastest observed median in both small exhaustive studies, but underestimated absolute latency across all 120 tested plans.
 
 ## 1. Compare integer layouts
