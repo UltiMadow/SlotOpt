@@ -7,7 +7,8 @@ from pathlib import Path
 import numpy as np
 
 from examples.ffn_layout_probe import down, load_ffn
-from slotopt.compiler import Layout, compile_projections
+from slotopt.compiler import Layout, compile_projections, lower_projections
+from slotopt.ir import Builder
 from slotopt.stacked import compile_stacked_packed
 
 
@@ -70,7 +71,23 @@ def single(w, batch, baby):
     return export.finish(source)
 
 
-def ffn(w, u, batch, baby, *, residual=False, fork=False, omit_carry=False):
+def split_down(matrix, layout, baby):
+    """Mask one tile, broadcast it, apply its square submatrix, then sum."""
+    n, stride = layout.n, layout.n*layout.batch
+    builder = Builder(layout.slots)
+    tiles = np.arange(layout.slots) // stride
+    result = None
+    for i in range(matrix.shape[1] // n):
+        tile = builder.mul(0, (tiles == i).astype(int), mask=True)
+        for step in (stride, 2*stride):
+            tile = builder.add(tile, builder.rotate(tile, step))
+        block = matrix[:, i*n:(i+1)*n]
+        part, = lower_projections(builder, tile, [block], layout, baby)
+        result = part if result is None else builder.add(result, part)
+    return builder.finish(result)
+
+
+def ffn(w, u, batch, baby, *, residual=False, fork=False, omit_carry=False, split=False):
     """W and U are the trusted, unpadded mathematical matrices.
 
     The final three-block tile is unspecified at both internal boundaries.
@@ -94,8 +111,13 @@ def ffn(w, u, batch, baby, *, residual=False, fork=False, omit_carry=False):
     export = Export(shape.slots)
     export.linear(0, w, lambda a: compile_stacked_packed(a.reshape(-1, n, n), shape, baby), hidden)
     export.pointwise("square", [1], hidden)
-    export.linear(2, u, lambda a: down(np.pad(a, ((0, 0), (0, 4*n-h))), batch, baby,
-                                       omit_carry=omit_carry), periodic)
+    if split:
+        if omit_carry:
+            raise ValueError("carry mutation applies to the packed kernel only")
+        export.linear(2, u, lambda a: split_down(a, shape, baby), periodic)
+    else:
+        export.linear(2, u, lambda a: down(np.pad(a, ((0, 0), (0, 4*n-h))), batch, baby,
+                                           omit_carry=omit_carry), periodic)
     if residual:
         export.pointwise("add", [0, 3], periodic)
     if fork:

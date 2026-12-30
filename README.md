@@ -18,6 +18,15 @@ cover ideal slot arithmetic. Replay the four-slot example without site-packages.
 python -S -m slotopt.replay examples/phase18/source.json examples/phase18/program.json examples/phase18/witness.json
 ```
 
+[Phase 19](docs/phases/19.md) runs that very target on OpenFHE after validation.
+The [execution notes](docs/checked-execution.md) explain the register checks,
+trace and numerical limits. With the CKKS environment active, run this from
+the repository root to evaluate the hand example on encrypted inputs 2 and 1.
+
+```bash
+python -m slotopt.execute examples/phase18/source.json examples/phase18/program.json examples/phase18/witness.json --input '[[2],[1]]'
+```
+
 **What if the input is already encrypted?** On eight positions from a public 128-wide BERT checkpoint, [shifting four complete input tiles](docs/phases/09.md) reduced median time by **22.5% (1.29×)** compared with packing the three matrices side by side. The [paired study](docs/phases/13.md) charged each path for returning three replicated outputs. Every plan received the same ciphertext and used [hoisted rotations](docs/phases/07.md).
 
 | Server strategy | Median online ms | Rotation offsets | Product levels |

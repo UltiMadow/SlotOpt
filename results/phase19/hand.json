@@ -1,0 +1,28 @@
+{
+  "source_sha256": "6416cefc4bf32e8711549e45c1ab676a36b8fc42a3cb111410e2528c531a05e0",
+  "program_sha256": "9128c0a32b8bab370802acc7e0deb5f4ca2a3817a63136c30834aa6f633b2d5e",
+  "witness_sha256": "8eea5db578d50905552efddc84e45bd91bfa580fb86e9abccb7651614eb9a684",
+  "width": 4,
+  "work": 94,
+  "boundaries": [
+    0,
+    4,
+    5,
+    8
+  ],
+  "outputs": [
+    8
+  ],
+  "context_depth": 3,
+  "steps": [
+    {"reg": 0, "op": "input", "args": [], "shift": 0, "fast": false, "level": 0, "scale_degree": 2, "scale": 6.271904250631633e+20},
+    {"reg": 1, "op": "rotate", "args": [0], "shift": 1, "fast": false, "level": 0, "scale_degree": 2, "scale": 6.271904250631633e+20},
+    {"reg": 2, "op": "mul", "args": [0], "shift": 0, "fast": false, "level": 1, "scale_degree": 2, "scale": 1.2676506028845628e+30},
+    {"reg": 3, "op": "mul", "args": [1], "shift": 0, "fast": false, "level": 1, "scale_degree": 2, "scale": 1.2676506028845628e+30},
+    {"reg": 4, "op": "add", "args": [2, 3], "shift": 0, "fast": false, "level": 1, "scale_degree": 2, "scale": 1.2676506028845628e+30},
+    {"reg": 5, "op": "square", "args": [4], "shift": 0, "fast": false, "level": 2, "scale_degree": 2, "scale": 1.2676506028845628e+30},
+    {"reg": 6, "op": "mul", "args": [5], "shift": 0, "fast": false, "level": 3, "scale_degree": 2, "scale": 1.2676506104108344e+30},
+    {"reg": 7, "op": "rotate", "args": [6], "shift": 1, "fast": false, "level": 3, "scale_degree": 2, "scale": 1.2676506104108344e+30},
+    {"reg": 8, "op": "add", "args": [6, 7], "shift": 0, "fast": false, "level": 3, "scale_degree": 2, "scale": 1.2676506104108344e+30}
+  ]
+}

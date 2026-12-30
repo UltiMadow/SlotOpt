@@ -1,6 +1,6 @@
 # SlotOpt 下一阶段研究路线 · 从单层验证到跨层布局优化
 
-基于 [d7fdd4c](https://github.com/UltiMadow/SlotOpt/commit/d7fdd4c052d62a986b52bc0097a7927625a26080) 规划。[Phase 17 的布局契约](phases/17.md)和 [Phase 18 的组合验证](phases/18.md)已完成，Phase 19–22 为后续计划。建议先看[手算例子和可靠性证明](compositional-validation.md)。此前的可行性检查单列在[两层实例](packed-ffn-study.md)。论文、相关工作和可用源码见[阅读与复用清单](verified-layout-reading.md)。
+基于 [d7fdd4c](https://github.com/UltiMadow/SlotOpt/commit/d7fdd4c052d62a986b52bc0097a7927625a26080) 规划。[Phase 17 的布局契约](phases/17.md)、[Phase 18 的组合验证](phases/18.md)和 [Phase 19 的密文执行](phases/19.md)已完成，Phase 20–22 为后续计划。建议依次阅读[手算例子和可靠性证明](compositional-validation.md)、[执行一致性与数值反例](checked-execution.md)。此前的可行性检查单列在[两层实例](packed-ffn-study.md)。论文、相关工作和可用源码见[阅读与复用清单](verified-layout-reading.md)。
 
 **研究问题**　给定一个静态张量程序及其可观察输出，能否用独立检查器验证每一次编译产生的槽位程序，并据此安全地省掉层间不必要的掩码、拆包与复制？
 

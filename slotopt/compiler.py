@@ -51,6 +51,8 @@ def share_rotations(graph: Program) -> Program:
             reg = seen[key]
         elif op.kind == "add":
             reg = out.add(x, ids[op.args[1]])
+        elif op.kind == "square":
+            reg = out.square(x)
         else:
             reg = out.mul(x, op.weights, mask=op.kind == "mask")
         ids.append(reg)

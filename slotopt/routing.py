@@ -63,6 +63,8 @@ def verify_routes(graph, layout, *, concrete=None, weights=None, budget=DEFAULT_
     output_masks = {}
     weighted = [False]
     for reg, op in enumerate(graph.ops, 1):
+        if op.kind == "square":
+            raise ValueError("linear routing cannot verify square, use slotopt.replay")
         a = op.args[0]
         after_product = weighted[a]
         if op.kind == "mul":

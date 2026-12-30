@@ -69,4 +69,4 @@ python -m examples.ffn_layout_probe --model artifacts/bert/model.safetensors
 python -m unittest discover
 ```
 
-[Phase 17](phases/17.md) 已将两个反例和分支读槽 6 的情况固定为回归测试。[Phase 18](phases/18.md) 支持独立重放理想槽位程序，逐段验证算术和接口。探针里的 OpenFHE Square 仍由外部调用执行，尚未直接运行验证过的 JSON 目标。
+[Phase 17](phases/17.md) 已将两个反例和分支读槽 6 的情况固定为回归测试。[Phase 18](phases/18.md) 支持独立重放理想槽位程序，逐段验证算术和接口。探针保留了早期手工调用的路径。要直接运行通过验证的目标，请使用 [Phase 19 的执行入口](checked-execution.md)。

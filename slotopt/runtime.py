@@ -13,6 +13,9 @@ class Plain:
     def add(self, x, y):
         return x + y
 
+    def square(self, x):
+        return x*x
+
     def mul(self, x, w):
         return x * w
 
@@ -22,8 +25,8 @@ class Prepared:
         self.program = program
         self.backend = backend
         self.dead = program.schedule()
-        self.constants = [backend.encode(op.weights) if op.weights else None
-                          for op in program.ops]
+        self.constants = tuple(backend.encode(op.weights) if op.weights else None
+                               for op in program.ops)
         rotations = {}
         for i, op in enumerate(program.ops):
             if op.kind == "rotate":
@@ -32,10 +35,14 @@ class Prepared:
         self.fast_rotations = sum(len(uses) for uses in rotations.values() if len(uses) > 1)
 
     def __call__(self, x, *, hoist=False):
-        if hoist and not (hasattr(self.backend, "precompute") and hasattr(self.backend, "fast_rotate")):
+        return self._run(x, self.backend, hoist)
+
+    def _run(self, x, backend, hoist):
+        """One dispatch loop for direct execution and instrumented backends."""
+        if hoist and not (hasattr(backend, "precompute") and hasattr(backend, "fast_rotate")):
             raise ValueError("backend does not support hoisted rotations")
-        if isinstance(self.backend, Plain):
-            x = self.backend.encode(x)
+        if isinstance(backend, Plain):
+            x = backend.encode(x)
             if x.shape != (self.program.width,):
                 raise ValueError("input must be a single vector of program width")
         regs = {0: x}
@@ -44,18 +51,22 @@ class Prepared:
         for i, op in enumerate(self.program.ops):
             a = op.args[0]
             if op.kind == "add":
-                regs[i+1] = self.backend.add(regs[a], regs[op.args[1]])
+                regs[i+1] = backend.add(regs[a], regs[op.args[1]])
+            elif op.kind == "square":
+                regs[i+1] = backend.square(regs[a])
             elif op.kind == "rotate":
                 if hoist and a in self.last_rotation:
                     if a not in digits:
-                        digits[a] = self.backend.precompute(regs[a])
-                    regs[i+1] = self.backend.fast_rotate(regs[a], op.shift, digits[a])
+                        digits[a] = backend.precompute(regs[a])
+                    regs[i+1] = backend.fast_rotate(regs[a], op.shift, digits[a])
                     if i == self.last_rotation[a]:
                         del digits[a]
                 else:
-                    regs[i+1] = self.backend.rotate(regs[a], op.shift)
+                    regs[i+1] = backend.rotate(regs[a], op.shift)
+            elif op.kind in ("mask", "mul"):
+                regs[i+1] = backend.mul(regs[a], self.constants[i])
             else:
-                regs[i+1] = self.backend.mul(regs[a], self.constants[i])
+                raise ValueError(f"unsupported operation {op.kind}")
             for reg in self.dead[i]:
                 del regs[reg]
         return tuple(regs[i] for i in self.program.outputs)

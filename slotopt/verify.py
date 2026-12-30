@@ -56,6 +56,8 @@ def verify(graph, weights, layout, *, blocked=False, chunk=16, budget=1_048_576)
     Budget limits total input/slot pairs, not OpenFHE parameters or security.
     """
     n, batch, slots = layout.n, layout.batch, layout.slots
+    if any(op.kind == "square" for op in graph.ops):
+        raise ValueError("linear basis checks cannot verify square, use slotopt.replay")
     if slots != graph.width or chunk <= 0 or len(graph.outputs) == 0:
         raise ValueError("incompatible graph width or chunk")
     if slots * n * batch > budget:

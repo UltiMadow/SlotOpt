@@ -22,6 +22,7 @@ class Counts:
     additions: int
     peak_live: int
     depth: int
+    squares: int = 0
 
 
 @dataclass(frozen=True)
@@ -34,8 +35,12 @@ class Program:
         if type(self.width) is not int or self.width < 1 or not self.outputs:
             raise ValueError("positive width and at least one output required")
         for i, op in enumerate(self.ops, 1):
-            if op.kind not in ("add", "mul", "mask", "rotate"):
+            if op.kind not in ("add", "mul", "mask", "rotate", "square"):
                 raise ValueError(f"unknown operation {op.kind}")
+            if op.kind not in ("mul", "mask") and op.weights:
+                raise ValueError("unexpected plaintext")
+            if op.kind != "rotate" and op.shift != 0:
+                raise ValueError("unexpected shift")
             if len(op.args) != (2 if op.kind == "add" else 1):
                 raise ValueError("wrong operand count")
             if any(type(a) is not int or not 0 <= a < i for a in op.args):
@@ -68,17 +73,23 @@ class Program:
                 dead[i].append(reg)
         return dead
 
+    def depths(self):
+        depths = [0]
+        for op in self.ops:
+            depths.append(max(depths[i] for i in op.args)
+                          + int(op.kind in ("mul", "mask", "square")))
+        return tuple(depths)
+
     def counts(self):
         shifts = [o.shift for o in self.ops if o.kind == "rotate"]
         live = peak = 1
-        depths = [0]
-        for op, dead in zip(self.ops, self.schedule(), strict=True):
+        for dead in self.schedule():
             peak = max(peak, live + 1)
             live += 1 - len(dead)
-            depths.append(max(depths[i] for i in op.args) + int(op.kind in ("mul", "mask")))
         kinds = [o.kind for o in self.ops]
         return Counts(len(shifts), tuple(sorted(set(shifts))), kinds.count("mul"),
-                      kinds.count("mask"), kinds.count("add"), peak, max(depths))
+                      kinds.count("mask"), kinds.count("add"), peak, max(self.depths()),
+                      kinds.count("square"))
 
 
 class Builder:
@@ -106,6 +117,9 @@ class Builder:
 
     def add(self, x, y):
         return self._append(Op("add", (x, y)))
+
+    def square(self, x):
+        return self._append(Op("square", (x,)))
 
     def finish(self, *outputs):
         plan = Program(self.width, tuple(self.ops), tuple(outputs))

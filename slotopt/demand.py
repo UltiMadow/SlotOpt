@@ -28,7 +28,7 @@ def slot_demand(graph: Program, observed=None):
             need[op.args[0]].update((i + op.shift) % graph.width for i in used)
         elif op.kind in ("mul", "mask"):
             need[op.args[0]].update(i for i in used if op.weights[i] != 0)
-        elif op.kind == "add":
+        elif op.kind in ("add", "square"):
             for arg in op.args:
                 need[arg].update(used)
         else:

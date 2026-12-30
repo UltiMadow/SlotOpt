@@ -30,6 +30,9 @@ class Evaluator:
     def mul(self, x, w):
         return self.cc.EvalMult(x, w)
 
+    def square(self, x):
+        return self.cc.EvalSquare(x)
+
 
 class Client:
     def __init__(self, width, depth=1):
@@ -47,15 +50,22 @@ class Client:
         self.width, self.depth = width, depth
         self.evaluator = Evaluator(cc)
         self.offsets = set()
+        self.mult_ready = False
 
-    def prepare(self, graph):
+    def ensure_keys(self, graph):
         counts = graph.counts()
         if graph.width != self.width or counts.depth > self.depth:
             raise ValueError("incompatible slot count or multiplicative depth")
+        if counts.squares and not self.mult_ready:
+            self.cc.EvalMultKeyGen(self.keys.secretKey)
+            self.mult_ready = True
         missing = set(counts.offsets) - self.offsets
         if missing:
             self.cc.EvalRotateKeyGen(self.keys.secretKey, sorted(missing))
             self.offsets.update(missing)
+
+    def prepare(self, graph):
+        self.ensure_keys(graph)
         return Prepared(graph, self.evaluator)
 
     def encrypt(self, x):
