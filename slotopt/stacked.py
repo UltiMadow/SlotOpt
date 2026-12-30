@@ -10,6 +10,19 @@ TILES = {1: (0, 0, 0, 0), 2: (0, 1, 0, 1), 3: (0, 1, 2, 1), 4: (0, 1, 2, 3)}
 
 def compile_stacked(weights, layout, b):
     """Evaluate up to four projections side by side and restore repeated outputs."""
+    return _stacked(weights, layout, b, split=True)
+
+
+def compile_stacked_packed(weights, layout, b):
+    """Return a single register in TILES order, before any output separation.
+
+    For three matrices the fourth tile repeats matrix 1 (zero-based).
+    No slot is implicitly zero or free. A consumer may ignore a duplicate.
+    """
+    return _stacked(weights, layout, b, split=False)
+
+
+def _stacked(weights, layout, b, *, split):
     n, batch, slots = layout.n, layout.batch, layout.slots
     if layout.replication != 1 or slots % (4*n*batch):
         raise ValueError("stacked packing requires complete groups of four ordinary input tiles")
@@ -34,7 +47,7 @@ def compile_stacked(weights, layout, b):
         block = graph.rotate(subtotal, s*batch)
         packed = block if packed is None else graph.add(packed, block)
 
-    if len(w) == 1:
+    if not split or len(w) == 1:
         return graph.finish(packed)
     outputs = []
     for p in range(len(w)):
