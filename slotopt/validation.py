@@ -1,4 +1,4 @@
-"""Independent checker for v1 ideal slot programs and v1/v2 witnesses.
+"""Independent checker for v1 ideal slot programs and v1/v2/v3 witnesses.
 
 Only the source and external interface are trusted. Node numbers and target
 registers start at one. Zero names the single input in either namespace.
@@ -81,11 +81,11 @@ class Checker:
         fields(src, "version", "features", "batch", "input", "nodes", "outputs")
         fields(target, "version", "width", "ops", "outputs")
         fields(witness, "version", "blocks")
-        for document in (src, target, witness):
+        for document, versions in ((src, (1,)), (target, (1,)), (witness, (1, 2, 3))):
             require(integer(document["version"]), "invalid format version")
-            if document["version"] != 1 and not (document is witness and document["version"] == 2):
+            if document["version"] not in versions:
                 raise Unsupported("unsupported format version")
-        self.shared = witness["version"] == 2
+        self.shared = witness["version"] in (2, 3)
         width, batch, features = target["width"], src["batch"], src["features"]
         require(all(integer(x, 1) for x in (width, batch, features)), "invalid dimensions")
         nodes, ops, blocks = src["nodes"], target["ops"], witness["blocks"]
@@ -106,7 +106,19 @@ class Checker:
                     fields(node, "op", "args", "weights")
                 else:
                     fields(node, "op", "args")
-                fields(block, "end", "slots", "tags")
+                unit_sum = False
+                if witness["version"] == 3:
+                    fields(block, "end", "slots", "tags", "rule")
+                    rule = block["rule"]
+                    require(type(rule) is str, "invalid block rule")
+                    if rule not in ("default", "sum"):
+                        raise Unsupported(f"unsupported rule {rule}")
+                    unit_sum = rule == "sum"
+                    if unit_sum:
+                        require(op == "linear", "sum requires a linear source")
+                        require(block["tags"] == [], "sum requires empty tags")
+                else:
+                    fields(block, "end", "slots", "tags")
                 args, end = node["args"], block["end"]
                 vector(args, 2 if op == "add" else 1)
                 require(all(integer(a) and a < i for a in args), "invalid source edge")
@@ -122,6 +134,8 @@ class Checker:
                     for row in matrix:
                         vector(row, n)
                         require(all(map(number, row)), "non-finite or invalid weight")
+                        if unit_sum:
+                            require(all(v in (0, 1) for v in row), "sum requires binary source weights")
                 else:
                     m = n
                     require(all(sizes[a] == n for a in args), "shape mismatch")
@@ -129,11 +143,11 @@ class Checker:
                 if op == "linear":
                     # A pure relayout may contain no weight instruction. Only
                     # the trusted identity map can use the routing rule.
-                    identity = (self.shared and block["tags"] == [] and m == n and
+                    identity = (self.shared and not unit_sum and block["tags"] == [] and m == n and
                                 all(v == int(a == b) for a, row in enumerate(matrix)
                                     for b, v in enumerate(row)))
                     self.linear(ends[-1], end, parents[0], inputs[0], out,
-                                None if identity else matrix, block["tags"])
+                                None if identity else matrix, block["tags"], unit_sum=unit_sum)
                 elif self.shared and op == "add":
                     require(block["tags"] == [], "unexpected labels for aligned add")
                     ins = ops[end-1]
@@ -205,7 +219,7 @@ class Checker:
                 pending.append(a)
         return sorted(seen)
 
-    def linear(self, start, end, parent, inp, out, matrix, tags):
+    def linear(self, start, end, parent, inp, out, matrix, tags, *, unit_sum=False):
         # A route to an add operand must be the identity on logical coordinates.
         route = matrix is None
         require(type(tags) is list, "expected a list of label vectors")
@@ -228,6 +242,8 @@ class Checker:
             if kind == "rotate":
                 require(integer(ins[2], 1) and ins[2] < self.width, f"r{r}: invalid rotation")
             elif kind in ("mask", "mul"):
+                # Exclude every explicit product, even on paths a mask later kills.
+                require(not (unit_sum and kind == "mul"), f"r{r}: explicit mul in sum")
                 self.charge(self.width)
                 vector(ins[2], self.width)
                 if kind == "mask":
@@ -247,13 +263,33 @@ class Checker:
                         raise Invalid(f"r{r}, slot {s}: label {tag} expects {expected}, got {actual}")
         require(len(labels) == len(tags), "extra label vectors")
         required = [] if route else [{j for j, v in enumerate(row) if v != 0} for row in matrix]
+        trail = [] if unit_sum else None
         for s, y in enumerate(out.slots):
             if y is ANY:
                 continue
             seen = set()
-            for pos, tag, reg in self.paths(end, s, parent, labels):
+            for pos, tag, reg in self.paths(end, s, parent, labels, trail):
                 source = inp.slots[pos]
                 if source is ZERO:
+                    continue
+                if unit_sum:
+                    # Every live path through rotations, adds and binary masks
+                    # has coefficient one. Compare occurrences, not just support.
+                    reason = None
+                    if source is ANY:
+                        reason = "reads ANY"
+                    elif y is ZERO:
+                        reason = "nonzero path into ZERO"
+                    elif source.token != y.token:
+                        reason = f"wrong token {source.token}, expected {y.token}"
+                    elif source.feature not in required[y.feature]:
+                        reason = f"unexpected feature {source.feature} in row {y.feature}"
+                    elif source.feature in seen:
+                        reason = f"duplicate feature {source.feature} in row {y.feature}"
+                    if reason:
+                        path = " -> ".join(f"r{r}[{j}]" for r, j in trail)
+                        raise Invalid(f"slot {s}, input slot {pos}: {reason} via {path}")
+                    seen.add(source.feature)
                     continue
                 if source is ANY:
                     raise Invalid(f"slot {s}, r{reg}, input slot {pos}: reads ANY")
@@ -279,18 +315,22 @@ class Checker:
                 if missing:
                     raise Invalid(f"slot {s}: missing feature {min(missing)}")
 
-    def paths(self, end, slot, parent, labels):
-        # Keep multiplicity even when two paths visit the same register.
-        todo = [(end, slot, None, end)]
+    def paths(self, end, slot, parent, labels, trail=None):
+        # Keep multiplicity even when two paths visit the same register. Save
+        # only the current DFS path, unwinding to the fork on the next pop.
+        todo = [(end, slot, None, end, 0)]
         while todo:
             self.charge(1)
-            r, s, tag, product = todo.pop()
+            r, s, tag, product, depth = todo.pop()
+            if trail is not None:
+                del trail[depth:]
+                trail.append((r, s))
             if r == parent:
                 yield s, tag, product
                 continue
             kind, a, b = self.ops[r-1]
             if kind == "add":
-                todo.append((b, s, tag, product))
+                todo.append((b, s, tag, product, depth+1))
             elif kind == "rotate":
                 s = (s + b) % self.width
             elif b[s] == 0:  # Zero mask or an exactly zero, checked coefficient.
@@ -299,7 +339,7 @@ class Checker:
                 if tag is not None:
                     raise Unsupported(f"slot {slot}: nested weight products")
                 tag, product = labels[r][s], r
-            todo.append((a, s, tag, product))
+            todo.append((a, s, tag, product, depth+1))
 
 
 def validate(source, program, witness, *, budget=DEFAULT_BUDGET):

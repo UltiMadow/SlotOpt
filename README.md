@@ -6,6 +6,26 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Can the checker verify a sum without weight instructions?
+
+[Phase 24](docs/unit-sums.md) tracks how often each logical input
+reaches a promised slot through rotations, additions and binary masks.
+The new opt-in `sum` rule accepted all 11 archived Rotom development
+programs and the two safe mask deletions. It rejected all 61 deletions
+that changed a public output. Ordinary weighted blocks still require labels.
+
+Try the same 64-slot reduction with a second consumer. The middle replay
+should exit with status 1 and trace an unspecified read to `r4[1]`.
+The last program reuses the other branch's partial sums.
+
+```bash
+python -S -m slotopt.replay examples/phase24/sum64/{source,program,witness}.json
+python -S -m slotopt.replay examples/phase24/unsafe/{source,program,witness}.json
+python -S -m slotopt.replay examples/phase24/shared/{source,program,witness}.json
+```
+
+[Proof and walkthrough (Chinese)](docs/unit-sums.md) · [Reproduction](docs/phases/24.md) · [Ideal audit](results/phase24/audit.json) · [OpenFHE runs](results/phase24/ckks.json)
+
 ## Which cleanup masks survive compilation?
 
 In [Phase 23](docs/phase23-study.md), we tested 63 individual mask

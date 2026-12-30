@@ -1,0 +1,30 @@
+{
+  "base": "1573beda2de863dd3bd0ff55610151c14524aabc",
+  "archives": {
+    "unary-sum-twice.json": "34dd63513aba7fc49396201f1a9ad8f923cc8b597ce75ea5245e178c49abec07",
+    "regression-sum11-256.json": "4b2998a79cf7505be2fb11885e83abed92a3f8d908a8f4cd6aeadd02af1100a7",
+    "raw.jsonl": "626e8379694f4df024f1d5917d48044ded1136b25e62d8de72b7ebdba2ab4bfb"
+  },
+  "upstream_originals": 11,
+  "deletions": 63,
+  "small": {
+    "width": 4,
+    "shifts": [
+      1,
+      2,
+      3
+    ],
+    "other": [
+      0,
+      1
+    ]
+  },
+  "ckks": {
+    "seed": 2401,
+    "rounds": 3,
+    "context_depth": 3,
+    "bound": 0.1,
+    "tolerance": 0.000001,
+    "threads": 1
+  }
+}

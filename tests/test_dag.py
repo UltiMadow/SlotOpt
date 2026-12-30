@@ -148,7 +148,8 @@ class DagTests(unittest.TestCase):
         case = d.export(plan)
         self.assertEqual(validate(*case).status, "ACCEPT")
         self.assertEqual(validate(*case[:2], case[2] | dict(version=1)).status, "REJECT")
-        self.assertEqual(validate(*case[:2], case[2] | dict(version=3)).status, "UNKNOWN")
+        self.assertEqual(validate(*case[:2], case[2] | dict(version=3)).status, "REJECT")
+        self.assertEqual(validate(*case[:2], case[2] | dict(version=4)).status, "UNKNOWN")
         cut = case[2]["blocks"][1]["end"]
         self.assertTrue(any(o[1] < cut for o in case[1]["ops"][cut:]))
         for failure in ("parent", "wire", "tag", "order", "rotation"):
