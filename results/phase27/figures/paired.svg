@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="984" viewBox="0 0 960 984" role="img" aria-labelledby="title desc">
+<title id="title">Paired online savings of J relative to the Rotom graph</title>
+<desc id="desc">First and repeat medians and 95% intervals. Positive means faster.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Segoe UI,DejaVu Sans,sans-serif">
+<text x="30" y="39" font-size="26" fill="#16324c" font-weight="700" text-anchor="start">Does a shallower program run faster?</text>
+<text x="30" y="70" font-size="16" fill="#16324c" font-weight="400" text-anchor="start">Original time minus J time, in ms per encrypted evaluation. Positive values favor J.</text>
+<path d="M30 101 L56 101" stroke="#116a75" stroke-width="3"/>
+<text x="64" y="106" font-size="14" fill="#116a75" font-weight="600" text-anchor="start">First run</text>
+<path d="M166 101 L192 101" stroke="#8644a0" stroke-width="3"/>
+<text x="200" y="106" font-size="14" fill="#8644a0" font-weight="600" text-anchor="start">Repeat</text>
+<text x="335" y="106" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Dots show paired medians. Bars show 95% bootstrap intervals.</text>
+<text x="30" y="144" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">n / g / batch</text>
+<text x="790" y="144" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Across runs</text>
+<text x="172.0" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">-16</text>
+<path d="M172.0 152 L172.0 910" stroke="#e6ecf2" stroke-width="1"/>
+<text x="230.6" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">-14</text>
+<path d="M230.6 152 L230.6 910" stroke="#e6ecf2" stroke-width="1"/>
+<text x="289.2" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">-12</text>
+<path d="M289.2 152 L289.2 910" stroke="#e6ecf2" stroke-width="1"/>
+<text x="347.8" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">-10</text>
+<path d="M347.8 152 L347.8 910" stroke="#e6ecf2" stroke-width="1"/>
+<text x="406.4" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">-8</text>
+<path d="M406.4 152 L406.4 910" stroke="#e6ecf2" stroke-width="1"/>
+<text x="465.0" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">-6</text>
+<path d="M465.0 152 L465.0 910" stroke="#e6ecf2" stroke-width="1"/>
+<text x="523.6" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">-4</text>
+<path d="M523.6 152 L523.6 910" stroke="#e6ecf2" stroke-width="1"/>
+<text x="582.2" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">-2</text>
+<path d="M582.2 152 L582.2 910" stroke="#e6ecf2" stroke-width="1"/>
+<text x="640.8" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">0</text>
+<path d="M640.8 152 L640.8 910" stroke="#778a9c" stroke-width="2"/>
+<text x="699.4" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">2</text>
+<path d="M699.4 152 L699.4 910" stroke="#e6ecf2" stroke-width="1"/>
+<text x="758.0" y="144" font-size="13" fill="#4c637c" font-weight="400" text-anchor="middle">4</text>
+<path d="M758.0 152 L758.0 910" stroke="#e6ecf2" stroke-width="1"/>
+<rect x="24" y="154" width="910" height="28" rx="3" fill="#eef3f8"/>
+<text x="32" y="174" font-size="15" fill="#16324c" font-weight="700" text-anchor="start">Squared sum, even rows</text>
+<text x="32" y="203" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">4 / 2 / 2</text>
+<path d="M569.11 194 L664.24 194" stroke="#116a75" stroke-width="2"/>
+<circle cx="625.9" cy="194" r="3.8" fill="#116a75"/>
+<path d="M578.55 202 L672.19 202" stroke="#8644a0" stroke-width="2"/>
+<circle cx="591.78" cy="202" r="3.8" fill="#8644a0"/>
+<text x="790" y="203" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="232" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">8 / 2 / 1</text>
+<path d="M621.09 223 L659.9 223" stroke="#116a75" stroke-width="2"/>
+<circle cx="637.2" cy="223" r="3.8" fill="#116a75"/>
+<path d="M578.56 231 L623.43 231" stroke="#8644a0" stroke-width="2"/>
+<circle cx="602.74" cy="231" r="3.8" fill="#8644a0"/>
+<text x="790" y="232" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="261" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">8 / 2 / 2</text>
+<path d="M417.39 252 L626.06 252" stroke="#116a75" stroke-width="2"/>
+<circle cx="484.05" cy="252" r="3.8" fill="#116a75"/>
+<path d="M419.59 260 L663.43 260" stroke="#8644a0" stroke-width="2"/>
+<circle cx="563.13" cy="260" r="3.8" fill="#8644a0"/>
+<text x="790" y="261" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="290" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">8 / 4 / 2</text>
+<path d="M565.74 281 L648.45 281" stroke="#116a75" stroke-width="2"/>
+<circle cx="608.17" cy="281" r="3.8" fill="#116a75"/>
+<path d="M514.63 289 L667.86 289" stroke="#8644a0" stroke-width="2"/>
+<circle cx="608.77" cy="289" r="3.8" fill="#8644a0"/>
+<text x="790" y="290" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="319" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">16 / 2 / 1</text>
+<path d="M611.26 310 L652.55 310" stroke="#116a75" stroke-width="2"/>
+<circle cx="634.43" cy="310" r="3.8" fill="#116a75"/>
+<path d="M579.99 318 L633.6 318" stroke="#8644a0" stroke-width="2"/>
+<circle cx="620.17" cy="318" r="3.8" fill="#8644a0"/>
+<text x="790" y="319" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="348" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">16 / 2 / 2</text>
+<path d="M403.22 339 L554.52 339" stroke="#116a75" stroke-width="2"/>
+<circle cx="449.8" cy="339" r="3.8" fill="#116a75"/>
+<path d="M425.49 347 L482.33 347" stroke="#8644a0" stroke-width="2"/>
+<circle cx="458.69" cy="347" r="3.8" fill="#8644a0"/>
+<text x="790" y="348" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="377" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">16 / 4 / 1</text>
+<path d="M569.3 368 L709.25 368" stroke="#116a75" stroke-width="2"/>
+<circle cx="596.7" cy="368" r="3.8" fill="#116a75"/>
+<path d="M480.71 376 L660.6 376" stroke="#8644a0" stroke-width="2"/>
+<circle cx="587.3" cy="376" r="3.8" fill="#8644a0"/>
+<text x="790" y="377" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="406" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">16 / 4 / 2</text>
+<path d="M464.12 397 L568.22 397" stroke="#116a75" stroke-width="2"/>
+<circle cx="533.56" cy="397" r="3.8" fill="#116a75"/>
+<path d="M450.38 405 L610.88 405" stroke="#8644a0" stroke-width="2"/>
+<circle cx="514.87" cy="405" r="3.8" fill="#8644a0"/>
+<text x="790" y="406" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="435" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">32 / 2 / 1</text>
+<path d="M587.38 426 L652.1 426" stroke="#116a75" stroke-width="2"/>
+<circle cx="631.63" cy="426" r="3.8" fill="#116a75"/>
+<path d="M587.25 434 L658.58 434" stroke="#8644a0" stroke-width="2"/>
+<circle cx="600.02" cy="434" r="3.8" fill="#8644a0"/>
+<text x="790" y="435" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="464" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">32 / 2 / 2</text>
+<path d="M246.36 455 L384.18 455" stroke="#116a75" stroke-width="2"/>
+<circle cx="331.05" cy="455" r="3.8" fill="#116a75"/>
+<path d="M210.1 463 L386.45 463" stroke="#8644a0" stroke-width="2"/>
+<circle cx="320.74" cy="463" r="3.8" fill="#8644a0"/>
+<text x="790" y="464" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="493" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">32 / 4 / 1</text>
+<path d="M566.07 484 L685.01 484" stroke="#116a75" stroke-width="2"/>
+<circle cx="639.05" cy="484" r="3.8" fill="#116a75"/>
+<path d="M625.35 492 L675.77 492" stroke="#8644a0" stroke-width="2"/>
+<circle cx="653.53" cy="492" r="3.8" fill="#8644a0"/>
+<text x="790" y="493" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="522" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">32 / 4 / 2</text>
+<path d="M375.88 513 L546.14 513" stroke="#116a75" stroke-width="2"/>
+<circle cx="478.25" cy="513" r="3.8" fill="#116a75"/>
+<path d="M324.45 521 L533.82 521" stroke="#8644a0" stroke-width="2"/>
+<circle cx="420.35" cy="521" r="3.8" fill="#8644a0"/>
+<text x="790" y="522" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<rect x="24" y="546" width="910" height="28" rx="3" fill="#eef3f8"/>
+<text x="32" y="566" font-size="15" fill="#16324c" font-weight="700" text-anchor="start">Residual, two slices</text>
+<text x="32" y="595" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">4 / 2 / 2</text>
+<path d="M442.06 586 L575.63 586" stroke="#116a75" stroke-width="2"/>
+<circle cx="525.63" cy="586" r="3.8" fill="#116a75"/>
+<path d="M426.52 594 L627.55 594" stroke="#8644a0" stroke-width="2"/>
+<circle cx="527.72" cy="594" r="3.8" fill="#8644a0"/>
+<text x="790" y="595" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="624" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">8 / 2 / 1</text>
+<path d="M414.24 615 L586.26 615" stroke="#116a75" stroke-width="2"/>
+<circle cx="478.06" cy="615" r="3.8" fill="#116a75"/>
+<path d="M503.61 623 L674.9 623" stroke="#8644a0" stroke-width="2"/>
+<circle cx="591.66" cy="623" r="3.8" fill="#8644a0"/>
+<text x="790" y="624" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="653" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">8 / 2 / 2</text>
+<path d="M519.54 644 L572.63 644" stroke="#116a75" stroke-width="2"/>
+<circle cx="545.7" cy="644" r="3.8" fill="#116a75"/>
+<path d="M500.53 652 L585.38 652" stroke="#8644a0" stroke-width="2"/>
+<circle cx="546.65" cy="652" r="3.8" fill="#8644a0"/>
+<text x="790" y="653" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="682" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">8 / 4 / 2</text>
+<path d="M418.33 673 L617.53 673" stroke="#116a75" stroke-width="2"/>
+<circle cx="521.52" cy="673" r="3.8" fill="#116a75"/>
+<path d="M477.16 681 L576.6 681" stroke="#8644a0" stroke-width="2"/>
+<circle cx="542.37" cy="681" r="3.8" fill="#8644a0"/>
+<text x="790" y="682" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="711" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">16 / 2 / 1</text>
+<path d="M458.72 702 L575.09 702" stroke="#116a75" stroke-width="2"/>
+<circle cx="493.75" cy="702" r="3.8" fill="#116a75"/>
+<path d="M524.52 710 L608.45 710" stroke="#8644a0" stroke-width="2"/>
+<circle cx="560.87" cy="710" r="3.8" fill="#8644a0"/>
+<text x="790" y="711" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="740" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">16 / 2 / 2</text>
+<path d="M508.69 731 L634.92 731" stroke="#116a75" stroke-width="2"/>
+<circle cx="564.16" cy="731" r="3.8" fill="#116a75"/>
+<path d="M543.75 739 L579.64 739" stroke="#8644a0" stroke-width="2"/>
+<circle cx="557.64" cy="739" r="3.8" fill="#8644a0"/>
+<text x="790" y="740" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="769" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">16 / 4 / 1</text>
+<path d="M550.55 760 L687.29 760" stroke="#116a75" stroke-width="2"/>
+<circle cx="568.49" cy="760" r="3.8" fill="#116a75"/>
+<path d="M559.09 768 L654.15 768" stroke="#8644a0" stroke-width="2"/>
+<circle cx="604.34" cy="768" r="3.8" fill="#8644a0"/>
+<text x="790" y="769" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="798" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">16 / 4 / 2</text>
+<path d="M482.86 789 L625.92 789" stroke="#116a75" stroke-width="2"/>
+<circle cx="533.99" cy="789" r="3.8" fill="#116a75"/>
+<path d="M412.61 797 L571.95 797" stroke="#8644a0" stroke-width="2"/>
+<circle cx="545.74" cy="797" r="3.8" fill="#8644a0"/>
+<text x="790" y="798" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="827" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">32 / 2 / 1</text>
+<path d="M462.14 818 L544.65 818" stroke="#116a75" stroke-width="2"/>
+<circle cx="507.08" cy="818" r="3.8" fill="#116a75"/>
+<path d="M515.68 826 L583.47 826" stroke="#8644a0" stroke-width="2"/>
+<circle cx="542.65" cy="826" r="3.8" fill="#8644a0"/>
+<text x="790" y="827" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="856" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">32 / 2 / 2</text>
+<path d="M530.99 847 L651.35 847" stroke="#116a75" stroke-width="2"/>
+<circle cx="561.94" cy="847" r="3.8" fill="#116a75"/>
+<path d="M424.74 855 L532.91 855" stroke="#8644a0" stroke-width="2"/>
+<circle cx="451.26" cy="855" r="3.8" fill="#8644a0"/>
+<text x="790" y="856" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="32" y="885" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">32 / 4 / 1</text>
+<path d="M504.93 876 L557.1 876" stroke="#116a75" stroke-width="2"/>
+<circle cx="527.47" cy="876" r="3.8" fill="#116a75"/>
+<path d="M445.12 884 L582.7 884" stroke="#8644a0" stroke-width="2"/>
+<circle cx="530.9" cy="884" r="3.8" fill="#8644a0"/>
+<text x="790" y="885" font-size="14" fill="#9f421d" font-weight="600" text-anchor="start">Slower</text>
+<text x="32" y="914" font-size="14" fill="#16324c" font-weight="400" text-anchor="start">32 / 4 / 2</text>
+<path d="M477.79 905 L653.17 905" stroke="#116a75" stroke-width="2"/>
+<circle cx="557.77" cy="905" r="3.8" fill="#116a75"/>
+<path d="M521.79 913 L614.87 913" stroke="#8644a0" stroke-width="2"/>
+<circle cx="571.2" cy="913" r="3.8" fill="#8644a0"/>
+<text x="790" y="914" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Uncertain</text>
+<text x="30" y="946" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">A direction must hold across both intervals. Only eligible cases are timed.</text>
+<text x="30" y="969" font-size="14" fill="#4c637c" font-weight="400" text-anchor="start">Primary comparison against fusion (F) omitted here because F and J emit identical programs.</text>
+</g>
+</svg>

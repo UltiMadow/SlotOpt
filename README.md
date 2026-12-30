@@ -6,6 +6,20 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Does lowering multiplication depth speed up CKKS?
+
+[Phase 27](docs/held-evaluation.md) evaluates two held-out tensor templates
+compiled with Rotom. Of 28 logical cases, 24 compiled and passed both validators
+and an independent output check. Only 7 compiled directly in the original spelling.
+Fusion and joint search emitted identical programs on all 24.
+
+Deleting one mask lowered depth from 3 to 2. With a shared depth-3 context,
+12 programs ran consistently slower than their originals and 12 were inconclusive.
+An exploratory test using a separate depth-2 context for the optimized program
+saved a median 20.66% and 21.03% across graphs in two runs on the same machine.
+This requires compatible new inputs and keys. See the [paired data](results/phase27/analysis/paired.csv),
+[setup costs](results/phase27/service/service.csv) and [reproduction instructions](docs/phases/27.md).
+
 ## Where did an external program go wrong?
 
 [Phase 26](docs/external-validation.md) checks 37 direct layout conversions,

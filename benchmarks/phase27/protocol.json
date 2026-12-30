@@ -1,0 +1,63 @@
+{
+  "base": "cfffe9ae4b5f3c10d576dc12b25db25cbd5b7246",
+  "manifest_sha256": "8c9131095623ddb07e1881d999e6e739e447ab0115fdcaba0ecf1db4df8b62c0",
+  "phase26_sha256": "8106e9249fbc8f1ccb8dbee3c6bf60c443bce0e136490da0cae061abc4b62607",
+  "phase25_sha256": "badbe04f7237e188f576bac5fb92038cd66a36210efc28b16955074c986221ae",
+  "templates": {
+    "square_strided_slice": "H=X.sum(axis=1); Y=(H*H)[::2,:]",
+    "residual_two_slices": "H=X.sum(axis=1); R=H+H*H; Y=R[:m//2,:]+R[m//2:,:]"
+  },
+  "selection": "first imported in frozen spelling order before exact equivalence and validator outcomes; retain every attempt",
+  "families": 2,
+  "shapes": 14,
+  "max_attempt_seconds": 55,
+  "max_attempt_mib": 2600,
+  "worker_seconds": 600,
+  "strategies": [
+    "seed",
+    "S",
+    "Z",
+    "A",
+    "F",
+    "P",
+    "J"
+  ],
+  "main": [
+    "F",
+    "J"
+  ],
+  "secondary": [
+    [
+      "seed",
+      "J"
+    ],
+    [
+      "P",
+      "J"
+    ]
+  ],
+  "versions": {
+    "python": "3.12",
+    "numpy": "2.6.0",
+    "openfhe": "1.6.2.0.24.4"
+  },
+  "bound": 0.1,
+  "warmups": 1,
+  "bootstrap": 10000,
+  "compile_repeats": 5,
+  "validator_repeats": 9,
+  "key_repeats": 3,
+  "amortize": [
+    1,
+    10,
+    100,
+    1000
+  ],
+  "primary": "signed per-input ns saving, median, percentile paired interval, positive lower bound in both environments",
+  "eligibility": "both checkers and exact, depth <= 3, frozen layout, no wrong accepts, one graph per logical case",
+  "mutations": "Phase 26 first opcode edits, per selected seed",
+  "seed_mode": "common numeric inputs by case and pair; independent randomized order by repeat",
+  "cost": "per-deployment in-process median Rotom lowering and adapter; policy-only search incl validation/binding; context and exact evaluation-key group; checked preparation; no audit / I/O / encryption in online time",
+  "diagnostic": "single local untimed layer pass for each different witness",
+  "gate": "compare with logical polynomial/target overlap separately; compiler failures and CKKS errors remain in denominator"
+}
