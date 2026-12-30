@@ -1,0 +1,812 @@
+{
+  "maximum": 5.853428852731213e-12,
+  "openfhe": "1.6.2.0.24.4",
+  "runs": [
+    {
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 1.3906376050698555e-12,
+      "name": "unary-sum-twice",
+      "outputs": [
+        12
+      ],
+      "program": "5d00f3791302a09930596ccaa10a13ce04d62fdaa9d7bf954307855cfda66755",
+      "source": "8290866df49e77bc438def1540a2ff84f9079706a0dd75eb13f586ceae09212a",
+      "steps": 12,
+      "trial": 0,
+      "variant": "seed",
+      "witness": "e399684678a2a18ec1013d6b3bc9ed7ee9c2bc5170fffa225b352d1db1d44c08"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1
+      ],
+      "max_abs_error": 5.019959558155539e-13,
+      "name": "unary-sum-twice",
+      "outputs": [
+        11
+      ],
+      "program": "b44c96bb04078b575f8d48f16f5bf44c7143c772f93ec05d7cf305717468393a",
+      "source": "8290866df49e77bc438def1540a2ff84f9079706a0dd75eb13f586ceae09212a",
+      "steps": 11,
+      "trial": 0,
+      "variant": "winner",
+      "witness": "0a550723f3b666c5d5c3d0468d1ffeaf7fc6982ed2c1f57d76d7d7e83938c230"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 3.3092293774875806e-13,
+      "name": "unary-sum-twice",
+      "outputs": [
+        12
+      ],
+      "program": "5d00f3791302a09930596ccaa10a13ce04d62fdaa9d7bf954307855cfda66755",
+      "source": "8290866df49e77bc438def1540a2ff84f9079706a0dd75eb13f586ceae09212a",
+      "steps": 12,
+      "trial": 1,
+      "variant": "seed",
+      "witness": "e399684678a2a18ec1013d6b3bc9ed7ee9c2bc5170fffa225b352d1db1d44c08"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1
+      ],
+      "max_abs_error": 3.4038330265257354e-13,
+      "name": "unary-sum-twice",
+      "outputs": [
+        11
+      ],
+      "program": "b44c96bb04078b575f8d48f16f5bf44c7143c772f93ec05d7cf305717468393a",
+      "source": "8290866df49e77bc438def1540a2ff84f9079706a0dd75eb13f586ceae09212a",
+      "steps": 11,
+      "trial": 1,
+      "variant": "winner",
+      "witness": "0a550723f3b666c5d5c3d0468d1ffeaf7fc6982ed2c1f57d76d7d7e83938c230"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 1.6913692668651947e-12,
+      "name": "unary-sum-twice",
+      "outputs": [
+        12
+      ],
+      "program": "5d00f3791302a09930596ccaa10a13ce04d62fdaa9d7bf954307855cfda66755",
+      "source": "8290866df49e77bc438def1540a2ff84f9079706a0dd75eb13f586ceae09212a",
+      "steps": 12,
+      "trial": 2,
+      "variant": "seed",
+      "witness": "e399684678a2a18ec1013d6b3bc9ed7ee9c2bc5170fffa225b352d1db1d44c08"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1
+      ],
+      "max_abs_error": 4.3146561519071086e-13,
+      "name": "unary-sum-twice",
+      "outputs": [
+        11
+      ],
+      "program": "b44c96bb04078b575f8d48f16f5bf44c7143c772f93ec05d7cf305717468393a",
+      "source": "8290866df49e77bc438def1540a2ff84f9079706a0dd75eb13f586ceae09212a",
+      "steps": 11,
+      "trial": 2,
+      "variant": "winner",
+      "witness": "0a550723f3b666c5d5c3d0468d1ffeaf7fc6982ed2c1f57d76d7d7e83938c230"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 2.545741395465484e-12,
+      "name": "regression-sum11-256",
+      "outputs": [
+        14
+      ],
+      "program": "42e7dd389703b041733facf1d2102018c99793345f97d0d9cab82275a4489f37",
+      "source": "22af72e5a1e1d2f0ca6b569ef0f0f7c0e1c425bede4d5da13c93ee173bf46ceb",
+      "steps": 14,
+      "trial": 0,
+      "variant": "seed",
+      "witness": "0a5d752be76f27a4de7bbaba3990a9cbed21154d083e6fef9bc761876316a249"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1
+      ],
+      "max_abs_error": 1.080654883170865e-12,
+      "name": "regression-sum11-256",
+      "outputs": [
+        13
+      ],
+      "program": "ac326b2ff2b2c13dec577b7696680fdacef9de6ef432516c1a3e8f50f600a07e",
+      "source": "22af72e5a1e1d2f0ca6b569ef0f0f7c0e1c425bede4d5da13c93ee173bf46ceb",
+      "steps": 13,
+      "trial": 0,
+      "variant": "winner",
+      "witness": "c98a621208f6a87c97eaca68723aafdcfc3ac41259135892777b5ce11508a82e"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 2.199296300631204e-12,
+      "name": "regression-sum11-256",
+      "outputs": [
+        14
+      ],
+      "program": "42e7dd389703b041733facf1d2102018c99793345f97d0d9cab82275a4489f37",
+      "source": "22af72e5a1e1d2f0ca6b569ef0f0f7c0e1c425bede4d5da13c93ee173bf46ceb",
+      "steps": 14,
+      "trial": 1,
+      "variant": "seed",
+      "witness": "0a5d752be76f27a4de7bbaba3990a9cbed21154d083e6fef9bc761876316a249"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1
+      ],
+      "max_abs_error": 9.552524272393667e-13,
+      "name": "regression-sum11-256",
+      "outputs": [
+        13
+      ],
+      "program": "ac326b2ff2b2c13dec577b7696680fdacef9de6ef432516c1a3e8f50f600a07e",
+      "source": "22af72e5a1e1d2f0ca6b569ef0f0f7c0e1c425bede4d5da13c93ee173bf46ceb",
+      "steps": 13,
+      "trial": 1,
+      "variant": "winner",
+      "witness": "c98a621208f6a87c97eaca68723aafdcfc3ac41259135892777b5ce11508a82e"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 1.1330936189324348e-12,
+      "name": "regression-sum11-256",
+      "outputs": [
+        14
+      ],
+      "program": "42e7dd389703b041733facf1d2102018c99793345f97d0d9cab82275a4489f37",
+      "source": "22af72e5a1e1d2f0ca6b569ef0f0f7c0e1c425bede4d5da13c93ee173bf46ceb",
+      "steps": 14,
+      "trial": 2,
+      "variant": "seed",
+      "witness": "0a5d752be76f27a4de7bbaba3990a9cbed21154d083e6fef9bc761876316a249"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1
+      ],
+      "max_abs_error": 1.1330149393717145e-12,
+      "name": "regression-sum11-256",
+      "outputs": [
+        13
+      ],
+      "program": "ac326b2ff2b2c13dec577b7696680fdacef9de6ef432516c1a3e8f50f600a07e",
+      "source": "22af72e5a1e1d2f0ca6b569ef0f0f7c0e1c425bede4d5da13c93ee173bf46ceb",
+      "steps": 13,
+      "trial": 2,
+      "variant": "winner",
+      "witness": "c98a621208f6a87c97eaca68723aafdcfc3ac41259135892777b5ce11508a82e"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "max_abs_error": 1.017297357464031e-12,
+      "name": "fork64",
+      "outputs": [
+        12,
+        25
+      ],
+      "program": "3c854f2721f2f5e2a54c9aea851dc16c57d59237e9e30905d9ec4e369eb308c3",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 25,
+      "trial": 0,
+      "variant": "seed",
+      "witness": "aff662f0dbaf3744d9f087858ddcb40f5d2b0a91fff20cbca028ec353198958c"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "max_abs_error": 4.385354533299593e-13,
+      "name": "fork64",
+      "outputs": [
+        11,
+        14
+      ],
+      "program": "296d6787359d455a1f1eb9ec752d66503a65b00fc2359e58706f80ab2b160a11",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 14,
+      "trial": 0,
+      "variant": "winner",
+      "witness": "71b387a46e07393db08e0376b76662f31cf9882836023f64c4d5a0ddfe4de12c"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "max_abs_error": 1.1502465646628934e-12,
+      "name": "fork64",
+      "outputs": [
+        12,
+        25
+      ],
+      "program": "3c854f2721f2f5e2a54c9aea851dc16c57d59237e9e30905d9ec4e369eb308c3",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 25,
+      "trial": 1,
+      "variant": "seed",
+      "witness": "aff662f0dbaf3744d9f087858ddcb40f5d2b0a91fff20cbca028ec353198958c"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "max_abs_error": 4.631824500294824e-13,
+      "name": "fork64",
+      "outputs": [
+        11,
+        14
+      ],
+      "program": "296d6787359d455a1f1eb9ec752d66503a65b00fc2359e58706f80ab2b160a11",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 14,
+      "trial": 1,
+      "variant": "winner",
+      "witness": "71b387a46e07393db08e0376b76662f31cf9882836023f64c4d5a0ddfe4de12c"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "max_abs_error": 5.55208656827233e-13,
+      "name": "fork64",
+      "outputs": [
+        12,
+        25
+      ],
+      "program": "3c854f2721f2f5e2a54c9aea851dc16c57d59237e9e30905d9ec4e369eb308c3",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 25,
+      "trial": 2,
+      "variant": "seed",
+      "witness": "aff662f0dbaf3744d9f087858ddcb40f5d2b0a91fff20cbca028ec353198958c"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "max_abs_error": 4.747313653297169e-13,
+      "name": "fork64",
+      "outputs": [
+        11,
+        14
+      ],
+      "program": "296d6787359d455a1f1eb9ec752d66503a65b00fc2359e58706f80ab2b160a11",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 14,
+      "trial": 2,
+      "variant": "winner",
+      "witness": "71b387a46e07393db08e0376b76662f31cf9882836023f64c4d5a0ddfe4de12c"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "max_abs_error": 2.400191156937126e-12,
+      "name": "fork256",
+      "outputs": [
+        14,
+        31
+      ],
+      "program": "92c8f074fc1795e91b8a1fc51b44a0277f3c052569e576a747929bdc573092d2",
+      "source": "7e0b136a84a825855bd56669600df7c659a33f74139d6eee099d87048238f208",
+      "steps": 31,
+      "trial": 0,
+      "variant": "seed",
+      "witness": "b40264777ecca7e0691167e2f0094ddd67d8478d8a754201bcb1593784282c55"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "max_abs_error": 1.0550202598657038e-12,
+      "name": "fork256",
+      "outputs": [
+        13,
+        18
+      ],
+      "program": "388a6297c856cb643dc24d0e282a67c552ade75fb7d71535e0453caec0271b84",
+      "source": "7e0b136a84a825855bd56669600df7c659a33f74139d6eee099d87048238f208",
+      "steps": 18,
+      "trial": 0,
+      "variant": "winner",
+      "witness": "377e39a8aa221153b6d2448aa4f5444aa53b6a0a4d719363ef9542d430da3f65"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "max_abs_error": 2.2010449018949885e-12,
+      "name": "fork256",
+      "outputs": [
+        14,
+        31
+      ],
+      "program": "92c8f074fc1795e91b8a1fc51b44a0277f3c052569e576a747929bdc573092d2",
+      "source": "7e0b136a84a825855bd56669600df7c659a33f74139d6eee099d87048238f208",
+      "steps": 31,
+      "trial": 1,
+      "variant": "seed",
+      "witness": "b40264777ecca7e0691167e2f0094ddd67d8478d8a754201bcb1593784282c55"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "max_abs_error": 9.96554066857309e-13,
+      "name": "fork256",
+      "outputs": [
+        13,
+        18
+      ],
+      "program": "388a6297c856cb643dc24d0e282a67c552ade75fb7d71535e0453caec0271b84",
+      "source": "7e0b136a84a825855bd56669600df7c659a33f74139d6eee099d87048238f208",
+      "steps": 18,
+      "trial": 1,
+      "variant": "winner",
+      "witness": "377e39a8aa221153b6d2448aa4f5444aa53b6a0a4d719363ef9542d430da3f65"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "max_abs_error": 5.853428852731213e-12,
+      "name": "fork256",
+      "outputs": [
+        14,
+        31
+      ],
+      "program": "92c8f074fc1795e91b8a1fc51b44a0277f3c052569e576a747929bdc573092d2",
+      "source": "7e0b136a84a825855bd56669600df7c659a33f74139d6eee099d87048238f208",
+      "steps": 31,
+      "trial": 2,
+      "variant": "seed",
+      "witness": "b40264777ecca7e0691167e2f0094ddd67d8478d8a754201bcb1593784282c55"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "max_abs_error": 9.893832755139411e-13,
+      "name": "fork256",
+      "outputs": [
+        13,
+        18
+      ],
+      "program": "388a6297c856cb643dc24d0e282a67c552ade75fb7d71535e0453caec0271b84",
+      "source": "7e0b136a84a825855bd56669600df7c659a33f74139d6eee099d87048238f208",
+      "steps": 18,
+      "trial": 2,
+      "variant": "winner",
+      "witness": "377e39a8aa221153b6d2448aa4f5444aa53b6a0a4d719363ef9542d430da3f65"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "max_abs_error": 1.0904610547868288e-12,
+      "name": "fork64-reordered",
+      "outputs": [
+        12,
+        25
+      ],
+      "program": "bc08233d92f4721a8a652a00c4f14355c325ad554c75cef3cc5fea0b3508fb1c",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 25,
+      "trial": 0,
+      "variant": "seed",
+      "witness": "aff662f0dbaf3744d9f087858ddcb40f5d2b0a91fff20cbca028ec353198958c"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "max_abs_error": 4.323924571377559e-13,
+      "name": "fork64-reordered",
+      "outputs": [
+        11,
+        14
+      ],
+      "program": "0c5edbed08b2e8fa29d1d2c663b03938a2b63ca92db7c54601e41bdb6e1fd9e2",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 14,
+      "trial": 0,
+      "variant": "winner",
+      "witness": "71b387a46e07393db08e0376b76662f31cf9882836023f64c4d5a0ddfe4de12c"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "max_abs_error": 9.230394226733551e-13,
+      "name": "fork64-reordered",
+      "outputs": [
+        12,
+        25
+      ],
+      "program": "bc08233d92f4721a8a652a00c4f14355c325ad554c75cef3cc5fea0b3508fb1c",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 25,
+      "trial": 1,
+      "variant": "seed",
+      "witness": "aff662f0dbaf3744d9f087858ddcb40f5d2b0a91fff20cbca028ec353198958c"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "max_abs_error": 4.1648069449264325e-13,
+      "name": "fork64-reordered",
+      "outputs": [
+        11,
+        14
+      ],
+      "program": "0c5edbed08b2e8fa29d1d2c663b03938a2b63ca92db7c54601e41bdb6e1fd9e2",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 14,
+      "trial": 1,
+      "variant": "winner",
+      "witness": "71b387a46e07393db08e0376b76662f31cf9882836023f64c4d5a0ddfe4de12c"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "max_abs_error": 1.2136958105202211e-12,
+      "name": "fork64-reordered",
+      "outputs": [
+        12,
+        25
+      ],
+      "program": "bc08233d92f4721a8a652a00c4f14355c325ad554c75cef3cc5fea0b3508fb1c",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 25,
+      "trial": 2,
+      "variant": "seed",
+      "witness": "aff662f0dbaf3744d9f087858ddcb40f5d2b0a91fff20cbca028ec353198958c"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "max_abs_error": 4.2876085587530866e-13,
+      "name": "fork64-reordered",
+      "outputs": [
+        11,
+        14
+      ],
+      "program": "0c5edbed08b2e8fa29d1d2c663b03938a2b63ca92db7c54601e41bdb6e1fd9e2",
+      "source": "e0036f22c8ea0fcfeef07729e6e0ed18ab24ba95f3c288e446ad847a3390a039",
+      "steps": 14,
+      "trial": 2,
+      "variant": "winner",
+      "witness": "71b387a46e07393db08e0376b76662f31cf9882836023f64c4d5a0ddfe4de12c"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 8.293088438193763e-13,
+      "name": "batch2",
+      "outputs": [
+        12
+      ],
+      "program": "5d00f3791302a09930596ccaa10a13ce04d62fdaa9d7bf954307855cfda66755",
+      "source": "fdb6f6ec29942266375c587517652035cdaf273d9523abac1a039fe5707c8d6e",
+      "steps": 12,
+      "trial": 0,
+      "variant": "seed",
+      "witness": "e399684678a2a18ec1013d6b3bc9ed7ee9c2bc5170fffa225b352d1db1d44c08"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1
+      ],
+      "max_abs_error": 5.351691312327489e-13,
+      "name": "batch2",
+      "outputs": [
+        11
+      ],
+      "program": "b44c96bb04078b575f8d48f16f5bf44c7143c772f93ec05d7cf305717468393a",
+      "source": "fdb6f6ec29942266375c587517652035cdaf273d9523abac1a039fe5707c8d6e",
+      "steps": 11,
+      "trial": 0,
+      "variant": "winner",
+      "witness": "0a550723f3b666c5d5c3d0468d1ffeaf7fc6982ed2c1f57d76d7d7e83938c230"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 1.2249645742201665e-12,
+      "name": "batch2",
+      "outputs": [
+        12
+      ],
+      "program": "5d00f3791302a09930596ccaa10a13ce04d62fdaa9d7bf954307855cfda66755",
+      "source": "fdb6f6ec29942266375c587517652035cdaf273d9523abac1a039fe5707c8d6e",
+      "steps": 12,
+      "trial": 1,
+      "variant": "seed",
+      "witness": "e399684678a2a18ec1013d6b3bc9ed7ee9c2bc5170fffa225b352d1db1d44c08"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1
+      ],
+      "max_abs_error": 5.33739719088544e-13,
+      "name": "batch2",
+      "outputs": [
+        11
+      ],
+      "program": "b44c96bb04078b575f8d48f16f5bf44c7143c772f93ec05d7cf305717468393a",
+      "source": "fdb6f6ec29942266375c587517652035cdaf273d9523abac1a039fe5707c8d6e",
+      "steps": 11,
+      "trial": 1,
+      "variant": "winner",
+      "witness": "0a550723f3b666c5d5c3d0468d1ffeaf7fc6982ed2c1f57d76d7d7e83938c230"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 4.740192899712294e-13,
+      "name": "batch2",
+      "outputs": [
+        12
+      ],
+      "program": "5d00f3791302a09930596ccaa10a13ce04d62fdaa9d7bf954307855cfda66755",
+      "source": "fdb6f6ec29942266375c587517652035cdaf273d9523abac1a039fe5707c8d6e",
+      "steps": 12,
+      "trial": 2,
+      "variant": "seed",
+      "witness": "e399684678a2a18ec1013d6b3bc9ed7ee9c2bc5170fffa225b352d1db1d44c08"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1
+      ],
+      "max_abs_error": 4.972133815783764e-13,
+      "name": "batch2",
+      "outputs": [
+        11
+      ],
+      "program": "b44c96bb04078b575f8d48f16f5bf44c7143c772f93ec05d7cf305717468393a",
+      "source": "fdb6f6ec29942266375c587517652035cdaf273d9523abac1a039fe5707c8d6e",
+      "steps": 11,
+      "trial": 2,
+      "variant": "winner",
+      "witness": "0a550723f3b666c5d5c3d0468d1ffeaf7fc6982ed2c1f57d76d7d7e83938c230"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_abs_error": 1.526877582702646e-13,
+      "name": "square",
+      "outputs": [
+        9
+      ],
+      "program": "7d6a5b777147c411be6eb8368e5e0d3d5736b2bd0cc2bce9e5fd6a6500715d35",
+      "source": "5e9fe404a9b828ed3da9db93e5b9056777b25873f8a8c5546801f3152c6b72bf",
+      "steps": 9,
+      "trial": 0,
+      "variant": "seed",
+      "witness": "3320aaf149ab1a4b8c891c6c73d8fefb2646ecca9f77e03bbe4ca18ef6ed1d3a"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 1.7346844446985976e-13,
+      "name": "square",
+      "outputs": [
+        8
+      ],
+      "program": "38735a60854c508613a937426e9dd5a818dd3791e5e12c35e1ab03a7bade3325",
+      "source": "5e9fe404a9b828ed3da9db93e5b9056777b25873f8a8c5546801f3152c6b72bf",
+      "steps": 8,
+      "trial": 0,
+      "variant": "winner",
+      "witness": "2e9a15770767f3ab7c9a738b9df35f05821a8633d163d4156e431673be7d26a6"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_abs_error": 1.6500082550274797e-13,
+      "name": "square",
+      "outputs": [
+        9
+      ],
+      "program": "7d6a5b777147c411be6eb8368e5e0d3d5736b2bd0cc2bce9e5fd6a6500715d35",
+      "source": "5e9fe404a9b828ed3da9db93e5b9056777b25873f8a8c5546801f3152c6b72bf",
+      "steps": 9,
+      "trial": 1,
+      "variant": "seed",
+      "witness": "3320aaf149ab1a4b8c891c6c73d8fefb2646ecca9f77e03bbe4ca18ef6ed1d3a"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 2.0763772645704393e-13,
+      "name": "square",
+      "outputs": [
+        8
+      ],
+      "program": "38735a60854c508613a937426e9dd5a818dd3791e5e12c35e1ab03a7bade3325",
+      "source": "5e9fe404a9b828ed3da9db93e5b9056777b25873f8a8c5546801f3152c6b72bf",
+      "steps": 8,
+      "trial": 1,
+      "variant": "winner",
+      "witness": "2e9a15770767f3ab7c9a738b9df35f05821a8633d163d4156e431673be7d26a6"
+    },
+    {
+      "levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_abs_error": 1.638219995856588e-13,
+      "name": "square",
+      "outputs": [
+        9
+      ],
+      "program": "7d6a5b777147c411be6eb8368e5e0d3d5736b2bd0cc2bce9e5fd6a6500715d35",
+      "source": "5e9fe404a9b828ed3da9db93e5b9056777b25873f8a8c5546801f3152c6b72bf",
+      "steps": 9,
+      "trial": 2,
+      "variant": "seed",
+      "witness": "3320aaf149ab1a4b8c891c6c73d8fefb2646ecca9f77e03bbe4ca18ef6ed1d3a"
+    },
+    {
+      "levels": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "max_abs_error": 1.548030705901017e-13,
+      "name": "square",
+      "outputs": [
+        8
+      ],
+      "program": "38735a60854c508613a937426e9dd5a818dd3791e5e12c35e1ab03a7bade3325",
+      "source": "5e9fe404a9b828ed3da9db93e5b9056777b25873f8a8c5546801f3152c6b72bf",
+      "steps": 8,
+      "trial": 2,
+      "variant": "winner",
+      "witness": "2e9a15770767f3ab7c9a738b9df35f05821a8633d163d4156e431673be7d26a6"
+    }
+  ],
+  "settings": {
+    "bound": 0.1,
+    "depth": 3,
+    "seed": 2501,
+    "threads": 1,
+    "tolerance": 1e-06,
+    "trials": 3
+  }
+}

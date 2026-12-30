@@ -1,0 +1,17 @@
+source,case,seed_ops,S_ops,Z_ops,A_ops,F_ops,P_ops,J_ops,hand_ops,no_reuse_J,tree_J,coarse_A,J_origin,J_rotations,J_masks,J_depth,J_peak_live,J_work,same_F,same_P,beats_ZFH
+upstream,unary-sum-over-the-first-dim,5,5,5,5,5,5,5,,5,5,5,input,2,1,1,3,1514,True,True,False
+upstream,unary-sum-over-a-middle-dim,7,7,7,7,7,7,7,,7,7,7,input,3,1,1,3,1022,True,True,False
+upstream,unary-sum-twice,12,12,12,11,11,11,11,11,11,11,12,input,5,1,1,3,1666,True,True,False
+upstream,unary-sum-then-matmul,13,13,13,13,13,13,13,,13,13,13,input,5,2,3,3,2986,True,True,False
+upstream,unary-sum-then-transpose,5,5,5,5,5,5,5,,5,5,5,input,2,1,1,3,1514,True,True,False
+upstream,unary-reshape-then-sum,3,3,3,3,3,3,3,,3,3,3,input,1,1,1,3,902,True,True,False
+upstream,unary-slice-with-a-step,46,46,46,46,46,46,46,,46,46,46,input,15,16,1,4,5402,True,True,False
+upstream,unary-slice-with-a-start,11,11,11,11,11,11,11,,11,11,11,input,4,4,1,4,3030,True,True,False
+upstream,unary-negative-index,2,2,2,2,2,2,2,,2,2,2,input,1,1,1,2,1380,True,True,False
+upstream,regression-sum11-256,14,14,14,13,13,13,13,13,13,13,14,input,6,1,1,3,10674,True,True,False
+upstream,regression-multi-slice,95,95,95,95,95,95,95,,95,95,95,input,32,32,1,4,29438,True,True,False
+constructed,fork64,25,15,15,14,14,14,14,14,20,14,15,tree,6,2,1,4,1996,True,True,False
+constructed,fork256,31,19,19,18,18,18,18,,24,18,19,tree,8,2,1,4,11840,True,True,False
+constructed,fork64-reordered,25,15,15,14,14,14,14,14,20,20,15,cover,6,2,1,4,1996,True,True,False
+constructed,batch2,12,12,12,11,11,11,11,11,11,11,12,input,5,1,1,3,874,True,True,False
+constructed,square,9,9,9,8,8,8,8,8,8,8,9,input,3,0,2,3,345,True,True,False

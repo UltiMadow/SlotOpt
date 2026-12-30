@@ -1,0 +1,43 @@
+{
+  "base": "d80348985315a2392b11a1291ef71a5c823169db",
+  "upstream": 11,
+  "controls": [
+    "fork64",
+    "fork256",
+    "fork64-reordered",
+    "batch2",
+    "square"
+  ],
+  "limits": {
+    "structures": 32,
+    "probes": 65536,
+    "work": 10000000
+  },
+  "policies": [
+    "S",
+    "Z",
+    "A",
+    "F",
+    "P",
+    "J"
+  ],
+  "cost": [
+    "products+masks",
+    "rotations",
+    "depth",
+    "additions",
+    "squares",
+    "distinct offsets"
+  ],
+  "selection": "Pareto improvements relative to input only. Break ties by lexicographic counts then enumeration order.",
+  "decision": "Two independent development graphs beating Z, F and matched H, and one strict winner missed by P. Missing matched H is not a win.",
+  "lean": "leanprover/lean4:v4.19.0",
+  "ckks": {
+    "seed": 2501,
+    "trials": 3,
+    "depth": 3,
+    "bound": 0.1,
+    "tolerance": 0.000001,
+    "threads": 1
+  }
+}

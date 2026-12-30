@@ -6,6 +6,27 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Can we discover reusable partial sums?
+
+[Phase 25](docs/partial-sum-search.md) automatically reconstructs the
+14-instruction two-output program from its 25-instruction seed. Changing
+the order of the first reduction tests whether sharing depends on an
+identical instruction prefix. Try it with the project environment active.
+
+```bash
+d="$(mktemp -d)"
+python -m slotopt.optimize_sums examples/phase25/fork64-reordered-seed "$d/winner"
+python -S -m slotopt.replay "$d"/winner/{source,program,witness}.json
+python -m slotopt.execute "$d"/winner/{source,program,witness}.json --depth 3
+```
+
+The [Lean 4 proof](proofs/SlotDemand.lean) covers backward demand and
+conditional mask erasure, including read rewiring on a specific shared
+suffix. The Python search is bounded. Forward fusion and post-selection
+matched its selected programs on all 16 development and control graphs.
+
+[Walkthrough (Chinese)](docs/partial-sum-search.md) · [Counts](results/phase25/comparison.csv) · [Reproduction](docs/phases/25.md) · [Proof check](results/phase25/lean.txt)
+
 ## Can the checker verify a sum without weight instructions?
 
 [Phase 24](docs/unit-sums.md) tracks how often each logical input
