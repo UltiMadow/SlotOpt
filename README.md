@@ -16,6 +16,13 @@ consumer restored all obligations in the small control.
 
 [Repeat the study](docs/phase22-reproduction.md) · [Paired results](results/phase22/paired.svg) · [Clean repeat](results/phase22/repeat)
 
+**After Phase 22** · [Research review](docs/research-round2.md) · [Reproducible examples](docs/round2-probes.md) · [Proposed Phases 23–28](docs/roadmap-23-28.md) (Chinese)
+
+The same pruned 128-wide program also passes validation when its unspecified
+intermediate slots are required to be zero. The next study asks when
+leaving slots unspecified saves work beyond zero filling, mask folding
+and alternative layouts, especially after a segmented sum.
+
 Try the intentionally incorrect [two-consumer example](examples/phase22).
 This command should exit with status 1 and identify a read of an
 unspecified slot in node 4.
