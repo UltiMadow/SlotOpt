@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="820" viewBox="0 0 960 820" role="img">
+<title>Paired online savings for context-aware layout selection</title>
+<desc>Two environments, one host. In the primary group 8 wins and 4 identical deployments. In the supplemental group 3 wins and 15 identical deployments.</desc>
+<rect width="960" height="820" fill="#fff"/>
+<g font-family="Segoe UI, DejaVu Sans, sans-serif">
+<text x="32" y="42" fill="#152f46" font-size="26" font-weight="700" text-anchor="start">When does choosing the context change the layout?</text>
+<text x="32" y="73" fill="#53697b" font-size="17" font-weight="400" text-anchor="start">Online time saved per input by the joint plan chosen for 100 calls</text>
+<path d="M32 106 L58 106" stroke="#006d73" stroke-width="4"/>
+<text x="66" y="111" fill="#006d73" font-size="14" font-weight="600" text-anchor="start">First run</text>
+<path d="M172 106 L198 106" stroke="#8046a5" stroke-width="4"/>
+<text x="206" y="111" fill="#8046a5" font-size="14" font-weight="600" text-anchor="start">Repeat</text>
+<text x="332" y="111" fill="#53697b" font-size="14" font-weight="400" text-anchor="start">Each dot is the median paired saving divided by median baseline time.</text>
+<path d="M264 143 L264 733" stroke="#8499ac" stroke-width="1"/>
+<text x="264" y="139" fill="#53697b" font-size="13" font-weight="400" text-anchor="middle">0%</text>
+<path d="M374 143 L374 733" stroke="#d6e0e6" stroke-width="1"/>
+<text x="374" y="139" fill="#53697b" font-size="13" font-weight="400" text-anchor="middle">10%</text>
+<path d="M484 143 L484 733" stroke="#d6e0e6" stroke-width="1"/>
+<text x="484" y="139" fill="#53697b" font-size="13" font-weight="400" text-anchor="middle">20%</text>
+<path d="M594 143 L594 733" stroke="#d6e0e6" stroke-width="1"/>
+<text x="594" y="139" fill="#53697b" font-size="13" font-weight="400" text-anchor="middle">30%</text>
+<path d="M704 143 L704 733" stroke="#d6e0e6" stroke-width="1"/>
+<text x="704" y="139" fill="#53697b" font-size="13" font-weight="400" text-anchor="middle">40%</text>
+<path d="M814 143 L814 733" stroke="#d6e0e6" stroke-width="1"/>
+<text x="814" y="139" fill="#53697b" font-size="13" font-weight="400" text-anchor="middle">50%</text>
+<text x="864" y="139" fill="#53697b" font-size="13" font-weight="400" text-anchor="middle">Depth</text>
+<rect x="24" y="151" width="912" height="30" rx="3" fill="#eef3f6"/>
+<text x="33" y="172" fill="#152f46" font-size="15" font-weight="650" text-anchor="start">Primary   /   Select at depth 4, then shrink   ·   12 DAGs</text>
+<text x="34" y="206" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">fork-b1</text>
+<text x="864" y="206" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">4 → 2</text>
+<path d="M264 196 L693.31 196" stroke="#006d73" stroke-width="2"/>
+<circle cx="693.31" cy="196" r="4" fill="#006d73"/>
+<path d="M264 206 L707.97 206" stroke="#8046a5" stroke-width="2"/>
+<circle cx="707.97" cy="206" r="4" fill="#8046a5"/>
+<text x="34" y="238" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">fork-b2</text>
+<text x="864" y="238" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">4 → 2</text>
+<path d="M264 228 L704.73 228" stroke="#006d73" stroke-width="2"/>
+<circle cx="704.73" cy="228" r="4" fill="#006d73"/>
+<path d="M264 238 L719.88 238" stroke="#8046a5" stroke-width="2"/>
+<circle cx="719.88" cy="238" r="4" fill="#8046a5"/>
+<text x="34" y="270" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">residual-b1</text>
+<text x="864" y="270" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">4 → 3</text>
+<path d="M264 260 L514.09 260" stroke="#006d73" stroke-width="2"/>
+<circle cx="514.09" cy="260" r="4" fill="#006d73"/>
+<path d="M264 270 L496.99 270" stroke="#8046a5" stroke-width="2"/>
+<circle cx="496.99" cy="270" r="4" fill="#8046a5"/>
+<text x="34" y="302" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">residual-b2</text>
+<text x="864" y="302" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">4 → 3</text>
+<path d="M264 292 L437.51 292" stroke="#006d73" stroke-width="2"/>
+<circle cx="437.51" cy="292" r="4" fill="#006d73"/>
+<path d="M264 302 L433.8 302" stroke="#8046a5" stroke-width="2"/>
+<circle cx="433.8" cy="302" r="4" fill="#8046a5"/>
+<text x="34" y="334" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">pin-b1</text>
+<text x="864" y="334" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">3 → 3</text>
+<text x="276" y="334" fill="#53697b" font-size="13" font-weight="400" text-anchor="start">Identical deployment</text>
+<text x="34" y="366" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">pin-b2</text>
+<text x="864" y="366" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">3 → 3</text>
+<text x="276" y="366" fill="#53697b" font-size="13" font-weight="400" text-anchor="start">Identical deployment</text>
+<text x="34" y="398" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">dual-b1</text>
+<text x="864" y="398" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">4 → 3</text>
+<path d="M264 388 L415.79 388" stroke="#006d73" stroke-width="2"/>
+<circle cx="415.79" cy="388" r="4" fill="#006d73"/>
+<path d="M264 398 L424.76 398" stroke="#8046a5" stroke-width="2"/>
+<circle cx="424.76" cy="398" r="4" fill="#8046a5"/>
+<text x="34" y="430" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">dual-b2</text>
+<text x="864" y="430" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">4 → 3</text>
+<path d="M264 420 L427.46 420" stroke="#006d73" stroke-width="2"/>
+<circle cx="427.46" cy="420" r="4" fill="#006d73"/>
+<path d="M264 430 L368.89 430" stroke="#8046a5" stroke-width="2"/>
+<circle cx="368.89" cy="430" r="4" fill="#8046a5"/>
+<text x="34" y="462" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">wide-b1</text>
+<text x="864" y="462" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">3 → 3</text>
+<text x="276" y="462" fill="#53697b" font-size="13" font-weight="400" text-anchor="start">Identical deployment</text>
+<text x="34" y="494" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">wide-b2</text>
+<text x="864" y="494" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">3 → 3</text>
+<text x="276" y="494" fill="#53697b" font-size="13" font-weight="400" text-anchor="start">Identical deployment</text>
+<text x="34" y="526" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">bypass-b1</text>
+<text x="864" y="526" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">3 → 2</text>
+<path d="M264 516 L489.5 516" stroke="#006d73" stroke-width="2"/>
+<circle cx="489.5" cy="516" r="4" fill="#006d73"/>
+<path d="M264 526 L449.77 526" stroke="#8046a5" stroke-width="2"/>
+<circle cx="449.77" cy="526" r="4" fill="#8046a5"/>
+<text x="34" y="558" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">bypass-b2</text>
+<text x="864" y="558" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">3 → 2</text>
+<path d="M264 548 L457.63 548" stroke="#006d73" stroke-width="2"/>
+<circle cx="457.63" cy="548" r="4" fill="#006d73"/>
+<path d="M264 558 L516.27 558" stroke="#8046a5" stroke-width="2"/>
+<circle cx="516.27" cy="558" r="4" fill="#8046a5"/>
+<rect x="24" y="585" width="912" height="30" rx="3" fill="#eef3f6"/>
+<text x="33" y="606" fill="#152f46" font-size="15" font-weight="650" text-anchor="start">Supplement   /   Start at the shallowest feasible depth   ·   3 of 18 DAGs differ</text>
+<text x="34" y="640" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">residual-32-32</text>
+<text x="864" y="640" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">2 → 3</text>
+<path d="M264 630 L496.39 630" stroke="#006d73" stroke-width="2"/>
+<circle cx="496.39" cy="630" r="4" fill="#006d73"/>
+<path d="M264 640 L481.52 640" stroke="#8046a5" stroke-width="2"/>
+<circle cx="481.52" cy="640" r="4" fill="#8046a5"/>
+<text x="34" y="672" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">residual-64-32</text>
+<text x="864" y="672" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">2 → 3</text>
+<path d="M264 662 L356.89 662" stroke="#006d73" stroke-width="2"/>
+<circle cx="356.89" cy="662" r="4" fill="#006d73"/>
+<path d="M264 672 L381.97 672" stroke="#8046a5" stroke-width="2"/>
+<circle cx="381.97" cy="672" r="4" fill="#8046a5"/>
+<text x="34" y="704" fill="#152f46" font-size="14" font-weight="550" text-anchor="start">residual-64-64</text>
+<text x="864" y="704" fill="#53697b" font-size="14" font-weight="500" text-anchor="middle">2 → 3</text>
+<path d="M264 694 L691.03 694" stroke="#006d73" stroke-width="2"/>
+<circle cx="691.03" cy="694" r="4" fill="#006d73"/>
+<path d="M264 704 L661.82 704" stroke="#8046a5" stroke-width="2"/>
+<circle cx="661.82" cy="704" r="4" fill="#8046a5"/>
+<text x="32" y="766" fill="#53697b" font-size="14" font-weight="400" text-anchor="start">The 15 other supplemental DAGs emitted identical deployments. Depth labels show baseline → joint.</text>
+<text x="32" y="794" fill="#53697b" font-size="14" font-weight="400" text-anchor="start">One warmup and 15 paired inputs per environment. Per-case intervals and setup times are in the CSV files.</text>
+</g>
+</svg>

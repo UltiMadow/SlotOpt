@@ -6,6 +6,20 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Which context should a DAG use?
+
+[Phase 28](docs/context-aware.md) jointly selects layouts, BSGS widths and
+a single calibrated CKKS context. On 12 generated DAGs it saved a median
+15.32% and 15.03% online against optimizing at depth 4 and shrinking afterward.
+Starting at the shallowest feasible context matched every selected deployment
+on those cases. On a separate 18-case width sweep, buying one extra level for
+layout conversion won in three cases, with identical deployments in the other
+15. See [reproduction](docs/phases/28.md) and [paired measurements](results/phase28/analysis/paired.csv).
+
+```bash
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -m examples.contextual artifacts/fork28 --demo fork-b1 --calls 100 --execute
+```
+
 ## Does lowering multiplication depth speed up CKKS?
 
 [Phase 27](docs/held-evaluation.md) evaluates two held-out tensor templates

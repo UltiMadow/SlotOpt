@@ -1,0 +1,60 @@
+{
+  "base": "7f612f436b667361ca4a9e2ba4b86cf7548b6fae",
+  "depths": [
+    2,
+    3,
+    4
+  ],
+  "slots": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "features": 8,
+  "batches": [
+    1,
+    2
+  ],
+  "widths": [
+    2,
+    4
+  ],
+  "families": [
+    "fork",
+    "residual",
+    "pin",
+    "dual",
+    "wide",
+    "bypass"
+  ],
+  "seed": 28031,
+  "compile_repeats": 3,
+  "calibration": 11,
+  "setup_repeats": 3,
+  "rounds": 15,
+  "bootstrap": 10000,
+  "threads": 1,
+  "bound": 0.1,
+  "tolerance": 0.000001,
+  "contexts": "single shared context per graph, FLEXIBLEAUTOEXT, scaling modulus 50",
+  "transition_limit": 1000000,
+  "validation": 60000000,
+  "policies": [
+    "joint100",
+    "post",
+    "fixed",
+    "joint1",
+    "shallow",
+    "canonical"
+  ],
+  "primary": [
+    "post",
+    "joint100"
+  ],
+  "R": [
+    1,
+    100
+  ],
+  "timeout_s": 900
+}
