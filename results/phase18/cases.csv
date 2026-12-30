@@ -1,0 +1,313 @@
+group,case,semantic,status,work,first_difference,detail
+original,hand,equal,ACCEPT,94,,all block and output obligations discharged
+original,single-n2-B1-b1,equal,ACCEPT,50,,all block and output obligations discharged
+original,ffn3-n2-B1-b1,equal,ACCEPT,378,,all block and output obligations discharged
+original,ffn4-n2-B1-b1,equal,ACCEPT,414,,all block and output obligations discharged
+original,single-n2-B1-b2,equal,ACCEPT,50,,all block and output obligations discharged
+original,ffn3-n2-B1-b2,equal,ACCEPT,370,,all block and output obligations discharged
+original,ffn4-n2-B1-b2,equal,ACCEPT,414,,all block and output obligations discharged
+original,single-n2-B2-b1,equal,ACCEPT,92,,all block and output obligations discharged
+original,ffn3-n2-B2-b1,equal,ACCEPT,718,,all block and output obligations discharged
+original,ffn4-n2-B2-b1,equal,ACCEPT,782,,all block and output obligations discharged
+original,single-n2-B2-b2,equal,ACCEPT,92,,all block and output obligations discharged
+original,ffn3-n2-B2-b2,equal,ACCEPT,702,,all block and output obligations discharged
+original,ffn4-n2-B2-b2,equal,ACCEPT,782,,all block and output obligations discharged
+original,single-n3-B1-b1,equal,ACCEPT,110,,all block and output obligations discharged
+original,ffn3-n3-B1-b1,equal,ACCEPT,824,,all block and output obligations discharged
+original,ffn4-n3-B1-b1,equal,ACCEPT,908,,all block and output obligations discharged
+original,single-n3-B1-b2,equal,ACCEPT,110,,all block and output obligations discharged
+original,ffn3-n3-B1-b2,equal,ACCEPT,812,,all block and output obligations discharged
+original,ffn4-n3-B1-b2,equal,ACCEPT,908,,all block and output obligations discharged
+original,single-n3-B1-b3,equal,ACCEPT,110,,all block and output obligations discharged
+original,ffn3-n3-B1-b3,equal,ACCEPT,800,,all block and output obligations discharged
+original,ffn4-n3-B1-b3,equal,ACCEPT,908,,all block and output obligations discharged
+original,single-n3-B2-b1,equal,ACCEPT,204,,all block and output obligations discharged
+original,ffn3-n3-B2-b1,equal,ACCEPT,1574,,all block and output obligations discharged
+original,ffn4-n3-B2-b1,equal,ACCEPT,1724,,all block and output obligations discharged
+original,single-n3-B2-b2,equal,ACCEPT,204,,all block and output obligations discharged
+original,ffn3-n3-B2-b2,equal,ACCEPT,1550,,all block and output obligations discharged
+original,ffn4-n3-B2-b2,equal,ACCEPT,1724,,all block and output obligations discharged
+original,single-n3-B2-b3,equal,ACCEPT,204,,all block and output obligations discharged
+original,ffn3-n3-B2-b3,equal,ACCEPT,1526,,all block and output obligations discharged
+original,ffn4-n3-B2-b3,equal,ACCEPT,1724,,all block and output obligations discharged
+original,single-n4-B1-b1,equal,ACCEPT,192,,all block and output obligations discharged
+original,ffn3-n4-B1-b1,equal,ACCEPT,1442,,all block and output obligations discharged
+original,ffn4-n4-B1-b1,equal,ACCEPT,1594,,all block and output obligations discharged
+original,single-n4-B1-b2,equal,ACCEPT,191,,all block and output obligations discharged
+original,ffn3-n4-B1-b2,equal,ACCEPT,1408,,all block and output obligations discharged
+original,ffn4-n4-B1-b2,equal,ACCEPT,1592,,all block and output obligations discharged
+original,single-n4-B1-b3,equal,ACCEPT,192,,all block and output obligations discharged
+original,ffn3-n4-B1-b3,equal,ACCEPT,1410,,all block and output obligations discharged
+original,ffn4-n4-B1-b3,equal,ACCEPT,1594,,all block and output obligations discharged
+original,single-n4-B1-b4,equal,ACCEPT,192,,all block and output obligations discharged
+original,ffn3-n4-B1-b4,equal,ACCEPT,1394,,all block and output obligations discharged
+original,ffn4-n4-B1-b4,equal,ACCEPT,1594,,all block and output obligations discharged
+original,single-n4-B2-b1,equal,ACCEPT,358,,all block and output obligations discharged
+original,ffn3-n4-B2-b1,equal,ACCEPT,2762,,all block and output obligations discharged
+original,ffn4-n4-B2-b1,equal,ACCEPT,3034,,all block and output obligations discharged
+original,single-n4-B2-b2,equal,ACCEPT,357,,all block and output obligations discharged
+original,ffn3-n4-B2-b2,equal,ACCEPT,2696,,all block and output obligations discharged
+original,ffn4-n4-B2-b2,equal,ACCEPT,3032,,all block and output obligations discharged
+original,single-n4-B2-b3,equal,ACCEPT,358,,all block and output obligations discharged
+original,ffn3-n4-B2-b3,equal,ACCEPT,2698,,all block and output obligations discharged
+original,ffn4-n4-B2-b3,equal,ACCEPT,3034,,all block and output obligations discharged
+original,single-n4-B2-b4,equal,ACCEPT,358,,all block and output obligations discharged
+original,ffn3-n4-B2-b4,equal,ACCEPT,2666,,all block and output obligations discharged
+original,ffn4-n4-B2-b4,equal,ACCEPT,3034,,all block and output obligations discharged
+original,single-n8-B1-b1,equal,ACCEPT,740,,all block and output obligations discharged
+original,ffn3-n8-B1-b1,equal,ACCEPT,5634,,all block and output obligations discharged
+original,ffn4-n8-B1-b1,equal,ACCEPT,6258,,all block and output obligations discharged
+original,single-n8-B1-b2,equal,ACCEPT,737,,all block and output obligations discharged
+original,ffn3-n8-B1-b2,equal,ACCEPT,5500,,all block and output obligations discharged
+original,ffn4-n8-B1-b2,equal,ACCEPT,6252,,all block and output obligations discharged
+original,single-n8-B1-b3,equal,ACCEPT,737,,all block and output obligations discharged
+original,ffn3-n8-B1-b3,equal,ACCEPT,5468,,all block and output obligations discharged
+original,ffn4-n8-B1-b3,equal,ACCEPT,6252,,all block and output obligations discharged
+original,single-n8-B1-b4,equal,ACCEPT,737,,all block and output obligations discharged
+original,ffn3-n8-B1-b4,equal,ACCEPT,5436,,all block and output obligations discharged
+original,ffn4-n8-B1-b4,equal,ACCEPT,6252,,all block and output obligations discharged
+original,single-n8-B1-b5,equal,ACCEPT,738,,all block and output obligations discharged
+original,ffn3-n8-B1-b5,equal,ACCEPT,5438,,all block and output obligations discharged
+original,ffn4-n8-B1-b5,equal,ACCEPT,6254,,all block and output obligations discharged
+original,single-n8-B1-b6,equal,ACCEPT,739,,all block and output obligations discharged
+original,ffn3-n8-B1-b6,equal,ACCEPT,5440,,all block and output obligations discharged
+original,ffn4-n8-B1-b6,equal,ACCEPT,6256,,all block and output obligations discharged
+original,single-n8-B1-b7,equal,ACCEPT,740,,all block and output obligations discharged
+original,ffn3-n8-B1-b7,equal,ACCEPT,5442,,all block and output obligations discharged
+original,ffn4-n8-B1-b7,equal,ACCEPT,6258,,all block and output obligations discharged
+original,single-n8-B1-b8,equal,ACCEPT,740,,all block and output obligations discharged
+original,ffn3-n8-B1-b8,equal,ACCEPT,5410,,all block and output obligations discharged
+original,ffn4-n8-B1-b8,equal,ACCEPT,6258,,all block and output obligations discharged
+original,single-n8-B2-b1,equal,ACCEPT,1394,,all block and output obligations discharged
+original,ffn3-n8-B2-b1,equal,ACCEPT,10834,,all block and output obligations discharged
+original,ffn4-n8-B2-b1,equal,ACCEPT,11954,,all block and output obligations discharged
+original,single-n8-B2-b2,equal,ACCEPT,1391,,all block and output obligations discharged
+original,ffn3-n8-B2-b2,equal,ACCEPT,10572,,all block and output obligations discharged
+original,ffn4-n8-B2-b2,equal,ACCEPT,11948,,all block and output obligations discharged
+original,single-n8-B2-b3,equal,ACCEPT,1391,,all block and output obligations discharged
+original,ffn3-n8-B2-b3,equal,ACCEPT,10508,,all block and output obligations discharged
+original,ffn4-n8-B2-b3,equal,ACCEPT,11948,,all block and output obligations discharged
+original,single-n8-B2-b4,equal,ACCEPT,1391,,all block and output obligations discharged
+original,ffn3-n8-B2-b4,equal,ACCEPT,10444,,all block and output obligations discharged
+original,ffn4-n8-B2-b4,equal,ACCEPT,11948,,all block and output obligations discharged
+original,single-n8-B2-b5,equal,ACCEPT,1392,,all block and output obligations discharged
+original,ffn3-n8-B2-b5,equal,ACCEPT,10446,,all block and output obligations discharged
+original,ffn4-n8-B2-b5,equal,ACCEPT,11950,,all block and output obligations discharged
+original,single-n8-B2-b6,equal,ACCEPT,1393,,all block and output obligations discharged
+original,ffn3-n8-B2-b6,equal,ACCEPT,10448,,all block and output obligations discharged
+original,ffn4-n8-B2-b6,equal,ACCEPT,11952,,all block and output obligations discharged
+original,single-n8-B2-b7,equal,ACCEPT,1394,,all block and output obligations discharged
+original,ffn3-n8-B2-b7,equal,ACCEPT,10450,,all block and output obligations discharged
+original,ffn4-n8-B2-b7,equal,ACCEPT,11954,,all block and output obligations discharged
+original,single-n8-B2-b8,equal,ACCEPT,1394,,all block and output obligations discharged
+original,ffn3-n8-B2-b8,equal,ACCEPT,10386,,all block and output obligations discharged
+original,ffn4-n8-B2-b8,equal,ACCEPT,11954,,all block and output obligations discharged
+original,fork,equal,ACCEPT,1599,,all block and output obligations discharged
+mutation,hand-r1-shift,different,REJECT,42,"(0, 0, (0, 0), 5, 8)","node 1: slot 0, r3, input slot 2: expected label 1, got 2"
+mutation,hand-r2-weight0,different,REJECT,32,"(0, 0, (0, 0), 5, 11)","node 1: r2, slot 0: label 1 expects 1, got 2"
+mutation,hand-r2-weight1,different,REJECT,32,"(0, 0, (0, 1), -2, 4)","node 1: r2, slot 1: label 4 expects -1, got 0"
+mutation,hand-r2-weight2,different,REJECT,32,"(0, 1, (0, 0), 5, 11)","node 1: r2, slot 2: label 1 expects 1, got 2"
+mutation,hand-r2-weight3,different,REJECT,32,"(0, 2, (0, 1), -2, 4)","node 1: r2, slot 3: label 4 expects -1, got 0"
+mutation,hand-r3-weight0,different,REJECT,36,"(0, 0, (0, 1), -2, 2)","node 1: r3, slot 0: label 2 expects 1, got 2"
+mutation,hand-r3-weight1,different,REJECT,36,"(0, 0, (0, 0), 5, 14)","node 1: r3, slot 1: label 3 expects 1, got 2"
+mutation,hand-r3-weight2,different,REJECT,36,"(0, 1, (0, 1), -2, 2)","node 1: r3, slot 2: label 2 expects 1, got 2"
+mutation,hand-r3-weight3,different,REJECT,36,"(0, 2, (0, 0), 5, 14)","node 1: r3, slot 3: label 3 expects 1, got 2"
+mutation,hand-r4-repeat1,different,REJECT,43,"(0, 0, (0, 0), 5, 12)","node 1: slot 0, r3, input slot 1: duplicate feature 1"
+mutation,hand-r4-repeat2,different,REJECT,41,"(0, 0, (0, 0), 5, 8)","node 1: slot 0, r2, input slot 0: duplicate feature 0"
+mutation,hand-r5-twice,different,REJECT,60,"(0, 0, (0,), 0, 10)",node 2: expected vector of width 2
+mutation,hand-r6-weight0,different,REJECT,66,"(0, 0, (0, 0), 5, 6)","node 3: r6, slot 0: label 1 expects 2, got 3"
+mutation,hand-r6-weight1,different,REJECT,66,"(0, 0, (0, 0), 5, 6)","node 3: r6, slot 1: label 2 expects 3, got 4"
+mutation,hand-r6-weight2,different,REJECT,66,"(0, 1, (0, 0), 5, 6)","node 3: r6, slot 2: label 1 expects 2, got 3"
+mutation,hand-r6-weight3,different,REJECT,66,"(0, 2, (0, 0), 5, 6)","node 3: r6, slot 3: label 2 expects 3, got 4"
+mutation,hand-r7-shift,different,REJECT,72,"(0, 0, (0, 0), 5, 4)","node 3: slot 0, r6, input slot 2: duplicate feature 0"
+mutation,hand-r8-repeat1,different,REJECT,73,"(0, 0, (0, 0), 5, 6)","node 3: slot 0, r6, input slot 1: duplicate feature 1"
+mutation,hand-r8-repeat2,different,REJECT,71,"(0, 0, (0, 0), 5, 4)","node 3: slot 0, r6, input slot 0: duplicate feature 0"
+mutation,hand-node1-unknown,equal,REJECT,54,,"node 2: r5, slot 0: square cannot use Special.ANY from r4 for Value(tensor='2', feature=0, token=0)"
+mutation,hand-node1-label0,equal,REJECT,39,,"node 1: slot 0, r2, input slot 0: expected label 1, got 2"
+mutation,hand-node1-label1,equal,REJECT,42,,"node 1: slot 0, r3, input slot 1: expected label 2, got 1"
+mutation,hand-node2-unknown,equal,REJECT,69,,"node 3: slot 0, r6, input slot 0: reads ANY"
+mutation,hand-node3-unknown,equal,REJECT,88,,"output 0, slot 0: expected Value(tensor='3', feature=0, token=0), found Special.ANY"
+mutation,hand-node3-label0,equal,REJECT,66,,"node 3: r6, slot 0: label 2 expects 3, got 2"
+mutation,hand-out0,different,REJECT,90,"(0, 0, (0,), 0, 1)",output 0: expected r8
+mutation,branch-r1-shift,different,REJECT,271,"(0, 0, (0, 0), -40833, -20769)","node 1: slot 0, r3, input slot 3: wrong token"
+mutation,branch-r2-weight0,different,REJECT,216,"(0, 0, (0, 0), -40833, -40836)","node 1: r2, slot 0: label 1 expects 1, got 2"
+mutation,branch-r2-weight1,different,REJECT,216,"(0, 1, (1, 1), -40833, -40836)","node 1: r2, slot 1: label 1 expects 1, got 2"
+mutation,branch-r2-weight2,different,REJECT,216,"(0, 0, (0, 2), -85788, -85820)","node 1: r2, slot 2: label 5 expects 5, got 6"
+mutation,branch-r2-weight3,different,REJECT,216,"(0, 1, (1, 3), -85788, -85820)","node 1: r2, slot 3: label 5 expects 5, got 6"
+mutation,branch-r2-weight4,different,REJECT,216,"(0, 0, (0, 4), -89910, -90008)","node 1: r2, slot 4: label 9 expects 9, got 10"
+mutation,branch-r2-weight5,different,REJECT,216,"(0, 1, (1, 5), -89910, -90008)","node 1: r2, slot 5: label 9 expects 9, got 10"
+mutation,branch-r2-weight6,different,REJECT,216,"(0, 0, (0, 0), -40833, -41043)","node 1: r2, slot 6: label 10 expects 10, got 11"
+mutation,branch-r2-weight7,different,REJECT,216,"(0, 1, (1, 1), -40833, -41043)","node 1: r2, slot 7: label 10 expects 10, got 11"
+mutation,branch-r2-weight8,different,REJECT,216,"(0, 0, (0, 2), -85788, -86126)","node 1: r2, slot 8: label 14 expects 14, got 15"
+mutation,branch-r2-weight9,different,REJECT,216,"(0, 1, (1, 3), -85788, -86126)","node 1: r2, slot 9: label 14 expects 14, got 15"
+mutation,branch-r2-weight10,different,REJECT,216,"(0, 0, (0, 4), -89910, -90422)","node 1: r2, slot 10: label 18 expects 18, got 19"
+mutation,branch-r2-weight11,different,REJECT,216,"(0, 1, (1, 5), -89910, -90422)","node 1: r2, slot 11: label 18 expects 18, got 19"
+mutation,branch-r2-weight12,different,REJECT,216,"(0, 0, (0, 0), -40833, -41574)","node 1: r2, slot 12: label 19 expects 19, got 20"
+mutation,branch-r2-weight13,different,REJECT,216,"(0, 1, (1, 1), -40833, -41574)","node 1: r2, slot 13: label 19 expects 19, got 20"
+mutation,branch-r2-weight14,different,REJECT,216,"(0, 0, (0, 2), -85788, -86756)","node 1: r2, slot 14: label 23 expects 23, got 24"
+mutation,branch-r2-weight15,different,REJECT,216,"(0, 1, (1, 3), -85788, -86756)","node 1: r2, slot 15: label 23 expects 23, got 24"
+mutation,branch-r2-weight16,different,REJECT,216,"(0, 0, (0, 4), -89910, -91160)","node 1: r2, slot 16: label 27 expects 27, got 28"
+mutation,branch-r2-weight17,different,REJECT,216,"(0, 1, (1, 5), -89910, -91160)","node 1: r2, slot 17: label 27 expects 27, got 28"
+mutation,branch-r2-weight18,equal,REJECT,216,,"node 1: r2, slot 18: label 10 expects 10, got 11"
+mutation,branch-r2-weight19,equal,REJECT,216,,"node 1: r2, slot 19: label 10 expects 10, got 11"
+mutation,branch-r2-weight20,equal,REJECT,216,,"node 1: r2, slot 20: label 14 expects 14, got 15"
+mutation,branch-r2-weight21,equal,REJECT,216,,"node 1: r2, slot 21: label 14 expects 14, got 15"
+mutation,branch-r2-weight22,equal,REJECT,216,,"node 1: r2, slot 22: label 18 expects 18, got 19"
+mutation,branch-r2-weight23,equal,REJECT,216,,"node 1: r2, slot 23: label 18 expects 18, got 19"
+mutation,branch-r3-weight0,different,REJECT,240,"(0, 0, (0, 2), -85788, -85790)","node 1: r3, slot 0: label 2 expects 2, got 3"
+mutation,branch-r3-weight1,different,REJECT,240,"(0, 1, (1, 3), -85788, -85790)","node 1: r3, slot 1: label 2 expects 2, got 3"
+mutation,branch-r3-weight2,different,REJECT,240,"(0, 0, (0, 4), -89910, -89942)","node 1: r3, slot 2: label 6 expects 6, got 7"
+mutation,branch-r3-weight3,different,REJECT,240,"(0, 1, (1, 5), -89910, -89942)","node 1: r3, slot 3: label 6 expects 6, got 7"
+mutation,branch-r3-weight4,different,REJECT,240,"(0, 0, (0, 0), -40833, -40938)","node 1: r3, slot 4: label 7 expects 7, got 8"
+mutation,branch-r3-weight5,different,REJECT,240,"(0, 1, (1, 1), -40833, -40938)","node 1: r3, slot 5: label 7 expects 7, got 8"
+mutation,branch-r3-weight6,different,REJECT,240,"(0, 0, (0, 2), -85788, -85988)","node 1: r3, slot 6: label 11 expects 11, got 12"
+mutation,branch-r3-weight7,different,REJECT,240,"(0, 1, (1, 3), -85788, -85988)","node 1: r3, slot 7: label 11 expects 11, got 12"
+mutation,branch-r3-weight8,different,REJECT,240,"(0, 0, (0, 4), -89910, -90248)","node 1: r3, slot 8: label 15 expects 15, got 16"
+mutation,branch-r3-weight9,different,REJECT,240,"(0, 1, (1, 5), -89910, -90248)","node 1: r3, slot 9: label 15 expects 15, got 16"
+mutation,branch-r3-weight10,different,REJECT,240,"(0, 0, (0, 0), -40833, -41361)","node 1: r3, slot 10: label 16 expects 16, got 17"
+mutation,branch-r3-weight11,different,REJECT,240,"(0, 1, (1, 1), -40833, -41361)","node 1: r3, slot 11: label 16 expects 16, got 17"
+mutation,branch-r3-weight12,different,REJECT,240,"(0, 0, (0, 2), -85788, -86510)","node 1: r3, slot 12: label 20 expects 20, got 21"
+mutation,branch-r3-weight13,different,REJECT,240,"(0, 1, (1, 3), -85788, -86510)","node 1: r3, slot 13: label 20 expects 20, got 21"
+mutation,branch-r3-weight14,different,REJECT,240,"(0, 0, (0, 4), -89910, -90878)","node 1: r3, slot 14: label 24 expects 24, got 25"
+mutation,branch-r3-weight15,different,REJECT,240,"(0, 1, (1, 5), -89910, -90878)","node 1: r3, slot 15: label 24 expects 24, got 25"
+mutation,branch-r3-weight16,different,REJECT,240,"(0, 0, (0, 0), -40833, -42108)","node 1: r3, slot 16: label 25 expects 25, got 26"
+mutation,branch-r3-weight17,different,REJECT,240,"(0, 1, (1, 1), -40833, -42108)","node 1: r3, slot 17: label 25 expects 25, got 26"
+mutation,branch-r3-weight18,equal,REJECT,240,,"node 1: r3, slot 18: label 11 expects 11, got 12"
+mutation,branch-r3-weight19,equal,REJECT,240,,"node 1: r3, slot 19: label 11 expects 11, got 12"
+mutation,branch-r3-weight20,equal,REJECT,240,,"node 1: r3, slot 20: label 15 expects 15, got 16"
+mutation,branch-r3-weight21,equal,REJECT,240,,"node 1: r3, slot 21: label 15 expects 15, got 16"
+mutation,branch-r3-weight22,equal,REJECT,240,,"node 1: r3, slot 22: label 16 expects 16, got 17"
+mutation,branch-r3-weight23,equal,REJECT,240,,"node 1: r3, slot 23: label 16 expects 16, got 17"
+mutation,branch-r4-repeat1,different,REJECT,272,"(0, 0, (0, 0), -40833, -93165)","node 1: slot 0, r3, input slot 2: duplicate feature 1"
+mutation,branch-r4-repeat2,different,REJECT,270,"(0, 0, (0, 0), -40833, -44349)","node 1: slot 0, r2, input slot 0: duplicate feature 0"
+mutation,branch-r5-weight0,equal,REJECT,264,,"node 1: r5, slot 0: label 13 expects 13, got 14"
+mutation,branch-r5-weight1,equal,REJECT,264,,"node 1: r5, slot 1: label 13 expects 13, got 14"
+mutation,branch-r5-weight2,equal,REJECT,264,,"node 1: r5, slot 2: label 17 expects 17, got 18"
+mutation,branch-r5-weight3,equal,REJECT,264,,"node 1: r5, slot 3: label 17 expects 17, got 18"
+mutation,branch-r5-weight4,different,REJECT,264,"(0, 0, (0, 4), -89910, -89912)","node 1: r5, slot 4: label 3 expects 3, got 4"
+mutation,branch-r5-weight5,different,REJECT,264,"(0, 1, (1, 5), -89910, -89912)","node 1: r5, slot 5: label 3 expects 3, got 4"
+mutation,branch-r5-weight6,different,REJECT,264,"(0, 0, (0, 0), -40833, -40869)","node 1: r5, slot 6: label 4 expects 4, got 5"
+mutation,branch-r5-weight7,different,REJECT,264,"(0, 1, (1, 1), -40833, -40869)","node 1: r5, slot 7: label 4 expects 4, got 5"
+mutation,branch-r5-weight8,different,REJECT,264,"(0, 0, (0, 2), -85788, -85886)","node 1: r5, slot 8: label 8 expects 8, got 9"
+mutation,branch-r5-weight9,different,REJECT,264,"(0, 1, (1, 3), -85788, -85886)","node 1: r5, slot 9: label 8 expects 8, got 9"
+mutation,branch-r5-weight10,different,REJECT,264,"(0, 0, (0, 4), -89910, -90110)","node 1: r5, slot 10: label 12 expects 12, got 13"
+mutation,branch-r5-weight11,different,REJECT,264,"(0, 1, (1, 5), -89910, -90110)","node 1: r5, slot 11: label 12 expects 12, got 13"
+mutation,branch-r5-weight12,different,REJECT,264,"(0, 0, (0, 0), -40833, -41184)","node 1: r5, slot 12: label 13 expects 13, got 14"
+mutation,branch-r5-weight13,different,REJECT,264,"(0, 1, (1, 1), -40833, -41184)","node 1: r5, slot 13: label 13 expects 13, got 14"
+mutation,branch-r5-weight14,different,REJECT,264,"(0, 0, (0, 2), -85788, -86300)","node 1: r5, slot 14: label 17 expects 17, got 18"
+mutation,branch-r5-weight15,different,REJECT,264,"(0, 1, (1, 3), -85788, -86300)","node 1: r5, slot 15: label 17 expects 17, got 18"
+mutation,branch-r5-weight16,different,REJECT,264,"(0, 0, (0, 4), -89910, -90632)","node 1: r5, slot 16: label 21 expects 21, got 22"
+mutation,branch-r5-weight17,different,REJECT,264,"(0, 1, (1, 5), -89910, -90632)","node 1: r5, slot 17: label 21 expects 21, got 22"
+mutation,branch-r5-weight18,different,REJECT,264,"(0, 0, (0, 0), -40833, -41823)","node 1: r5, slot 18: label 22 expects 22, got 23"
+mutation,branch-r5-weight19,different,REJECT,264,"(0, 1, (1, 1), -40833, -41823)","node 1: r5, slot 19: label 22 expects 22, got 23"
+mutation,branch-r5-weight20,different,REJECT,264,"(0, 0, (0, 2), -85788, -87038)","node 1: r5, slot 20: label 26 expects 26, got 27"
+mutation,branch-r5-weight21,different,REJECT,264,"(0, 1, (1, 3), -85788, -87038)","node 1: r5, slot 21: label 26 expects 26, got 27"
+mutation,branch-r5-weight22,equal,REJECT,264,,"node 1: r5, slot 22: label 12 expects 12, got 13"
+mutation,branch-r5-weight23,equal,REJECT,264,,"node 1: r5, slot 23: label 12 expects 12, got 13"
+mutation,branch-r6-shift,different,REJECT,274,"(0, 0, (0, 0), -40833, -27924)","node 1: slot 0, r5, input slot 5: wrong token"
+mutation,branch-r7-repeat1,different,REJECT,271,"(0, 0, (0, 0), -40833, -51636)","node 1: slot 0, r5, input slot 4: duplicate feature 2"
+mutation,branch-r7-repeat2,different,REJECT,274,"(0, 0, (0, 0), -40833, -111696)","node 1: slot 0, r2, input slot 0: duplicate feature 0"
+mutation,branch-r8-twice,different,REJECT,444,"(0, 0, (0,), 1, -4121)",node 2: expected vector of width 2
+mutation,branch-r9-shift,different,REJECT,552,"(0, 0, (0, 0), -40833, -27924)","node 3: slot 0, r11, input slot 3: wrong token"
+mutation,branch-r10-weight0,different,REJECT,495,"(0, 0, (0, 0), -40833, -40832)","node 3: r10, slot 0: label 1 expects -1, got 0"
+mutation,branch-r10-weight1,different,REJECT,495,"(0, 1, (1, 1), -40833, -40832)","node 3: r10, slot 1: label 1 expects -1, got 0"
+mutation,branch-r10-weight2,different,REJECT,495,"(0, 2, (0, 0), -42894, -42878)","node 3: r10, slot 2: label 11 expects -5, got -4"
+mutation,branch-r10-weight3,different,REJECT,495,"(0, 3, (1, 1), -42894, -42878)","node 3: r10, slot 3: label 11 expects -5, got -4"
+mutation,branch-r10-weight4,different,REJECT,495,"(0, 4, (0, 0), -44955, -44906)","node 3: r10, slot 4: label 21 expects -9, got -8"
+mutation,branch-r10-weight5,different,REJECT,495,"(0, 5, (1, 1), -44955, -44906)","node 3: r10, slot 5: label 21 expects -9, got -8"
+mutation,branch-r10-weight6,different,REJECT,495,"(0, 0, (0, 0), -40833, -40733)","node 3: r10, slot 6: label 4 expects -10, got -9"
+mutation,branch-r10-weight7,different,REJECT,495,"(0, 1, (1, 1), -40833, -40733)","node 3: r10, slot 7: label 4 expects -10, got -9"
+mutation,branch-r10-weight8,different,REJECT,495,"(0, 2, (0, 0), -42894, -42725)","node 3: r10, slot 8: label 14 expects -14, got -13"
+mutation,branch-r10-weight9,different,REJECT,495,"(0, 3, (1, 1), -42894, -42725)","node 3: r10, slot 9: label 14 expects -14, got -13"
+mutation,branch-r10-weight10,different,REJECT,495,"(0, 4, (0, 0), -44955, -44699)","node 3: r10, slot 10: label 24 expects -18, got -17"
+mutation,branch-r10-weight11,different,REJECT,495,"(0, 5, (1, 1), -44955, -44699)","node 3: r10, slot 11: label 24 expects -18, got -17"
+mutation,branch-r10-weight12,different,REJECT,495,"(0, 0, (0, 0), -40833, -40472)","node 3: r10, slot 12: label 7 expects -19, got -18"
+mutation,branch-r10-weight13,different,REJECT,495,"(0, 1, (1, 1), -40833, -40472)","node 3: r10, slot 13: label 7 expects -19, got -18"
+mutation,branch-r10-weight14,different,REJECT,495,"(0, 2, (0, 0), -42894, -42410)","node 3: r10, slot 14: label 17 expects -23, got -22"
+mutation,branch-r10-weight15,different,REJECT,495,"(0, 3, (1, 1), -42894, -42410)","node 3: r10, slot 15: label 17 expects -23, got -22"
+mutation,branch-r10-weight16,different,REJECT,495,"(0, 4, (0, 0), -44955, -44330)","node 3: r10, slot 16: label 27 expects -27, got -26"
+mutation,branch-r10-weight17,different,REJECT,495,"(0, 5, (1, 1), -44955, -44330)","node 3: r10, slot 17: label 27 expects -27, got -26"
+mutation,branch-r10-weight18,different,REJECT,495,"(0, 0, (0, 0), -40833, -40733)","node 3: r10, slot 18: label 0 expects 0, got 1"
+mutation,branch-r10-weight19,different,REJECT,495,"(0, 1, (1, 1), -40833, -40733)","node 3: r10, slot 19: label 0 expects 0, got 1"
+mutation,branch-r10-weight20,different,REJECT,495,"(0, 2, (0, 0), -42894, -42725)","node 3: r10, slot 20: label 0 expects 0, got 1"
+mutation,branch-r10-weight21,different,REJECT,495,"(0, 3, (1, 1), -42894, -42725)","node 3: r10, slot 21: label 0 expects 0, got 1"
+mutation,branch-r10-weight22,different,REJECT,495,"(0, 4, (0, 0), -44955, -44699)","node 3: r10, slot 22: label 0 expects 0, got 1"
+mutation,branch-r10-weight23,different,REJECT,495,"(0, 5, (1, 1), -44955, -44699)","node 3: r10, slot 23: label 0 expects 0, got 1"
+mutation,branch-r11-weight0,different,REJECT,519,"(0, 0, (0, 0), -40833, -40817)","node 3: r11, slot 0: label 2 expects -4, got -3"
+mutation,branch-r11-weight1,different,REJECT,519,"(0, 1, (1, 1), -40833, -40817)","node 3: r11, slot 1: label 2 expects -4, got -3"
+mutation,branch-r11-weight2,different,REJECT,519,"(0, 2, (0, 0), -42894, -42845)","node 3: r11, slot 2: label 12 expects -8, got -7"
+mutation,branch-r11-weight3,different,REJECT,519,"(0, 3, (1, 1), -42894, -42845)","node 3: r11, slot 3: label 12 expects -8, got -7"
+mutation,branch-r11-weight4,different,REJECT,519,"(0, 4, (0, 0), -44955, -44855)","node 3: r11, slot 4: label 22 expects -12, got -11"
+mutation,branch-r11-weight5,different,REJECT,519,"(0, 5, (1, 1), -44955, -44855)","node 3: r11, slot 5: label 22 expects -12, got -11"
+mutation,branch-r11-weight6,different,REJECT,519,"(0, 0, (0, 0), -40833, -40664)","node 3: r11, slot 6: label 5 expects -13, got -12"
+mutation,branch-r11-weight7,different,REJECT,519,"(0, 1, (1, 1), -40833, -40664)","node 3: r11, slot 7: label 5 expects -13, got -12"
+mutation,branch-r11-weight8,different,REJECT,519,"(0, 2, (0, 0), -42894, -42638)","node 3: r11, slot 8: label 15 expects -17, got -16"
+mutation,branch-r11-weight9,different,REJECT,519,"(0, 3, (1, 1), -42894, -42638)","node 3: r11, slot 9: label 15 expects -17, got -16"
+mutation,branch-r11-weight10,different,REJECT,519,"(0, 4, (0, 0), -44955, -44594)","node 3: r11, slot 10: label 25 expects -21, got -20"
+mutation,branch-r11-weight11,different,REJECT,519,"(0, 5, (1, 1), -44955, -44594)","node 3: r11, slot 11: label 25 expects -21, got -20"
+mutation,branch-r11-weight12,different,REJECT,519,"(0, 0, (0, 0), -40833, -40349)","node 3: r11, slot 12: label 8 expects -22, got -21"
+mutation,branch-r11-weight13,different,REJECT,519,"(0, 1, (1, 1), -40833, -40349)","node 3: r11, slot 13: label 8 expects -22, got -21"
+mutation,branch-r11-weight14,different,REJECT,519,"(0, 2, (0, 0), -42894, -42269)","node 3: r11, slot 14: label 18 expects -26, got -25"
+mutation,branch-r11-weight15,different,REJECT,519,"(0, 3, (1, 1), -42894, -42269)","node 3: r11, slot 15: label 18 expects -26, got -25"
+mutation,branch-r11-weight16,different,REJECT,519,"(0, 4, (0, 0), -44955, -44855)","node 3: r11, slot 16: label 0 expects 0, got 1"
+mutation,branch-r11-weight17,different,REJECT,519,"(0, 5, (1, 1), -44955, -44855)","node 3: r11, slot 17: label 0 expects 0, got 1"
+mutation,branch-r11-weight18,different,REJECT,519,"(0, 0, (0, 0), -40833, -40664)","node 3: r11, slot 18: label 0 expects 0, got 1"
+mutation,branch-r11-weight19,different,REJECT,519,"(0, 1, (1, 1), -40833, -40664)","node 3: r11, slot 19: label 0 expects 0, got 1"
+mutation,branch-r11-weight20,different,REJECT,519,"(0, 2, (0, 0), -42894, -42638)","node 3: r11, slot 20: label 0 expects 0, got 1"
+mutation,branch-r11-weight21,different,REJECT,519,"(0, 3, (1, 1), -42894, -42638)","node 3: r11, slot 21: label 0 expects 0, got 1"
+mutation,branch-r11-weight22,different,REJECT,519,"(0, 4, (0, 0), -44955, -44954)","node 3: r11, slot 22: label 19 expects -3, got -2"
+mutation,branch-r11-weight23,different,REJECT,519,"(0, 5, (1, 1), -44955, -44954)","node 3: r11, slot 23: label 19 expects -3, got -2"
+mutation,branch-r12-repeat1,different,REJECT,553,"(0, 0, (0, 0), -40833, -45882)","node 3: slot 0, r11, input slot 2: duplicate feature 1"
+mutation,branch-r12-repeat2,different,REJECT,551,"(0, 0, (0, 0), -40833, -35784)","node 3: slot 0, r10, input slot 0: duplicate feature 0"
+mutation,branch-r13-weight0,different,REJECT,543,"(0, 2, (0, 0), -42894, -42893)","node 3: r13, slot 0: label 10 expects -2, got -1"
+mutation,branch-r13-weight1,different,REJECT,543,"(0, 3, (1, 1), -42894, -42893)","node 3: r13, slot 1: label 10 expects -2, got -1"
+mutation,branch-r13-weight2,different,REJECT,543,"(0, 4, (0, 0), -44955, -44939)","node 3: r13, slot 2: label 20 expects -6, got -5"
+mutation,branch-r13-weight3,different,REJECT,543,"(0, 5, (1, 1), -44955, -44939)","node 3: r13, slot 3: label 20 expects -6, got -5"
+mutation,branch-r13-weight4,different,REJECT,543,"(0, 0, (0, 0), -40833, -40784)","node 3: r13, slot 4: label 3 expects -7, got -6"
+mutation,branch-r13-weight5,different,REJECT,543,"(0, 1, (1, 1), -40833, -40784)","node 3: r13, slot 5: label 3 expects -7, got -6"
+mutation,branch-r13-weight6,different,REJECT,543,"(0, 2, (0, 0), -42894, -42794)","node 3: r13, slot 6: label 13 expects -11, got -10"
+mutation,branch-r13-weight7,different,REJECT,543,"(0, 3, (1, 1), -42894, -42794)","node 3: r13, slot 7: label 13 expects -11, got -10"
+mutation,branch-r13-weight8,different,REJECT,543,"(0, 4, (0, 0), -44955, -44786)","node 3: r13, slot 8: label 23 expects -15, got -14"
+mutation,branch-r13-weight9,different,REJECT,543,"(0, 5, (1, 1), -44955, -44786)","node 3: r13, slot 9: label 23 expects -15, got -14"
+mutation,branch-r13-weight10,different,REJECT,543,"(0, 0, (0, 0), -40833, -40577)","node 3: r13, slot 10: label 6 expects -16, got -15"
+mutation,branch-r13-weight11,different,REJECT,543,"(0, 1, (1, 1), -40833, -40577)","node 3: r13, slot 11: label 6 expects -16, got -15"
+mutation,branch-r13-weight12,different,REJECT,543,"(0, 2, (0, 0), -42894, -42533)","node 3: r13, slot 12: label 16 expects -20, got -19"
+mutation,branch-r13-weight13,different,REJECT,543,"(0, 3, (1, 1), -42894, -42533)","node 3: r13, slot 13: label 16 expects -20, got -19"
+mutation,branch-r13-weight14,different,REJECT,543,"(0, 4, (0, 0), -44955, -44471)","node 3: r13, slot 14: label 26 expects -24, got -23"
+mutation,branch-r13-weight15,different,REJECT,543,"(0, 5, (1, 1), -44955, -44471)","node 3: r13, slot 15: label 26 expects -24, got -23"
+mutation,branch-r13-weight16,different,REJECT,543,"(0, 0, (0, 0), -40833, -40208)","node 3: r13, slot 16: label 9 expects -25, got -24"
+mutation,branch-r13-weight17,different,REJECT,543,"(0, 1, (1, 1), -40833, -40208)","node 3: r13, slot 17: label 9 expects -25, got -24"
+mutation,branch-r13-weight18,different,REJECT,543,"(0, 2, (0, 0), -42894, -42794)","node 3: r13, slot 18: label 0 expects 0, got 1"
+mutation,branch-r13-weight19,different,REJECT,543,"(0, 3, (1, 1), -42894, -42794)","node 3: r13, slot 19: label 0 expects 0, got 1"
+mutation,branch-r13-weight20,different,REJECT,543,"(0, 4, (0, 0), -44955, -44786)","node 3: r13, slot 20: label 0 expects 0, got 1"
+mutation,branch-r13-weight21,different,REJECT,543,"(0, 5, (1, 1), -44955, -44786)","node 3: r13, slot 21: label 0 expects 0, got 1"
+mutation,branch-r13-weight22,different,REJECT,543,"(0, 0, (0, 0), -40833, -40577)","node 3: r13, slot 22: label 0 expects 0, got 1"
+mutation,branch-r13-weight23,different,REJECT,543,"(0, 1, (1, 1), -40833, -40577)","node 3: r13, slot 23: label 0 expects 0, got 1"
+mutation,branch-r14-shift,different,REJECT,555,"(0, 0, (0, 0), -40833, -20769)","node 3: slot 0, r13, input slot 5: wrong token"
+mutation,branch-r15-repeat1,different,REJECT,552,"(0, 0, (0, 0), -40833, -40128)","node 3: slot 0, r13, input slot 4: duplicate feature 2"
+mutation,branch-r15-repeat2,different,REJECT,555,"(0, 0, (0, 0), -40833, -41538)","node 3: slot 0, r10, input slot 0: duplicate feature 0"
+mutation,branch-r16-shift,different,REJECT,560,"(0, 0, (0, 0), -40833, -33540)","node 3: slot 0, r10, input slot 7: wrong token"
+mutation,branch-r17-repeat1,different,REJECT,561,"(0, 0, (0, 0), -40833, -14586)","node 3: slot 0, r10, input slot 6: duplicate feature 3"
+mutation,branch-r17-repeat2,different,REJECT,559,"(0, 0, (0, 0), -40833, -67080)","node 3: slot 0, r10, input slot 0: duplicate feature 0"
+mutation,branch-r18-shift,different,REJECT,572,"(0, 0, (0, 0), -40833, -7701)","node 3: slot 0, r10, input slot 13: wrong token"
+mutation,branch-r19-repeat1,different,REJECT,569,"(0, 0, (0, 0), -40833, -66264)","node 3: slot 0, r10, input slot 12: duplicate feature 6"
+mutation,branch-r19-repeat2,different,REJECT,571,"(0, 0, (0, 0), -40833, -15402)","node 3: slot 0, r10, input slot 0: duplicate feature 0"
+mutation,branch-r20-repeat1,different,REJECT,1551,"(0, 0, (0,), 1, 0)","node 4: r20: expected add on [0, 19], found ['add', 19, 19]"
+mutation,branch-r20-repeat2,different,REJECT,1551,"(0, 0, (0,), 1, 2)","node 4: r20: expected add on [0, 19], found ['add', 0, 0]"
+mutation,branch-r21-twice,different,REJECT,1551,"(1, 0, (0, 0), 0, -81666)",node 5: expected vector of width 2
+mutation,branch-node1-unknown,equal,REJECT,434,,"node 2: r8, slot 0: square cannot use Special.ANY from r7 for Value(tensor='2', feature=0, token=0)"
+mutation,branch-node1-label0,equal,REJECT,216,,"node 1: r2, slot 0: label 2 expects 2, got 1"
+mutation,branch-node1-label1,equal,REJECT,240,,"node 1: r3, slot 0: label 1 expects 1, got 2"
+mutation,branch-node1-label2,equal,REJECT,264,,"node 1: r5, slot 0: label 1 expects 1, got 13"
+mutation,branch-node2-unknown,equal,REJECT,549,,"node 3: slot 0, r10, input slot 0: reads ANY"
+mutation,branch-node3-unknown,equal,REJECT,1509,,"node 4: r20, slot 0: add cannot use Special.ANY from r19 for Value(tensor='4', feature=0, token=0)"
+mutation,branch-node3-label0,equal,REJECT,495,,"node 3: r10, slot 0: label 2 expects -4, got -1"
+mutation,branch-node3-label1,equal,REJECT,519,,"node 3: r11, slot 0: label 1 expects -1, got -4"
+mutation,branch-node3-label2,equal,REJECT,543,,"node 3: r13, slot 0: label 1 expects -1, got -2"
+mutation,branch-node4-unknown,equal,REJECT,1575,,"output 0, slot 0: expected Value(tensor='4', feature=0, token=0), found Special.ANY"
+mutation,branch-node5-unknown,equal,REJECT,1599,,"output 1, slot 0: expected Value(tensor='5', feature=0, token=0), found Special.ANY"
+mutation,branch-out0,different,REJECT,1551,"(0, 0, (0, 0), -40833, 0)",output 0: expected r20
+mutation,branch-out1,different,REJECT,1575,"(1, 0, (0,), 0, 1)",output 1: expected r21
+mutation,unobservable-sign,equal,REJECT,32,,"node 1: r2, slot 1: label 4 expects -1, got 1"
+mutation,missing-carry-3,different,REJECT,589,"(0, 2, (0, 0), -42894, -40743)","node 3: slot 2, r13, input slot 6: expected label 13, got 10"
+mutation,missing-carry-4,different,REJECT,675,"(0, 2, (0, 0), -136842, -125664)","node 3: slot 2, r13, input slot 6: expected label 16, got 13"

@@ -139,6 +139,18 @@ def encrypted(w, u, batch, b):
     print(f"n={n}, B={batch}, b={b}, slots={layout.slots}, levels={levels}, max_abs={error:.3g}")
 
 
+def load_ffn(path):
+    """The two unpadded first-layer FFN matrices of the pinned checkpoint."""
+    from benchmarks.bert import DIGEST
+    from safetensors import safe_open
+    if sha256(path.read_bytes()).hexdigest() != DIGEST:
+        raise ValueError("unexpected BERT checkpoint digest")
+    with safe_open(str(path), framework="np") as f:
+        w = f.get_tensor("bert.encoder.layer.0.intermediate.dense.weight").astype(float)
+        u = f.get_tensor("bert.encoder.layer.0.output.dense.weight").astype(float)
+    return w, u
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ckks", action="store_true", help="run a small OpenFHE example")
@@ -150,14 +162,7 @@ def main():
         rng = np.random.default_rng(419)
         encrypted(rng.uniform(-1, 1, (32, 8)), rng.uniform(-1, 1, (8, 32)), 2, 3)
     if args.model:
-        from benchmarks.bert import DIGEST
-        from safetensors import safe_open
-        if sha256(args.model.read_bytes()).hexdigest() != DIGEST:
-            raise ValueError("unexpected BERT checkpoint digest")
-        with safe_open(str(args.model), framework="np") as f:
-            w = f.get_tensor("bert.encoder.layer.0.intermediate.dense.weight").astype(float)
-            u = f.get_tensor("bert.encoder.layer.0.output.dense.weight").astype(float)
-        encrypted(w, u, 8, 11)
+        encrypted(*load_ffn(args.model), 8, 11)
 
 
 if __name__ == "__main__":

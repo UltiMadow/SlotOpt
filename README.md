@@ -9,7 +9,14 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 **Cross-layer work.** [Phase 17](docs/phases/17.md) adds a packed output interface,
 slot contracts and backward dependency checks. Run `python -m examples.ffn_layout_probe`
 to see how a missing tile carry or an extra consumer can expose unspecified slots.
-See the [research roadmap](docs/verified-layout-roadmap.md) for the proposed block verifier.
+[Phase 18](docs/phases/18.md) checks the actual instructions, weight substitutions
+and block interfaces of a linear–square–linear graph, including residuals and forks.
+The [worked example and soundness argument](docs/compositional-validation.md)
+cover ideal slot arithmetic. Replay the four-slot example without site-packages.
+
+```bash
+python -S -m slotopt.replay examples/phase18/source.json examples/phase18/program.json examples/phase18/witness.json
+```
 
 **What if the input is already encrypted?** On eight positions from a public 128-wide BERT checkpoint, [shifting four complete input tiles](docs/phases/09.md) reduced median time by **22.5% (1.29×)** compared with packing the three matrices side by side. The [paired study](docs/phases/13.md) charged each path for returning three replicated outputs. Every plan received the same ciphertext and used [hoisted rotations](docs/phases/07.md).
 

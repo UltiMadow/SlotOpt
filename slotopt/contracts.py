@@ -1,11 +1,13 @@
 """Fixed-width interfaces for one ciphertext in ideal slot arithmetic."""
 
+from __future__ import annotations
+
 from dataclasses import dataclass
 from enum import Enum
+from typing import TYPE_CHECKING
 
-import numpy as np
-
-from .compiler import Layout
+if TYPE_CHECKING:
+    from .compiler import Layout
 
 
 @dataclass(frozen=True, slots=True)
@@ -43,6 +45,8 @@ class Contract:
 
     def check(self, actual, tensors, *, final=False):
         """Check a concrete ideal vector against independent feature-by-token data."""
+        import numpy as np
+
         vector = np.asarray(actual, dtype=object)
         if vector.shape != (len(self.slots),):
             raise ValueError("wrong physical vector shape")
