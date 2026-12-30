@@ -1,0 +1,79 @@
+{
+  "base": "e037a8d3050d160e2dd74535169ab81e16b8b4c1",
+  "rotom": "e5823caf010690de425d0729f2f9b4bc4ac4af23",
+  "rotom_archive": "d1b776e49d396c97feaae75934aa0f53b0a9d13af0f619bd817552f2b70ba4c7",
+  "rotom_cases": "5d28d375a623de216c87558f2ad96201b79436241828c8cb883dcd9f73c9dc13",
+  "tqdm_wheel": "26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2",
+  "bert": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414",
+  "matrix_url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk01.mtx.gz",
+  "matrix": "567560f75b952d9c14c0d193ded5d80370d7ca26fe49f9e67deee55f22e55699",
+  "seed": 2301,
+  "worker_seconds": 55,
+  "worker_mib": 2600,
+  "max_exact_width": 256,
+  "max_ops": 512,
+  "max_masks_for_oracle": 128,
+  "layouts": [
+    false,
+    true
+  ],
+  "native": [
+    "convolution",
+    "convolution_32768"
+  ],
+  "unary": [
+    "sum over the first dim",
+    "sum over a middle dim",
+    "sum then add",
+    "sum twice",
+    "sum then matmul",
+    "sum then transpose",
+    "product over the first dim",
+    "product then add",
+    "reshape then sum",
+    "slice with a step",
+    "slice with a start",
+    "slice then add",
+    "negative index",
+    "index after a matmul",
+    "sum after a matmul",
+    "permute then add"
+  ],
+  "regression": [
+    "sum11-64",
+    "sum01-64",
+    "sum11-256",
+    "multi-slice"
+  ],
+  "grid": {
+    "n": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "g": [
+      2,
+      4
+    ],
+    "batch": [
+      1,
+      2
+    ],
+    "min_groups": 2,
+    "dev": [
+      "sum",
+      "slice",
+      "square_slice",
+      "split_add",
+      "residual_slice",
+      "reduce_again"
+    ],
+    "held": [
+      "square_strided_slice",
+      "residual_two_slices"
+    ]
+  },
+  "relayout": "all 39 cases of benchmarks.rotom_relayout.samples",
+  "min_independent": 2
+}

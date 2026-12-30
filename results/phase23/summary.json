@@ -1,0 +1,229 @@
+{
+  "by_template": {
+    "reduce_again": {
+      "attempted": 14,
+      "blocked": 14,
+      "distinct_layouts": 0,
+      "eligible": 14,
+      "exact_cases_with_masks": 14,
+      "hand": 14,
+      "hand_on_wins": 14,
+      "improved": {
+        "A": 14,
+        "C": 14,
+        "CA": 14,
+        "F": 0,
+        "Z": 0
+      },
+      "missed": 0,
+      "original_exact": 14,
+      "safe": 14,
+      "safe_sum": 14,
+      "same_A_C": 14,
+      "status": {
+        "EXACT": 14
+      },
+      "strong": 0,
+      "sum_masks": 28,
+      "trial_masks": 28
+    },
+    "residual_slice": {
+      "attempted": 14,
+      "blocked": 12,
+      "distinct_layouts": 0,
+      "eligible": 0,
+      "exact_cases_with_masks": 12,
+      "hand": 0,
+      "hand_on_wins": 0,
+      "improved": {
+        "A": 12,
+        "C": 12,
+        "CA": 12,
+        "F": 0,
+        "Z": 0
+      },
+      "missed": 0,
+      "original_exact": 0,
+      "safe": 12,
+      "safe_sum": 12,
+      "same_A_C": 12,
+      "status": {
+        "ERROR": 2,
+        "EXACT": 12
+      },
+      "strong": 0,
+      "sum_masks": 12,
+      "trial_masks": 24
+    },
+    "slice": {
+      "attempted": 14,
+      "blocked": 12,
+      "distinct_layouts": 0,
+      "eligible": 12,
+      "exact_cases_with_masks": 12,
+      "hand": 12,
+      "hand_on_wins": 12,
+      "improved": {
+        "A": 12,
+        "C": 12,
+        "CA": 12,
+        "F": 12,
+        "Z": 0
+      },
+      "missed": 0,
+      "original_exact": 0,
+      "safe": 12,
+      "safe_sum": 12,
+      "same_A_C": 12,
+      "status": {
+        "ERROR": 2,
+        "EXACT": 12
+      },
+      "strong": 0,
+      "sum_masks": 12,
+      "trial_masks": 24
+    },
+    "split_add": {
+      "attempted": 14,
+      "blocked": 24,
+      "distinct_layouts": 0,
+      "eligible": 2,
+      "exact_cases_with_masks": 12,
+      "hand": 2,
+      "hand_on_wins": 2,
+      "improved": {
+        "A": 12,
+        "C": 12,
+        "CA": 12,
+        "F": 12,
+        "Z": 0
+      },
+      "missed": 0,
+      "original_exact": 0,
+      "safe": 12,
+      "safe_sum": 12,
+      "same_A_C": 12,
+      "status": {
+        "ERROR": 2,
+        "EXACT": 12
+      },
+      "strong": 0,
+      "sum_masks": 12,
+      "trial_masks": 36
+    },
+    "square_slice": {
+      "attempted": 14,
+      "blocked": 12,
+      "distinct_layouts": 0,
+      "eligible": 0,
+      "exact_cases_with_masks": 12,
+      "hand": 0,
+      "hand_on_wins": 0,
+      "improved": {
+        "A": 12,
+        "C": 12,
+        "CA": 12,
+        "F": 12,
+        "Z": 0
+      },
+      "missed": 0,
+      "original_exact": 0,
+      "safe": 12,
+      "safe_sum": 12,
+      "same_A_C": 12,
+      "status": {
+        "ERROR": 2,
+        "EXACT": 12
+      },
+      "strong": 0,
+      "sum_masks": 12,
+      "trial_masks": 24
+    },
+    "sum": {
+      "attempted": 14,
+      "blocked": 14,
+      "distinct_layouts": 0,
+      "eligible": 14,
+      "exact_cases_with_masks": 14,
+      "hand": 14,
+      "hand_on_wins": 0,
+      "improved": {
+        "A": 0,
+        "C": 0,
+        "CA": 0,
+        "F": 0,
+        "Z": 0
+      },
+      "missed": 0,
+      "original_exact": 14,
+      "safe": 0,
+      "safe_sum": 0,
+      "same_A_C": 14,
+      "status": {
+        "EXACT": 14
+      },
+      "strong": 0,
+      "sum_masks": 14,
+      "trial_masks": 14
+    }
+  },
+  "gate": "NOT_MET",
+  "grid": {
+    "attempted": 84,
+    "blocked": 88,
+    "distinct_layouts": 0,
+    "eligible": 42,
+    "exact_cases_with_masks": 76,
+    "hand": 42,
+    "hand_on_wins": 28,
+    "improved": {
+      "A": 62,
+      "C": 62,
+      "CA": 62,
+      "F": 36,
+      "Z": 0
+    },
+    "missed": 0,
+    "original_exact": 28,
+    "safe": 62,
+    "safe_sum": 62,
+    "same_A_C": 76,
+    "status": {
+      "ERROR": 8,
+      "EXACT": 76
+    },
+    "strong": 0,
+    "sum_masks": 90,
+    "trial_masks": 150
+  },
+  "qualifying": [],
+  "upstream": {
+    "attempted": 22,
+    "blocked": 61,
+    "distinct_layouts": 0,
+    "eligible": 5,
+    "exact_cases_with_masks": 11,
+    "hand": 5,
+    "hand_on_wins": 2,
+    "improved": {
+      "A": 2,
+      "C": 2,
+      "CA": 2,
+      "F": 0,
+      "Z": 0
+    },
+    "missed": 0,
+    "original_exact": 11,
+    "safe": 2,
+    "safe_sum": 2,
+    "same_A_C": 11,
+    "status": {
+      "EXACT": 11,
+      "STRUCTURAL": 2,
+      "UNSUPPORTED": 9
+    },
+    "strong": 0,
+    "sum_masks": 9,
+    "trial_masks": 63
+  }
+}

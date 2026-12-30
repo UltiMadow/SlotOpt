@@ -1,0 +1,487 @@
+{
+  "fixtures": {
+    "copies128": {
+      "stronger": [
+        2048,
+        2048
+      ],
+      "work": [
+        1861729,
+        1894497
+      ]
+    },
+    "copies8": {
+      "stronger": [
+        32,
+        32
+      ],
+      "work": [
+        2413,
+        2541
+      ]
+    },
+    "dense": {
+      "demand": [
+        16,
+        12
+      ],
+      "periodic": [
+        19,
+        10
+      ],
+      "shift2": [
+        14,
+        9
+      ],
+      "shift4": [
+        16,
+        12
+      ]
+    },
+    "even": {
+      "demand": [
+        10,
+        8
+      ],
+      "periodic": [
+        11,
+        6
+      ],
+      "shift2": [
+        10,
+        7
+      ],
+      "shift4": [
+        16,
+        12
+      ]
+    },
+    "loose": {
+      "checker": "node 1: slot 0, r2, input slot 0: expected label 1, got None",
+      "second": "(1, 0, (0, 0), 1, 2)",
+      "wrong_rotation": "(0, 0, (0, 1), Fraction(1, 1), 0)"
+    },
+    "overlap8": {
+      "folded": {
+        "additions": 8,
+        "depth": 3,
+        "masks": 0,
+        "offsets": [
+          1,
+          2,
+          4,
+          6,
+          8,
+          16
+        ],
+        "peak_live": 6,
+        "products": 8,
+        "rotations": 7,
+        "squares": 1
+      },
+      "relabel": "node 1: slot 8, r3, input slot 10: nonzero path into ZERO"
+    },
+    "strict": {
+      "checker": "node 1: slot 0, r3, input slot 0: expected label 1, got None",
+      "second": "None",
+      "wrong_rotation": "(0, 0, (0, 1), Fraction(1, 1), 0)"
+    },
+    "three": {
+      "demand": [
+        13,
+        10
+      ],
+      "periodic": [
+        15,
+        8
+      ],
+      "shift2": [
+        14,
+        9
+      ],
+      "shift4": [
+        16,
+        12
+      ]
+    },
+    "union8": {
+      "stronger": [
+        0,
+        0
+      ],
+      "work": [
+        4955,
+        4955
+      ]
+    }
+  },
+  "relayouts": [
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "b74ac5df4bb85db96b7f3e873bcf935dd6819e0e79f924b6db29d39e2a931654",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "b74ac5df4bb85db96b7f3e873bcf935dd6819e0e79f924b6db29d39e2a931654",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 3,
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "demand": 0,
+      "masks": 7,
+      "program": "c783e3981fb64750ea47dd893aa8150b7b04e54d97ff7826833d60a98ce70b00",
+      "safe": 0,
+      "status": "EXACT"
+    },
+    {
+      "reason": "multiple ciphertexts",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "reason": "unsupported SUB",
+      "status": "UNSUPPORTED"
+    }
+  ],
+  "structure": {
+    "bcsstk01": {
+      "nnz": 400,
+      "occupied": {
+        "48": 34,
+        "64": 44
+      },
+      "shape": [
+        48,
+        48
+      ],
+      "stored": 224
+    },
+    "bert": {
+      "bert.encoder.layer.0.attention.output.dense.weight": [
+        [
+          128,
+          128
+        ],
+        0
+      ],
+      "bert.encoder.layer.0.attention.self.key.weight": [
+        [
+          128,
+          128
+        ],
+        0
+      ],
+      "bert.encoder.layer.0.attention.self.query.weight": [
+        [
+          128,
+          128
+        ],
+        0
+      ],
+      "bert.encoder.layer.0.attention.self.value.weight": [
+        [
+          128,
+          128
+        ],
+        0
+      ],
+      "bert.encoder.layer.0.intermediate.dense.weight": [
+        [
+          512,
+          128
+        ],
+        0
+      ],
+      "bert.encoder.layer.0.output.dense.weight": [
+        [
+          128,
+          512
+        ],
+        0
+      ],
+      "bert.encoder.layer.1.attention.output.dense.weight": [
+        [
+          128,
+          128
+        ],
+        0
+      ],
+      "bert.encoder.layer.1.attention.self.key.weight": [
+        [
+          128,
+          128
+        ],
+        0
+      ],
+      "bert.encoder.layer.1.attention.self.query.weight": [
+        [
+          128,
+          128
+        ],
+        0
+      ],
+      "bert.encoder.layer.1.attention.self.value.weight": [
+        [
+          128,
+          128
+        ],
+        0
+      ],
+      "bert.encoder.layer.1.intermediate.dense.weight": [
+        [
+          512,
+          128
+        ],
+        0
+      ],
+      "bert.encoder.layer.1.output.dense.weight": [
+        [
+          128,
+          512
+        ],
+        0
+      ]
+    }
+  }
+}

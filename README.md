@@ -6,6 +6,17 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Which cleanup masks survive compilation?
+
+In [Phase 23](docs/phase23-study.md), we tested 63 individual mask
+deletions on 11 small upstream Rotom graphs. Two preserved all outputs.
+Both came from consecutive sums. A forward fusion rule produced the same
+programs as backward demand on all 87 exact cases, including 76 generated
+microbenchmarks. The two larger convolution examples needed their final
+masks. These results concern ideal slot semantics and structural costs.
+
+[Two-page brief](output/pdf/phase23.pdf) · [Slot trace](results/phase23/slot-demand.svg) · [Data](results/phase23/cases.csv) · [Reproduction](docs/phases/23.md)
+
 ## Can a compiler safely skip unused copies?
 
 The [Phase 22 evaluation](docs/evaluation.md) tests which intermediate
@@ -16,10 +27,10 @@ consumer restored all obligations in the small control.
 
 [Repeat the study](docs/phase22-reproduction.md) · [Paired results](results/phase22/paired.svg) · [Clean repeat](results/phase22/repeat)
 
-**After Phase 22** · [Research review](docs/research-round2.md) · [Reproducible examples](docs/round2-probes.md) · [Proposed Phases 23–28](docs/roadmap-23-28.md) (Chinese)
+**After Phase 22** · [Research review](docs/research-round2.md) · [Reproducible examples](docs/round2-probes.md) · [Phases 23–28](docs/roadmap-23-28.md) (Chinese)
 
 The same pruned 128-wide program also passes validation when its unspecified
-intermediate slots are required to be zero. The next study asks when
+intermediate slots are required to be zero. Phase 23 asks when
 leaving slots unspecified saves work beyond zero filling, mask folding
 and alternative layouts, especially after a segmented sum.
 
