@@ -1,0 +1,532 @@
+group,name,edit,instruction,effect,status,located,detail
+conversion,rotom-0,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-0,rotate,2,CHANGED,REJECT,2,node 1: slot 5: misaligned route
+conversion,rotom-0,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-0,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-1,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-1,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-1,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-1,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-2,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-2,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-2,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-2,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-3,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-3,rotate,2,CHANGED,REJECT,2,node 1: slot 5: misaligned route
+conversion,rotom-3,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-3,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-4,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-4,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-4,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-4,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-5,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-5,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-5,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-5,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-6,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-6,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-6,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-6,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-7,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-7,rotate,2,CHANGED,REJECT,2,node 1: slot 2: misaligned route
+conversion,rotom-7,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-7,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-8,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-8,rotate,2,CHANGED,REJECT,2,node 1: slot 5: misaligned route
+conversion,rotom-8,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-8,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-9,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-9,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-9,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-9,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-10,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-10,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-10,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-10,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-11,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-11,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-11,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-11,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-12,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-12,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-12,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-12,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-13,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-13,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-13,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-13,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-14,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-14,rotate,2,CHANGED,REJECT,2,node 1: slot 2: misaligned route
+conversion,rotom-14,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-14,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-15,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-15,rotate,2,CHANGED,REJECT,2,node 1: slot 5: misaligned route
+conversion,rotom-15,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-15,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-16,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-16,rotate,2,CHANGED,REJECT,2,node 1: slot 2: misaligned route
+conversion,rotom-16,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-16,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-17,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-17,rotate,2,CHANGED,REJECT,2,node 1: slot 5: misaligned route
+conversion,rotom-17,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-17,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-18,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-18,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-18,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-18,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-19,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-19,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-19,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-19,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-20,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-20,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-20,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-20,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-21,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-21,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-21,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-21,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-22,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-22,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-22,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-22,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-23,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-23,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-23,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-23,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-24,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-24,rotate,2,CHANGED,REJECT,2,node 1: slot 5: misaligned route
+conversion,rotom-24,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-24,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-25,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-25,rotate,2,CHANGED,REJECT,2,node 1: slot 2: misaligned route
+conversion,rotom-25,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-25,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-26,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-26,rotate,2,CHANGED,REJECT,2,node 1: slot 5: misaligned route
+conversion,rotom-26,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-26,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-27,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-27,rotate,2,CHANGED,REJECT,2,node 1: slot 2: misaligned route
+conversion,rotom-27,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-27,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-28,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-28,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-28,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-28,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-29,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-29,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-29,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-29,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-30,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-30,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-30,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-30,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-31,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-31,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-31,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-31,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-32,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-32,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-32,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-32,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-33,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-33,rotate,2,CHANGED,REJECT,2,node 1: slot 5: misaligned route
+conversion,rotom-33,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-33,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-34,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-34,rotate,2,CHANGED,REJECT,2,node 1: slot 2: misaligned route
+conversion,rotom-34,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-34,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-35,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing routed operand
+conversion,rotom-35,rotate,2,CHANGED,REJECT,2,node 1: slot 1: misaligned route
+conversion,rotom-35,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-35,add,4,CHANGED,REJECT,4,node 1: slot 0: misaligned route
+conversion,rotom-36,rotate,1,CHANGED,REJECT,1,node 1: slot 0: misaligned route
+conversion,rotom-36,mask,2,CHANGED,REJECT,2,node 1: slot 0: missing routed operand
+conversion,rotom-36,swap,5,EQUAL,ACCEPT,,all block and output obligations discharged
+conversion,rotom-36,add,5,CHANGED,REJECT,5,node 1: slot 0: misaligned route
+upstream,unary-sum-over-the-first-dim,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 1 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+upstream,unary-sum-over-the-first-dim,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+upstream,unary-sum-over-the-first-dim,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 48 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+upstream,unary-sum-over-the-first-dim,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+upstream,unary-sum-over-a-middle-dim,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 8: unexpected feature 1 in row 0 via r7[0] -> r6[0] -> r5[0] -> r4[4] -> r3[4] -> r2[6] -> r1[6] -> r0[8]"
+upstream,unary-sum-over-a-middle-dim,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+upstream,unary-sum-over-a-middle-dim,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 7: duplicate feature 14 in row 0 via r7[0] -> r6[0] -> r5[0] -> r4[4] -> r3[4] -> r2[6] -> r1[6] -> r0[7]"
+upstream,unary-sum-over-a-middle-dim,mask,7,CHANGED,REJECT,7,node 1: slot 0: missing feature 0
+upstream,unary-sum-then-add,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 1 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+upstream,unary-sum-then-add,swap,2,EQUAL,ACCEPT,,linear prefix and public bias verified
+upstream,unary-sum-then-add,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 48 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+upstream,unary-sum-then-add,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+upstream,unary-sum-then-add,add_plain,6,CHANGED,REJECT,6,"r6, slot 0: expected bias 3, got 4"
+upstream,unary-sum-twice,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 2 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+upstream,unary-sum-twice,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+upstream,unary-sum-twice,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 48 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+upstream,unary-sum-twice,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+upstream,unary-sum-then-matmul,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 7: unexpected feature 49 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[4] -> r1[4] -> r0[7]"
+upstream,unary-sum-then-matmul,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+upstream,unary-sum-then-matmul,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 6: duplicate feature 48 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[4] -> r1[4] -> r0[6]"
+upstream,unary-sum-then-matmul,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+upstream,unary-sum-then-matmul,mul,10,CHANGED,REJECT,10,"node 2: r10, slot 0: label 1 expects 3, got 4"
+upstream,unary-sum-then-matmul,label,,EQUAL,REJECT,,"node 2: slot 0, r10, input slot 0: expected label 1, got 2"
+upstream,unary-sum-then-transpose,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 2 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+upstream,unary-sum-then-transpose,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+upstream,unary-sum-then-transpose,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 48 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+upstream,unary-sum-then-transpose,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+upstream,unary-reshape-then-sum,rotate,1,CHANGED,REJECT,1,node 1: slot 0: missing feature 4
+upstream,unary-reshape-then-sum,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+upstream,unary-reshape-then-sum,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 8: duplicate feature 4 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[8]"
+upstream,unary-reshape-then-sum,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+upstream,unary-slice-with-a-step,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing feature 0
+upstream,unary-slice-with-a-step,rotate,2,CHANGED,REJECT,2,"node 1: slot 2, input slot 5: unexpected feature 5 in row 2 via r46[2] -> r43[2] -> r40[2] -> r37[2] -> r34[2] -> r31[2] -> r28[2] -> r25[2] -> r22[2] -> r19[2] -> r16[2] -> r13[2] -> r10[2] -> r7[2] -> r4[2] -> r3[2] -> r2[2] -> r0[5]"
+upstream,unary-slice-with-a-step,swap,4,EQUAL,ACCEPT,,all block and output obligations discharged
+upstream,unary-slice-with-a-step,add,4,CHANGED,REJECT,4,"node 1: slot 0, input slot 0: duplicate feature 0 in row 0 via r46[0] -> r43[0] -> r40[0] -> r37[0] -> r34[0] -> r31[0] -> r28[0] -> r25[0] -> r22[0] -> r19[0] -> r16[0] -> r13[0] -> r10[0] -> r7[0] -> r4[0] -> r1[0] -> r0[0]"
+upstream,unary-slice-with-a-start,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 5: unexpected feature 5 in row 0 via r11[0] -> r8[0] -> r5[0] -> r2[0] -> r1[0] -> r0[5]"
+upstream,unary-slice-with-a-start,mask,2,CHANGED,REJECT,2,node 1: slot 0: missing feature 4
+upstream,unary-slice-with-a-start,swap,5,EQUAL,ACCEPT,,all block and output obligations discharged
+upstream,unary-slice-with-a-start,add,5,CHANGED,REJECT,5,"node 1: slot 0, input slot 4: duplicate feature 4 in row 0 via r11[0] -> r8[0] -> r5[0] -> r2[0] -> r1[0] -> r0[4]"
+upstream,unary-slice-then-add,mask,1,CHANGED,REJECT,1,node 1: slot 0: missing feature 0
+upstream,unary-slice-then-add,rotate,2,CHANGED,REJECT,2,"node 1: slot 2, input slot 5: unexpected feature 5 in row 2 via r46[2] -> r43[2] -> r40[2] -> r37[2] -> r34[2] -> r31[2] -> r28[2] -> r25[2] -> r22[2] -> r19[2] -> r16[2] -> r13[2] -> r10[2] -> r7[2] -> r4[2] -> r3[2] -> r2[2] -> r0[5]"
+upstream,unary-slice-then-add,swap,4,EQUAL,ACCEPT,,linear prefix and public bias verified
+upstream,unary-slice-then-add,add,4,CHANGED,REJECT,4,"node 1: slot 0, input slot 0: duplicate feature 0 in row 0 via r46[0] -> r43[0] -> r40[0] -> r37[0] -> r34[0] -> r31[0] -> r28[0] -> r25[0] -> r22[0] -> r19[0] -> r16[0] -> r13[0] -> r10[0] -> r7[0] -> r4[0] -> r1[0] -> r0[0]"
+upstream,unary-slice-then-add,add_plain,47,CHANGED,REJECT,47,"r47, slot 0: expected bias 3, got 4"
+upstream,unary-negative-index,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 1 in row 0 via r2[0] -> r1[0] -> r0[4]"
+upstream,unary-negative-index,mask,2,CHANGED,REJECT,2,node 1: slot 0: missing feature 48
+upstream,unary-permute-then-add,add_plain,1,CHANGED,REJECT,1,"r1, slot 0: expected bias 3, got 4"
+upstream,regression-sum11-256,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 8: unexpected feature 1 in row 0 via r7[0] -> r6[0] -> r5[0] -> r4[4] -> r3[4] -> r2[6] -> r1[6] -> r0[8]"
+upstream,regression-sum11-256,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+upstream,regression-sum11-256,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 7: duplicate feature 56 in row 0 via r7[0] -> r6[0] -> r5[0] -> r4[4] -> r3[4] -> r2[6] -> r1[6] -> r0[7]"
+upstream,regression-sum11-256,mask,7,CHANGED,REJECT,7,node 1: slot 0: missing feature 0
+upstream,regression-multi-slice,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r95[0] -> r92[0] -> r89[0] -> r86[0] -> r83[0] -> r80[0] -> r77[0] -> r74[0] -> r71[0] -> r68[0] -> r65[0] -> r62[0] -> r59[0] -> r56[0] -> r53[0] -> r50[0] -> r47[0] -> r44[0] -> r41[0] -> r38[0] -> r35[0] -> r32[0] -> r29[0] -> r26[0] -> r23[0] -> r20[0] -> r17[0] -> r14[0] -> r11[0] -> r8[0] -> r5[0] -> r2[0] -> r1[0] -> r0[2]"
+upstream,regression-multi-slice,mask,2,CHANGED,REJECT,2,node 1: slot 0: missing feature 1
+upstream,regression-multi-slice,swap,5,EQUAL,ACCEPT,,all block and output obligations discharged
+upstream,regression-multi-slice,add,5,CHANGED,REJECT,5,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r95[0] -> r92[0] -> r89[0] -> r86[0] -> r83[0] -> r80[0] -> r77[0] -> r74[0] -> r71[0] -> r68[0] -> r65[0] -> r62[0] -> r59[0] -> r56[0] -> r53[0] -> r50[0] -> r47[0] -> r44[0] -> r41[0] -> r38[0] -> r35[0] -> r32[0] -> r29[0] -> r26[0] -> r23[0] -> r20[0] -> r17[0] -> r14[0] -> r11[0] -> r8[0] -> r5[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,sum-4-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,sum-4-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-4-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,sum-4-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,sum-4-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: wrong token 1, expected 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,sum-4-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-4-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,sum-4-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,sum-8-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,sum-8-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-8-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,sum-8-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,sum-8-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: wrong token 1, expected 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,sum-8-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-8-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,sum-8-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,sum-8-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,sum-8-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-8-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,sum-8-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,sum-8-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: wrong token 1, expected 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,sum-8-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-8-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,sum-8-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,sum-16-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,sum-16-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-16-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,sum-16-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,sum-16-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: wrong token 1, expected 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,sum-16-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-16-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,sum-16-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,sum-16-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,sum-16-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-16-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,sum-16-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,sum-16-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: wrong token 1, expected 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,sum-16-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-16-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,sum-16-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,sum-32-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,sum-32-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-32-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,sum-32-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,sum-32-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: wrong token 1, expected 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,sum-32-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-32-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,sum-32-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,sum-32-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,sum-32-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-32-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,sum-32-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,sum-32-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: wrong token 1, expected 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,sum-32-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,sum-32-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,sum-32-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,slice-4-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,slice-4-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-4-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,slice-4-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,slice-8-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,slice-8-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-8-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,slice-8-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,slice-8-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,slice-8-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-8-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,slice-8-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,slice-8-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,slice-8-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-8-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,slice-8-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,slice-16-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,slice-16-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-16-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,slice-16-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,slice-16-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,slice-16-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-16-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,slice-16-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,slice-16-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,slice-16-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-16-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,slice-16-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,slice-16-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,slice-16-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-16-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,slice-16-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,slice-32-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,slice-32-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-32-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,slice-32-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,slice-32-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,slice-32-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-32-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,slice-32-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,slice-32-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,slice-32-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-32-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,slice-32-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,slice-32-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,slice-32-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,slice-32-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,slice-32-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,square_slice-4-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,square_slice-4-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-4-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,square_slice-4-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,square_slice-4-2-2,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,square_slice-8-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,square_slice-8-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-8-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,square_slice-8-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,square_slice-8-2-1,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,square_slice-8-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,square_slice-8-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-8-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,square_slice-8-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,square_slice-8-2-2,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,square_slice-8-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,square_slice-8-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-8-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,square_slice-8-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,square_slice-8-4-2,square,6,CHANGED,REJECT,6,node 2: expected vector of width 2
+grid,square_slice-16-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,square_slice-16-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-16-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,square_slice-16-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,square_slice-16-2-1,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,square_slice-16-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,square_slice-16-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-16-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,square_slice-16-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,square_slice-16-2-2,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,square_slice-16-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,square_slice-16-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-16-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,square_slice-16-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,square_slice-16-4-1,square,6,CHANGED,REJECT,6,node 2: expected vector of width 2
+grid,square_slice-16-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,square_slice-16-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-16-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,square_slice-16-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,square_slice-16-4-2,square,6,CHANGED,REJECT,6,node 2: expected vector of width 2
+grid,square_slice-32-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,square_slice-32-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-32-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,square_slice-32-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,square_slice-32-2-1,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,square_slice-32-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,square_slice-32-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-32-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,square_slice-32-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,square_slice-32-2-2,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,square_slice-32-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,square_slice-32-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-32-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,square_slice-32-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,square_slice-32-4-1,square,6,CHANGED,REJECT,6,node 2: expected vector of width 2
+grid,square_slice-32-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,square_slice-32-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,square_slice-32-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,square_slice-32-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,square_slice-32-4-2,square,6,CHANGED,REJECT,6,node 2: expected vector of width 2
+grid,split_add-4-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,split_add-4-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-4-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,split_add-4-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,split_add-8-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,split_add-8-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-8-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,split_add-8-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,split_add-8-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,split_add-8-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-8-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,split_add-8-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,split_add-8-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,split_add-8-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-8-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,split_add-8-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,split_add-16-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,split_add-16-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-16-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,split_add-16-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,split_add-16-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,split_add-16-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-16-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,split_add-16-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,split_add-16-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,split_add-16-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-16-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,split_add-16-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,split_add-16-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,split_add-16-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-16-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,split_add-16-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,split_add-32-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,split_add-32-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-32-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,split_add-32-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,split_add-32-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,split_add-32-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-32-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,split_add-32-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,split_add-32-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,split_add-32-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-32-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,split_add-32-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,split_add-32-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,split_add-32-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,split_add-32-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,split_add-32-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,residual_slice-4-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,residual_slice-4-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-4-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,residual_slice-4-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,residual_slice-4-2-2,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,residual_slice-8-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,residual_slice-8-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-8-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,residual_slice-8-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,residual_slice-8-2-1,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,residual_slice-8-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,residual_slice-8-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-8-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,residual_slice-8-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,residual_slice-8-2-2,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,residual_slice-8-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,residual_slice-8-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-8-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,residual_slice-8-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,residual_slice-8-4-2,square,6,CHANGED,REJECT,6,node 2: expected vector of width 2
+grid,residual_slice-16-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,residual_slice-16-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-16-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,residual_slice-16-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,residual_slice-16-2-1,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,residual_slice-16-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,residual_slice-16-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-16-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,residual_slice-16-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,residual_slice-16-2-2,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,residual_slice-16-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,residual_slice-16-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-16-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,residual_slice-16-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,residual_slice-16-4-1,square,6,CHANGED,REJECT,6,node 2: expected vector of width 2
+grid,residual_slice-16-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,residual_slice-16-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-16-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,residual_slice-16-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,residual_slice-16-4-2,square,6,CHANGED,REJECT,6,node 2: expected vector of width 2
+grid,residual_slice-32-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,residual_slice-32-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-32-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,residual_slice-32-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,residual_slice-32-2-1,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,residual_slice-32-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,residual_slice-32-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-32-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,residual_slice-32-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,residual_slice-32-2-2,square,4,CHANGED,REJECT,4,node 2: expected vector of width 2
+grid,residual_slice-32-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,residual_slice-32-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-32-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,residual_slice-32-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,residual_slice-32-4-1,square,6,CHANGED,REJECT,6,node 2: expected vector of width 2
+grid,residual_slice-32-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,residual_slice-32-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,residual_slice-32-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,residual_slice-32-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,residual_slice-32-4-2,square,6,CHANGED,REJECT,6,node 2: expected vector of width 2
+grid,reduce_again-4-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,reduce_again-4-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-4-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,reduce_again-4-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,reduce_again-4-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,reduce_again-4-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-4-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,reduce_again-4-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,reduce_again-8-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,reduce_again-8-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-8-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,reduce_again-8-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,reduce_again-8-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,reduce_again-8-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-8-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,reduce_again-8-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,reduce_again-8-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,reduce_again-8-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-8-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,reduce_again-8-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,reduce_again-8-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,reduce_again-8-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-8-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,reduce_again-8-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,reduce_again-16-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,reduce_again-16-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-16-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,reduce_again-16-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,reduce_again-16-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,reduce_again-16-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-16-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,reduce_again-16-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,reduce_again-16-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,reduce_again-16-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-16-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,reduce_again-16-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,reduce_again-16-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,reduce_again-16-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-16-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,reduce_again-16-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,reduce_again-32-2-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,reduce_again-32-2-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-32-2-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,reduce_again-32-2-1,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,reduce_again-32-2-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 2: unexpected feature 2 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[2]"
+grid,reduce_again-32-2-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-32-2-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 1: duplicate feature 1 in row 0 via r3[0] -> r2[0] -> r1[0] -> r0[1]"
+grid,reduce_again-32-2-2,mask,3,CHANGED,REJECT,3,node 1: slot 0: missing feature 0
+grid,reduce_again-32-4-1,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,reduce_again-32-4-1,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-32-4-1,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,reduce_again-32-4-1,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0
+grid,reduce_again-32-4-2,rotate,1,CHANGED,REJECT,1,"node 1: slot 0, input slot 4: unexpected feature 4 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[4]"
+grid,reduce_again-32-4-2,swap,2,EQUAL,ACCEPT,,all block and output obligations discharged
+grid,reduce_again-32-4-2,add,2,CHANGED,REJECT,2,"node 1: slot 0, input slot 3: duplicate feature 3 in row 0 via r5[0] -> r4[0] -> r3[0] -> r2[2] -> r1[2] -> r0[3]"
+grid,reduce_again-32-4-2,mask,5,CHANGED,REJECT,5,node 1: slot 0: missing feature 0

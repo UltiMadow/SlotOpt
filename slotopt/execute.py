@@ -1,4 +1,4 @@
-"""Local client demo. Execute only a newly accepted v1 three-file snapshot."""
+"""Local client demo. Execute only a newly accepted three-file snapshot."""
 
 import argparse
 from dataclasses import asdict
@@ -45,6 +45,7 @@ def main():
     for name in ("source", "program", "witness"):
         parser.add_argument(name, type=Path)
     parser.add_argument("--budget", type=int, default=DEFAULT_BUDGET)
+    parser.add_argument("--strategy", choices=("paths", "memo"), default="paths")
     parser.add_argument("--expected-source", help="pinned SHA-256 of the trusted source bytes")
     parser.add_argument("--input", help="logical feature-by-token JSON matrix, otherwise seeded")
     parser.add_argument("--depth", type=int)
@@ -53,7 +54,8 @@ def main():
     args = parser.parse_args()
     try:
         plan = VerifiedPlan.from_files(args.source, args.program, args.witness,
-                                       budget=args.budget, expected_source=args.expected_source)
+                                       budget=args.budget, expected_source=args.expected_source,
+                                       strategy=args.strategy)
         x = (np.random.default_rng(741).uniform(-0.1, 0.1, plan.shape) if args.input is None
              else json.loads(args.input))
         expected, packed = plan.reference(x), plan.pack(x)

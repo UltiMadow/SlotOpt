@@ -1,0 +1,62 @@
+{
+  "base": "9836a3cc4fe226649f22af1f1fd1064b32c77a8b",
+  "rotom": "e5823caf010690de425d0729f2f9b4bc4ac4af23",
+  "files": {
+    "results/phase22/external.json": "058ce2d68952c583efc576938a0baba809afd834ee0fa2c4960b267b2891697a",
+    "results/phase23/raw.jsonl": "626e8379694f4df024f1d5917d48044ded1136b25e62d8de72b7ebdba2ab4bfb",
+    "results/phase23/cases.csv": "4c7035baaef826c5dc6fbca8b29b16cbbf4a92d8744c14b75543f9960450f0d6"
+  },
+  "rolls": false,
+  "groups": {
+    "conversion": 39,
+    "upstream": 22,
+    "grid": 84
+  },
+  "bias": [
+    "sum then add",
+    "slice then add",
+    "permute then add"
+  ],
+  "budget": 10000000,
+  "stress_budget": 100000,
+  "zero_depths": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    32
+  ],
+  "copies": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "timing": {
+    "warmup": 1,
+    "rounds": 9,
+    "threads": 1,
+    "seed": 2601
+  },
+  "held": {
+    "status": "closed",
+    "sampling": "all Phase 23 held templates, grouped by logical case; no filtering of failures",
+    "rolls": false,
+    "spellings": [
+      "original",
+      "split-index",
+      "integer-index if applicable"
+    ],
+    "budget": 10000000,
+    "primary": "all public polynomial coefficients plus both validator verdicts",
+    "seed": 2701,
+    "depth": 3,
+    "tolerance": 0.000001,
+    "threads": 1,
+    "paired_rounds": 15,
+    "repeats": 2
+  }
+}

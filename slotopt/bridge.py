@@ -69,7 +69,8 @@ class VerifiedPlan:
     inputs: tuple = field(repr=False)
     _source: bytes = field(repr=False)
 
-    def __init__(self, source, program, witness, *, budget=DEFAULT_BUDGET, expected_source=None):
+    def __init__(self, source, program, witness, *, budget=DEFAULT_BUDGET, expected_source=None,
+                 strategy="paths"):
         files = source, program, witness
         if any(type(data) is not bytes for data in files):
             raise TypeError("expected three immutable byte strings")
@@ -77,7 +78,7 @@ class VerifiedPlan:
         if expected_source is not None and expected_source != sid:
             raise ValueError("source digest mismatch")
         src, target, proof = map(_decode, files)
-        verdict = validate(src, target, proof, budget=budget)
+        verdict = validate(src, target, proof, budget=budget, strategy=strategy)
         if verdict.status != "ACCEPT":
             raise ValueError(f"{verdict.status}: {verdict.detail}")
         graph = Program(target["width"], tuple(map(_import, target["ops"])), tuple(target["outputs"]))

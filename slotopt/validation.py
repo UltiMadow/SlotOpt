@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from math import isfinite
 
 from .contracts import ANY, ZERO, Contract, Value
+from .summaries import Summaries
 
 DEFAULT_BUDGET = 10_000_000
 
@@ -68,9 +69,11 @@ def layout(raw, node, features, batch, width, *, public=False):
 
 
 class Checker:
-    def __init__(self, budget):
+    def __init__(self, budget, strategy="paths"):
         self.limit = budget
         self.work = 0
+        self.strategy = strategy
+        self.memo = None
 
     def charge(self, n):
         if n > self.limit - self.work:
@@ -78,6 +81,8 @@ class Checker:
         self.work += n
 
     def check(self, src, target, witness):
+        # Never share cached contributions between validation calls.
+        self.memo = Summaries() if self.strategy == "memo" else None
         fields(src, "version", "features", "batch", "input", "nodes", "outputs")
         fields(target, "version", "width", "ops", "outputs")
         fields(witness, "version", "blocks")
@@ -202,7 +207,7 @@ class Checker:
                           and item.token == result.token)
                 require(ok, f"r{end}, slot {s}: {kind} cannot use {item} from r{reg} for {result}")
 
-    def ancestry(self, end, parent):
+    def ancestry(self, end, parent, memo=None):
         """Reconstruct a consumer's slice, stopping only at its declared input."""
         pending, seen = [end], set()
         while pending:
@@ -210,6 +215,11 @@ class Checker:
             if r == parent or r in seen:
                 continue
             self.charge(1)
+            if memo is not None and (parent, r) in memo.slices:
+                # This whole unweighted slice was already checked and marked
+                # used, back to this exact input boundary, in this snapshot.
+                memo.slice_hits += 1
+                continue
             require(parent < r <= len(self.ops), f"r{r}: expected origin r{parent}")
             seen.add(r)
             ins = self.ops[r-1]
@@ -225,7 +235,8 @@ class Checker:
         require(type(tags) is list, "expected a list of label vectors")
         n = 0 if route else len(matrix[0])
         labels = {}
-        wires = self.ancestry(end, parent) if self.shared else range(start+1, end+1)
+        memo = self.memo if unit_sum or route else None
+        wires = self.ancestry(end, parent, memo) if self.shared else range(start+1, end+1)
         for r in wires:
             ins = self.ops[r-1]
             require(type(ins) is list and ins and type(ins[0]) is str, f"r{r}: invalid opcode")
@@ -262,10 +273,14 @@ class Checker:
                     if not number(actual) or actual != expected:
                         raise Invalid(f"r{r}, slot {s}: label {tag} expects {expected}, got {actual}")
         require(len(labels) == len(tags), "extra label vectors")
+        if memo is not None:
+            memo.slices.update((parent, r) for r in wires)
         required = [] if route else [{j for j, v in enumerate(row) if v != 0} for row in matrix]
         trail = [] if unit_sum else None
         for s, y in enumerate(out.slots):
             if y is ANY:
+                continue
+            if memo is not None and memo.matches(self, parent, inp, end, s, y, required, route):
                 continue
             seen = set()
             for pos, tag, reg in self.paths(end, s, parent, labels, trail):
@@ -342,14 +357,22 @@ class Checker:
             todo.append((a, s, tag, product, depth+1))
 
 
-def validate(source, program, witness, *, budget=DEFAULT_BUDGET):
+def validate(source, program, witness, *, budget=DEFAULT_BUDGET, strategy="paths", stats=None):
     """Replay three JSON data structures. No code from the emitter is called."""
-    checker = Checker(budget)
+    checker = Checker(budget, strategy)
     try:
         require(integer(budget), "invalid work budget")
+        if strategy not in ("paths", "memo"):
+            raise Unsupported("unknown checking strategy")
         checker.check(source, program, witness)
     except Invalid as error:
         return Verdict("REJECT", str(error), checker.work)
     except Unsupported as error:
         return Verdict("UNKNOWN", str(error), checker.work)
+    finally:
+        if stats is not None:
+            memo = checker.memo
+            stats.update(hits=memo.hits if memo else 0, entries=len(memo.cache) if memo else 0,
+                         slice_hits=memo.slice_hits if memo else 0,
+                         fallbacks=memo.fallbacks if memo else 0)
     return Verdict("ACCEPT", "all block and output obligations discharged", checker.work)

@@ -1,0 +1,23 @@
+{
+  "changed": {
+    "localized": 405,
+    "total": 405
+  },
+  "conversion": {
+    "accepted": 37,
+    "total": 39
+  },
+  "grid": {
+    "accepted": 76,
+    "total": 84
+  },
+  "mutations": {
+    "CHANGED_REJECT": 405,
+    "EQUAL_ACCEPT": 125,
+    "EQUAL_REJECT": 1
+  },
+  "upstream": {
+    "accepted": 14,
+    "total": 22
+  }
+}

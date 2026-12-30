@@ -1,0 +1,114 @@
+{
+  "groups": {
+    "conversion": {
+      "memo": {
+        "completed": 37,
+        "median_ns": 132575,
+        "median_peak_bytes": 26104
+      },
+      "paths": {
+        "completed": 37,
+        "median_ns": 100172,
+        "median_peak_bytes": 7016
+      },
+      "polynomial": {
+        "completed": 37,
+        "median_ns": 33853,
+        "median_peak_bytes": 15688
+      }
+    },
+    "fork": {
+      "memo": {
+        "completed": 2,
+        "median_ns": 421636.5,
+        "median_peak_bytes": 57484.0
+      },
+      "paths": {
+        "completed": 2,
+        "median_ns": 377891.0,
+        "median_peak_bytes": 14988.0
+      },
+      "polynomial": {
+        "completed": 2,
+        "median_ns": 494992.0,
+        "median_peak_bytes": 370344.0
+      }
+    },
+    "grid": {
+      "memo": {
+        "completed": 76,
+        "median_ns": 186623.5,
+        "median_peak_bytes": 24896.0
+      },
+      "paths": {
+        "completed": 76,
+        "median_ns": 154219.0,
+        "median_peak_bytes": 7616.0
+      },
+      "polynomial": {
+        "completed": 76,
+        "median_ns": 67292.0,
+        "median_peak_bytes": 22712.0
+      }
+    },
+    "siblings": {
+      "memo": {
+        "completed": 6,
+        "median_ns": 623983.5,
+        "median_peak_bytes": 38062.5
+      },
+      "paths": {
+        "completed": 6,
+        "median_ns": 943710.5,
+        "median_peak_bytes": 16683.5
+      },
+      "polynomial": {
+        "completed": 6,
+        "median_ns": 283828.5,
+        "median_peak_bytes": 178264.0
+      }
+    },
+    "upstream": {
+      "memo": {
+        "completed": 14,
+        "median_ns": 404768.5,
+        "median_peak_bytes": 56394.0
+      },
+      "paths": {
+        "completed": 14,
+        "median_ns": 363632.5,
+        "median_peak_bytes": 16664.0
+      },
+      "polynomial": {
+        "completed": 14,
+        "median_ns": 230227.0,
+        "median_peak_bytes": 90064.0
+      }
+    },
+    "zero": {
+      "memo": {
+        "completed": 6,
+        "median_ns": 80640.5,
+        "median_peak_bytes": 4502.5
+      },
+      "paths": {
+        "completed": 3,
+        "median_ns": 112749,
+        "median_peak_bytes": 3132
+      },
+      "polynomial": {
+        "completed": 6,
+        "median_ns": 19017.0,
+        "median_peak_bytes": 1576.0
+      }
+    }
+  },
+  "platform": "Linux x86_64",
+  "python": "3.12.3",
+  "settings": {
+    "rounds": 9,
+    "seed": 2601,
+    "threads": 1,
+    "warmup": 1
+  }
+}

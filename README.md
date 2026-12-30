@@ -6,6 +6,27 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Where did an external program go wrong?
+
+[Phase 26](docs/external-validation.md) checks 37 direct layout conversions,
+14 upstream Rotom cases and 76 generated development graphs. The following
+example changes a rotation from 8 to 4. The diagnostic command exits 1 and
+traces a wrong public slot to register 7. Try it from the project root.
+
+```bash
+python -m benchmarks.phase26.diagnose examples/phase26/wrong-rotation \
+  --reference examples/phase26/wrong-rotation-reference
+python -S -m slotopt.replay examples/phase26/wrong-rotation-reference/{source,program,witness}.json \
+  --strategy memo --stats
+```
+
+Memoization helps repeated uses of the same slot relative to the same
+parent. It costs more on the small external examples here, so ordinary
+path checking remains the default. Three final plaintext additions use
+a separate verification-only adapter.
+
+[Coverage](results/phase26/checked/coverage.csv) · [Failures](results/phase26/checked/diagnostics.json) · [Costs](results/phase26/optimized/times.csv) · [Reproduction](docs/phases/26.md)
+
 ## Can we discover reusable partial sums?
 
 [Phase 25](docs/partial-sum-search.md) automatically reconstructs the

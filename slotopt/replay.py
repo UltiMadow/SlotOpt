@@ -19,9 +19,10 @@ def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"), object_pairs_hook=unique)
 
 
-def replay(source, program, witness, *, budget=DEFAULT_BUDGET):
+def replay(source, program, witness, *, budget=DEFAULT_BUDGET, strategy="paths", stats=None):
     try:
-        return validate(load(source), load(program), load(witness), budget=budget)
+        return validate(load(source), load(program), load(witness), budget=budget,
+                        strategy=strategy, stats=stats)
     except (OSError, ValueError) as error:
         return Verdict("REJECT", f"invalid input: {error}")
     except (RecursionError, MemoryError):
@@ -33,8 +34,15 @@ def main():
     for name in ("source", "program", "witness"):
         parser.add_argument(name, type=Path)
     parser.add_argument("--budget", type=int, default=DEFAULT_BUDGET)
-    result = replay(**vars(parser.parse_args()))
-    print(json.dumps(asdict(result)))
+    parser.add_argument("--strategy", choices=("paths", "memo"), default="paths")
+    parser.add_argument("--stats", action="store_true")
+    args = parser.parse_args()
+    args.stats = {} if args.stats else None
+    result = replay(**vars(args))
+    data = asdict(result)
+    if args.stats is not None:
+        data["stats"] = args.stats
+    print(json.dumps(data))
     return {"ACCEPT": 0, "REJECT": 1, "UNKNOWN": 2}[result.status]
 
 

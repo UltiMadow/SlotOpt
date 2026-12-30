@@ -1,0 +1,111 @@
+{
+  "padding-bias": {
+    "difference": {
+      "actual": "1",
+      "example": {
+        "actual": "1",
+        "expected": "0",
+        "nonzero": []
+      },
+      "expected": "0",
+      "monomial": [],
+      "output": 0,
+      "slot": 1
+    },
+    "effect": "CHANGED",
+    "location": {
+      "actual_reads": [
+        [
+          5,
+          1
+        ]
+      ],
+      "expected_reads": [
+        [
+          5,
+          1
+        ]
+      ],
+      "path": [
+        [
+          6,
+          1
+        ]
+      ],
+      "register": 6,
+      "slot": 1
+    },
+    "verdict": {
+      "detail": "r6, slot 1: expected bias 0, got 1",
+      "status": "REJECT",
+      "work": 1286
+    }
+  },
+  "same-value-label": {
+    "difference": null,
+    "effect": "EQUAL",
+    "location": null,
+    "verdict": {
+      "detail": "node 2: slot 0, r10, input slot 0: expected label 1, got 2",
+      "status": "REJECT",
+      "work": 2499
+    }
+  },
+  "wrong-rotation": {
+    "difference": {
+      "actual": "1",
+      "example": {
+        "actual": "0",
+        "expected": "1",
+        "nonzero": [
+          [
+            16,
+            1
+          ]
+        ]
+      },
+      "expected": "0",
+      "monomial": [
+        8
+      ],
+      "output": 0,
+      "slot": 0
+    },
+    "effect": "CHANGED",
+    "location": {
+      "actual_reads": [
+        [
+          5,
+          4
+        ]
+      ],
+      "expected_reads": [
+        [
+          5,
+          8
+        ]
+      ],
+      "path": [
+        [
+          9,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "register": 7,
+      "slot": 0
+    },
+    "verdict": {
+      "detail": "node 3: slot 0, input slot 4: unexpected feature 1 in row 0 via r8[0] -> r7[0] -> r5[4]",
+      "status": "REJECT",
+      "work": 670
+    }
+  }
+}
