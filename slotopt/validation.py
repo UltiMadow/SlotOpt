@@ -1,4 +1,4 @@
-"""Independent checker for the fixed-width, ideal slot language (format v1).
+"""Independent checker for v1 ideal slot programs and v1/v2 witnesses.
 
 Only the source and external interface are trusted. Node numbers and target
 registers start at one. Zero names the single input in either namespace.
@@ -83,8 +83,9 @@ class Checker:
         fields(witness, "version", "blocks")
         for document in (src, target, witness):
             require(integer(document["version"]), "invalid format version")
-            if document["version"] != 1:
+            if document["version"] != 1 and not (document is witness and document["version"] == 2):
                 raise Unsupported("unsupported format version")
+        self.shared = witness["version"] == 2
         width, batch, features = target["width"], src["batch"], src["features"]
         require(all(integer(x, 1) for x in (width, batch, features)), "invalid dimensions")
         nodes, ops, blocks = src["nodes"], target["ops"], witness["blocks"]
@@ -126,8 +127,22 @@ class Checker:
                     require(all(sizes[a] == n for a in args), "shape mismatch")
                 out = layout(block["slots"], i, m, batch, width)
                 if op == "linear":
+                    # A pure relayout may contain no weight instruction. Only
+                    # the trusted identity map can use the routing rule.
+                    identity = (self.shared and block["tags"] == [] and m == n and
+                                all(v == int(a == b) for a, row in enumerate(matrix)
+                                    for b, v in enumerate(row)))
                     self.linear(ends[-1], end, parents[0], inputs[0], out,
-                                matrix, block["tags"])
+                                None if identity else matrix, block["tags"])
+                elif self.shared and op == "add":
+                    require(block["tags"] == [], "unexpected labels for aligned add")
+                    ins = ops[end-1]
+                    vector(ins, 3)
+                    require(ins[0] == "add" and all(integer(r) and r < end for r in ins[1:]),
+                            f"r{end}: expected aligned add")
+                    self.used.update(ins[1:])
+                    for r, parent, inp in zip(ins[1:], parents, inputs, strict=True):
+                        self.linear(ends[-1], r, parent, inp, out, None, [])
                 else:
                     require(end == ends[-1]+1 and block["tags"] == [],
                             "pointwise block must have one instruction and no labels")
@@ -173,11 +188,31 @@ class Checker:
                           and item.token == result.token)
                 require(ok, f"r{end}, slot {s}: {kind} cannot use {item} from r{reg} for {result}")
 
+    def ancestry(self, end, parent):
+        """Reconstruct a consumer's slice, stopping only at its declared input."""
+        pending, seen = [end], set()
+        while pending:
+            r = pending.pop()
+            if r == parent or r in seen:
+                continue
+            self.charge(1)
+            require(parent < r <= len(self.ops), f"r{r}: expected origin r{parent}")
+            seen.add(r)
+            ins = self.ops[r-1]
+            vector(ins, 3)
+            for a in ins[1:] if ins[0] == "add" else ins[1:2]:
+                require(integer(a) and a < r, f"r{r}: invalid predecessor")
+                pending.append(a)
+        return sorted(seen)
+
     def linear(self, start, end, parent, inp, out, matrix, tags):
+        # A route to an add operand must be the identity on logical coordinates.
+        route = matrix is None
         require(type(tags) is list, "expected a list of label vectors")
-        n = len(matrix[0])
+        n = 0 if route else len(matrix[0])
         labels = {}
-        for r in range(start+1, end+1):
+        wires = self.ancestry(end, parent) if self.shared else range(start+1, end+1)
+        for r in wires:
             ins = self.ops[r-1]
             require(type(ins) is list and ins and type(ins[0]) is str, f"r{r}: invalid opcode")
             kind = ins[0]
@@ -187,7 +222,7 @@ class Checker:
                 raise Unsupported(f"r{r}: unknown operation {kind}")
             vector(ins, 3)
             for a in ins[1:] if kind == "add" else ins[1:2]:
-                require(integer(a) and (a == parent or start < a < r),
+                require(integer(a) and (a == parent or (parent if self.shared else start) < a < r),
                         f"r{r}: undeclared or forward edge {a}, expected input r{parent}")
                 self.used.add(a)
             if kind == "rotate":
@@ -198,6 +233,7 @@ class Checker:
                 if kind == "mask":
                     require(all(number(v) and v in (0, 1) for v in ins[2]), f"r{r}: invalid mask")
                     continue
+                require(not route, f"r{r}: weight product in route")
                 require(len(labels) < len(tags), f"r{r}: missing labels")
                 row = tags[len(labels)]
                 vector(row, self.width)
@@ -210,7 +246,7 @@ class Checker:
                     if not number(actual) or actual != expected:
                         raise Invalid(f"r{r}, slot {s}: label {tag} expects {expected}, got {actual}")
         require(len(labels) == len(tags), "extra label vectors")
-        required = [{j for j, v in enumerate(row) if v != 0} for row in matrix]
+        required = [] if route else [{j for j, v in enumerate(row) if v != 0} for row in matrix]
         for s, y in enumerate(out.slots):
             if y is ANY:
                 continue
@@ -226,13 +262,19 @@ class Checker:
                 if source.token != y.token:
                     raise Invalid(f"slot {s}, r{reg}, input slot {pos}: wrong token")
                 col = source.feature
+                if route:
+                    require(col == y.feature and not seen, f"slot {s}: misaligned route")
+                    seen.add(col)
+                    continue
                 expected = 1 + y.feature*n + col
                 if tag != expected:
                     raise Invalid(f"slot {s}, r{reg}, input slot {pos}: expected label {expected}, got {tag}")
                 if col in seen:
                     raise Invalid(f"slot {s}, r{reg}, input slot {pos}: duplicate feature {col}")
                 seen.add(col)
-            if y is not ZERO:
+            if route and y is not ZERO:
+                require(seen == {y.feature}, f"slot {s}: missing routed operand")
+            elif y is not ZERO:
                 missing = required[y.feature] - seen
                 if missing:
                     raise Invalid(f"slot {s}: missing feature {min(missing)}")

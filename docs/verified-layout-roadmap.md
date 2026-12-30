@@ -1,6 +1,6 @@
 # SlotOpt 下一阶段研究路线 · 从单层验证到跨层布局优化
 
-基于 [d7fdd4c](https://github.com/UltiMadow/SlotOpt/commit/d7fdd4c052d62a986b52bc0097a7927625a26080) 规划。[Phase 17 的布局契约](phases/17.md)、[Phase 18 的组合验证](phases/18.md)、[Phase 19 的密文执行](phases/19.md)和 [Phase 20 的链式搜索](phases/20.md)已完成，Phase 21–22 为后续计划。建议依次阅读[手算例子和可靠性证明](compositional-validation.md)、[执行一致性与数值反例](checked-execution.md)、[跨层搜索推导与实验](chain-search.md)。此前的可行性检查单列在[两层实例](packed-ffn-study.md)。论文、相关工作和可用源码见[阅读与复用清单](verified-layout-reading.md)。
+基于 [d7fdd4c](https://github.com/UltiMadow/SlotOpt/commit/d7fdd4c052d62a986b52bc0097a7927625a26080) 规划。[Phase 17 的布局契约](phases/17.md)、[Phase 18 的组合验证](phases/18.md)、[Phase 19 的密文执行](phases/19.md)、[Phase 20 的链式搜索](phases/20.md)和 [Phase 21 的 DAG 优化](phases/21.md)已完成，下一步是 Phase 22 的论文式评估。建议依次阅读[手算例子和可靠性证明](compositional-validation.md)、[执行一致性与数值反例](checked-execution.md)、[跨层搜索推导与实验](chain-search.md)、[残差与分支实例](dag-search.md)。此前的可行性检查单列在[两层实例](packed-ffn-study.md)。论文、相关工作和可用源码见[阅读与复用清单](verified-layout-reading.md)。
 
 **研究问题**　给定一个静态张量程序及其可观察输出，能否用独立检查器验证每一次编译产生的槽位程序，并据此安全地省掉层间不必要的掩码、拆包与复制？
 
@@ -120,6 +120,8 @@ $$
 - 以两层局部核成本为例，若第一层输出 A 和 B 的代价分别是 5 和 7，第二层需要 B 且代价为 4，A 到 B 的转换代价为 6，则贪心选择 A 的总成本为 15，保留 B 的总成本为 11。这组人为单位成本只作为搜索器单元测试。
 
 ### Phase 21 · 第 6–7 周 · 残差、分支与外部编译器
+
+已完成。[实验报告](phases/21.md)覆盖固定拓扑序的前沿 DP、共享寄存器的独立核验、真实密文配对实验与 39 个 Rotom 接口样本。六组图的最低预测成本均与穷举一致。单独的跳连实验中，保存前沿状态比仅保留最新输出降低了 19.90% 的中位耗时。多密文与减法仍不在外部适配器的支持范围内。
 
 - 加入 $Y=X+U((WX)^{\odot 2})$ 和共享生产者的双消费者图。用小图穷举作为真值，必要时使用 OR-Tools CP-SAT。为候选核、可共享的转换结果和每个旋转偏移设选择变量。相同生产者、相同物理状态、兼容存活区间才可复用。
 - 对实际执行 DAG 计费。密钥库存按同一上下文的偏移并集计算，峰值存活和序列化字节分开测量。不能把一个转换按消费者数量重复收费，也不能把不同密文的旋转结果误作共享。

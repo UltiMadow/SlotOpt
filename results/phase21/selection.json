@@ -1,0 +1,775 @@
+{
+  "rounds": 15,
+  "input_seed": 741,
+  "order_seed": 21000,
+  "workloads": {
+    "residual": {
+      "widths": [
+        2,
+        3,
+        4
+      ],
+      "reserve": 1,
+      "choices": {
+        "canonical": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "score_ns": 65278711,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "greedy": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "score_ns": 65278711,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "dp": {
+          "path": "periodic>shift4/diagonal/4 | shift4 | shift4>periodic/diagonal/2 | periodic",
+          "score_ns": 58071778,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16,
+            32
+          ]
+        },
+        "private": {
+          "path": "periodic>shift4/diagonal/4 | shift4 | shift4>periodic/diagonal/2 | periodic",
+          "score_ns": 58071778,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16,
+            32
+          ]
+        },
+        "unshared": {
+          "path": "periodic>shift4/diagonal/4 | shift4 | shift4>periodic/diagonal/2 | periodic",
+          "score_ns": 58071778,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16,
+            32
+          ]
+        }
+      },
+      "feasible": 21
+    },
+    "skip": {
+      "widths": [
+        2,
+        3,
+        4
+      ],
+      "reserve": 1,
+      "choices": {
+        "canonical": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "score_ns": 64929649,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "greedy": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "score_ns": 64929649,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "dp": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "score_ns": 64929649,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "private": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "score_ns": 64929649,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "unshared": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "score_ns": 64929649,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ]
+        }
+      },
+      "feasible": 21
+    },
+    "fork": {
+      "widths": [
+        2,
+        3,
+        4
+      ],
+      "reserve": 0,
+      "choices": {
+        "canonical": {
+          "path": "periodic>periodic/diagonal/3 | periodic>periodic/diagonal/4 | periodic>periodic/diagonal/4",
+          "score_ns": 88957450,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "greedy": {
+          "path": "periodic>periodic/diagonal/3 | shift2>periodic/diagonal/2 | shift2>periodic/diagonal/2",
+          "score_ns": 73351216,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ]
+        },
+        "dp": {
+          "path": "shift2>periodic/diagonal/2 | shift2>periodic/diagonal/4 | shift2>periodic/diagonal/4",
+          "score_ns": 66420709,
+          "share": true,
+          "levels": [
+            0,
+            2,
+            4,
+            4
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ]
+        },
+        "private": {
+          "path": "periodic>shift4/diagonal/4 | shift4>periodic/diagonal/2 | shift4>periodic/diagonal/2",
+          "score_ns": 71085447,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16,
+            32
+          ]
+        },
+        "unshared": {
+          "path": "shift2>periodic/diagonal/2 | shift2>periodic/diagonal/4 | shift2>periodic/diagonal/4",
+          "score_ns": 80054296,
+          "share": false,
+          "levels": [
+            0,
+            2,
+            4,
+            4
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ]
+        }
+      },
+      "feasible": 499
+    },
+    "join": {
+      "widths": [
+        2,
+        3,
+        4
+      ],
+      "reserve": 0,
+      "choices": {
+        "canonical": {
+          "path": "periodic | periodic>periodic/diagonal/4 | periodic>periodic/diagonal/4 | periodic",
+          "score_ns": 67248273,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "greedy": {
+          "path": "periodic | shift2>periodic/diagonal/2 | shift2>periodic/diagonal/2 | periodic",
+          "score_ns": 51608935,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            3,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        "dp": {
+          "path": "periodic | shift2>periodic/diagonal/4 | shift2>periodic/diagonal/4 | periodic",
+          "score_ns": 51179256,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            3,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ]
+        },
+        "private": {
+          "path": "periodic | shift2>periodic/diagonal/2 | shift2>periodic/diagonal/2 | periodic",
+          "score_ns": 62709482,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            3,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        "unshared": {
+          "path": "periodic | shift2>periodic/diagonal/4 | shift2>periodic/diagonal/4 | periodic",
+          "score_ns": 68086212,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            3,
+            3,
+            3
+          ],
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ]
+        }
+      },
+      "feasible": 91
+    },
+    "fork128": {
+      "widths": [
+        4,
+        8,
+        11,
+        13
+      ],
+      "reserve": 0,
+      "choices": {
+        "canonical": {
+          "path": "periodic | periodic>periodic/diagonal/13 | periodic>periodic/diagonal/13",
+          "score_ns": 772829682,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936
+          ]
+        },
+        "greedy": {
+          "path": "periodic | shift4>periodic/diagonal/8 | shift4>periodic/diagonal/8",
+          "score_ns": 205760659,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ]
+        },
+        "dp": {
+          "path": "periodic | shift4>periodic/diagonal/8 | shift4>periodic/diagonal/8",
+          "score_ns": 205760659,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ]
+        },
+        "private": {
+          "path": "periodic | shift4>periodic/diagonal/8 | shift4>periodic/diagonal/8",
+          "score_ns": 241625100,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ]
+        },
+        "unshared": {
+          "path": "periodic | shift4>periodic/diagonal/8 | shift4>periodic/diagonal/8",
+          "score_ns": 241625100,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ]
+        }
+      },
+      "feasible": 144
+    },
+    "bert4": {
+      "widths": [
+        4,
+        8,
+        11,
+        13
+      ],
+      "reserve": 0,
+      "choices": {
+        "canonical": {
+          "path": "periodic>blocks/diagonal/13 | blocks | blocks>periodic/diagonal/13 | periodic",
+          "score_ns": 693532559,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ]
+        },
+        "greedy": {
+          "path": "periodic>blocks/diagonal/13 | blocks | blocks>periodic/diagonal/13 | periodic",
+          "score_ns": 693532559,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ]
+        },
+        "dp": {
+          "path": "periodic>blocks/diagonal/13 | blocks | blocks>periodic/diagonal/13 | periodic",
+          "score_ns": 693532559,
+          "share": true,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ]
+        },
+        "private": {
+          "path": "periodic>blocks/diagonal/13 | blocks | blocks>periodic/diagonal/13 | periodic",
+          "score_ns": 693532559,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ]
+        },
+        "unshared": {
+          "path": "periodic>blocks/diagonal/13 | blocks | blocks>periodic/diagonal/13 | periodic",
+          "score_ns": 693532559,
+          "share": false,
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ]
+        }
+      },
+      "feasible": 48
+    }
+  },
+  "calibration": "788092dda0da4a4237f433a22d2180bf20aa6a0ef02967dc85e13c2dddd759d3"
+}

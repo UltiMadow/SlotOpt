@@ -1,0 +1,29 @@
+{
+  "input_seed": 741,
+  "order_seed": 21001,
+  "rounds": 15,
+  "last_only": "shift4",
+  "prefix_ns": {
+    "periodic": 63633204,
+    "shift2": 60579096,
+    "shift4": 56426271
+  },
+  "choices": {
+    "periodic": {
+      "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+      "score_ns": 64929649
+    },
+    "shift2": {
+      "path": "periodic>shift2/diagonal/4 | shift2 | shift2>periodic/diagonal/2 | periodic",
+      "score_ns": 72829210
+    },
+    "shift4": {
+      "path": "periodic>shift4/diagonal/4 | shift4 | shift4>periodic/diagonal/2 | periodic",
+      "score_ns": 79203953
+    },
+    "dp": {
+      "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+      "score_ns": 64929649
+    }
+  }
+}

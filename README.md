@@ -40,6 +40,20 @@ python -m slotopt.chain examples/phase20/source.json results/phase20/calibration
 python -m slotopt.execute artifacts/chain-demo/{source,program,witness}.json --depth 4
 ```
 
+[Phase 21](docs/phases/21.md) extends layout selection to residuals,
+shared producers, joins and multiple outputs. On an 8-wide skip connection,
+retaining the skip layout reduced median time by 19.90% against a
+last-output-only merge. The [worked DAG example](docs/dag-search.md)
+traces the actual registers and explains how shared computations are
+validated independently. Replay a [Rotom conversion](examples/phase21/rotom)
+without installing the external compiler.
+
+```bash
+python -m slotopt.dag examples/phase21/fork/source.json artifacts/fork-demo --widths 2 3 4
+python -m slotopt.execute artifacts/fork-demo/{source,program,witness}.json --depth 4
+python -S -m slotopt.replay examples/phase21/rotom/{source,program,witness}.json
+```
+
 **What if the input is already encrypted?** On eight positions from a public 128-wide BERT checkpoint, [shifting four complete input tiles](docs/phases/09.md) reduced median time by **22.5% (1.29×)** compared with packing the three matrices side by side. The [paired study](docs/phases/13.md) charged each path for returning three replicated outputs. Every plan received the same ciphertext and used [hoisted rotations](docs/phases/07.md).
 
 | Server strategy | Median online ms | Rotation offsets | Product levels |

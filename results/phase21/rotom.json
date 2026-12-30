@@ -1,0 +1,906 @@
+{
+  "revision": "e5823caf010690de425d0729f2f9b4bc4ac4af23",
+  "cases": [
+    {
+      "shape": [
+        2,
+        4
+      ],
+      "left": [
+        0,
+        1
+      ],
+      "right": [
+        1,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        4
+      ],
+      "left": [
+        1,
+        0
+      ],
+      "right": [
+        0,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        4,
+        2
+      ],
+      "left": [
+        0,
+        1
+      ],
+      "right": [
+        1,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        4,
+        2
+      ],
+      "left": [
+        1,
+        0
+      ],
+      "right": [
+        0,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        4,
+        4
+      ],
+      "left": [
+        0,
+        1
+      ],
+      "right": [
+        1,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "b74ac5df4bb85db96b7f3e873bcf935dd6819e0e79f924b6db29d39e2a931654",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 16
+    },
+    {
+      "shape": [
+        4,
+        4
+      ],
+      "left": [
+        1,
+        0
+      ],
+      "right": [
+        0,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "b74ac5df4bb85db96b7f3e873bcf935dd6819e0e79f924b6db29d39e2a931654",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 16
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216",
+      "masks": 7,
+      "rotations": 6,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ],
+      "kind": "ordinary",
+      "status": "ACCEPT",
+      "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0",
+      "masks": 3,
+      "rotations": 2,
+      "additions": 2,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        4
+      ],
+      "left": [
+        0,
+        1
+      ],
+      "right": [
+        1,
+        0
+      ],
+      "kind": "prepacked",
+      "status": "ACCEPT",
+      "program": "c783e3981fb64750ea47dd893aa8150b7b04e54d97ff7826833d60a98ce70b00",
+      "masks": 7,
+      "rotations": 7,
+      "additions": 6,
+      "basis": 8
+    },
+    {
+      "shape": [
+        2,
+        4
+      ],
+      "left": [
+        0,
+        1
+      ],
+      "right": [
+        1,
+        0
+      ],
+      "kind": "multiple",
+      "status": "UNSUPPORTED",
+      "reason": "multiple ciphertexts"
+    },
+    {
+      "shape": [
+        2,
+        4
+      ],
+      "left": [
+        0,
+        1
+      ],
+      "right": [
+        1,
+        0
+      ],
+      "kind": "subtract",
+      "status": "UNSUPPORTED",
+      "reason": "unsupported SUB"
+    }
+  ]
+}
