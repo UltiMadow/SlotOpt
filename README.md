@@ -27,6 +27,19 @@ the repository root to evaluate the hand example on encrypted inputs 2 and 1.
 python -m slotopt.execute examples/phase18/source.json examples/phase18/program.json examples/phase18/witness.json --input '[[2],[1]]'
 ```
 
+[Phase 20](docs/phases/20.md) chooses layouts, conversions and BSGS widths
+across a whole chain. On a banded 128-wide chain, writing shifted copies
+directly saved 22.34% in median online time relative to greedy selection.
+On both BERT FFNs the two policies chose the same program. See the
+[worked example and optimality proof](docs/chain-search.md) for the
+fixed-cost model, the key budget and a measured counterexample.
+Try the 8-wide example with a fresh output directory.
+
+```bash
+python -m slotopt.chain examples/phase20/source.json results/phase20/calibration.json artifacts/chain-demo --widths 2 3 4 --reserve 1
+python -m slotopt.execute artifacts/chain-demo/{source,program,witness}.json --depth 4
+```
+
 **What if the input is already encrypted?** On eight positions from a public 128-wide BERT checkpoint, [shifting four complete input tiles](docs/phases/09.md) reduced median time by **22.5% (1.29×)** compared with packing the three matrices side by side. The [paired study](docs/phases/13.md) charged each path for returning three replicated outputs. Every plan received the same ciphertext and used [hoisted rotations](docs/phases/07.md).
 
 | Server strategy | Median online ms | Rotation offsets | Product levels |

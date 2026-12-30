@@ -1,6 +1,6 @@
 # SlotOpt 下一阶段研究路线 · 从单层验证到跨层布局优化
 
-基于 [d7fdd4c](https://github.com/UltiMadow/SlotOpt/commit/d7fdd4c052d62a986b52bc0097a7927625a26080) 规划。[Phase 17 的布局契约](phases/17.md)、[Phase 18 的组合验证](phases/18.md)和 [Phase 19 的密文执行](phases/19.md)已完成，Phase 20–22 为后续计划。建议依次阅读[手算例子和可靠性证明](compositional-validation.md)、[执行一致性与数值反例](checked-execution.md)。此前的可行性检查单列在[两层实例](packed-ffn-study.md)。论文、相关工作和可用源码见[阅读与复用清单](verified-layout-reading.md)。
+基于 [d7fdd4c](https://github.com/UltiMadow/SlotOpt/commit/d7fdd4c052d62a986b52bc0097a7927625a26080) 规划。[Phase 17 的布局契约](phases/17.md)、[Phase 18 的组合验证](phases/18.md)、[Phase 19 的密文执行](phases/19.md)和 [Phase 20 的链式搜索](phases/20.md)已完成，Phase 21–22 为后续计划。建议依次阅读[手算例子和可靠性证明](compositional-validation.md)、[执行一致性与数值反例](checked-execution.md)、[跨层搜索推导与实验](chain-search.md)。此前的可行性检查单列在[两层实例](packed-ffn-study.md)。论文、相关工作和可用源码见[阅读与复用清单](verified-layout-reading.md)。
 
 **研究问题**　给定一个静态张量程序及其可观察输出，能否用独立检查器验证每一次编译产生的槽位程序，并据此安全地省掉层间不必要的掩码、拆包与复制？
 
@@ -111,6 +111,8 @@ $$
 - 使用本地已校验的 BERT FFN 权重。第一版去偏置并使用平方和受控输入。单独在输入范围、模型误差和输出偏差有记载后，再引入真实激活及偏置。
 
 ### Phase 20 · 第 5 周 · 链式搜索和成本模型
+
+已完成。[六组实验](phases/20.md)中，动态规划与穷举的最低预测成本全部一致。预留一级的 128 维带状链比贪心少用 64 次权重乘法，实测中位耗时下降 22.34%。两组 BERT 的贪心和动态规划选了同一程序。下一步把分支的共享与存活状态纳入决策。
 
 - 对每个算子枚举输入输出布局、核、BSGS 宽度和显式转换。图中的边携带布局、层级、scale 状态和上下文。剪枝不得合并未来可行性不同的候选。
 - 先做只含局部可加成本的动态规划。以 $q$ 表示输出状态，$p$ 表示前驱，$e$ 是从 $p$ 到 $q$ 的转换及核。令 $F_j(q)=\min_{p,e}(F_{j-1}(p)+C(e))$，保留回溯索引。对全局密钥预算要额外记录已用偏移集合，或者明确把它推迟到整图检查。如果存在跨块 hoisting 或 CSE，用整图重排后重新计费。
