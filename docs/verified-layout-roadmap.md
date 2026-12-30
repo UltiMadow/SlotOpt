@@ -1,6 +1,6 @@
 # SlotOpt 下一阶段研究路线 · 从单层验证到跨层布局优化
 
-基于 [d7fdd4c](https://github.com/UltiMadow/SlotOpt/commit/d7fdd4c052d62a986b52bc0097a7927625a26080) 规划。[Phase 17 的布局契约](phases/17.md)、[Phase 18 的组合验证](phases/18.md)、[Phase 19 的密文执行](phases/19.md)、[Phase 20 的链式搜索](phases/20.md)和 [Phase 21 的 DAG 优化](phases/21.md)已完成，下一步是 Phase 22 的论文式评估。建议依次阅读[手算例子和可靠性证明](compositional-validation.md)、[执行一致性与数值反例](checked-execution.md)、[跨层搜索推导与实验](chain-search.md)、[残差与分支实例](dag-search.md)。此前的可行性检查单列在[两层实例](packed-ffn-study.md)。论文、相关工作和可用源码见[阅读与复用清单](verified-layout-reading.md)。
+基于 [d7fdd4c](https://github.com/UltiMadow/SlotOpt/commit/d7fdd4c052d62a986b52bc0097a7927625a26080) 规划。[Phase 17 的布局契约](phases/17.md)、[Phase 18 的组合验证](phases/18.md)、[Phase 19 的密文执行](phases/19.md)、[Phase 20 的链式搜索](phases/20.md)、[Phase 21 的 DAG 优化](phases/21.md)和 [Phase 22 的论文式评估](evaluation.md)均已完成。建议依次阅读[手算例子和可靠性证明](compositional-validation.md)、[执行一致性与数值反例](checked-execution.md)、[跨层搜索推导与实验](chain-search.md)、[残差与分支实例](dag-search.md)。此前的可行性检查单列在[两层实例](packed-ffn-study.md)。论文、相关工作和可用源码见[阅读与复用清单](verified-layout-reading.md)。
 
 **研究问题**　给定一个静态张量程序及其可观察输出，能否用独立检查器验证每一次编译产生的槽位程序，并据此安全地省掉层间不必要的掩码、拆包与复制？
 
@@ -129,6 +129,8 @@ $$
 - 若进展超时，保留残差和一个外部转换样本，延后通用 DAG 求解。
 
 ### Phase 22 · 第 8 周 · 论文式评估与复现
+
+已完成。[英文报告](evaluation.md)和[复现清单](phase22-reproduction.md)记录了两套独立环境共 630 次在线计时。128 维单消费者实例中，按需四份布局比严格四份布局快 16.01%，仍比手工两份布局慢 5.13%。加入互补消费者会使先前的省略失效。[可重放反例](../examples/phase22)的第二个输出会读到未承诺的槽位。下一项待检验的假设是，把按需候选接入全图搜索后，能否在未经专门构造的图上优于匹配的手工方案。
 
 - 选择和发布前冻结形状、权重来源、允许布局、种子、对照、超时、线程数、指定输出和纳入成本的操作。保留未加速、失败或不可行样本。
 - 真实 CKKS 以同一轮同密文为配对单位，至少 15 轮随机顺序，单独预热。报告中位数、四分位数、逐对差异、各层误差、密钥大小、在线耗时、编译及检查时间。若改变输入打包或上下文，则另组报告。

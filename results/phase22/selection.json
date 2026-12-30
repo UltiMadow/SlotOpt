@@ -1,0 +1,2016 @@
+{
+  "protocol": "d143c025184e907e692b8aa625dca046e33bfa37b8ba9927ce8fab5ede9d0030",
+  "cpu": "Intel(R) Core(TM) Ultra 9 285H",
+  "python": "3.12.3",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "packages": {
+    "numpy": "2.6.0",
+    "openfhe": "1.6.2.0.24.4",
+    "safetensors": "0.8.0"
+  },
+  "cases": {
+    "copies8": {
+      "strict": {
+        "source": "a5ec4a304f464af18e3c7f8e5547bf8453f98036c3cdd7289f9147cdfe701bde",
+        "program": "fc6db80ecc0d9ddbdc1bdfe48fd35ace1f927315bbbd1c4e509edd46153aa405",
+        "witness": "bef14b17c2b9a3831be1eccf9a3eaab990855b279f34910d55da961062c17523",
+        "compile_ns": 1579066,
+        "decision": {
+          "layout": "shift4",
+          "baby": 2
+        },
+        "checked_as": "strict",
+        "check_bind_ns": 1314410,
+        "work": 3091,
+        "counts": {
+          "rotations": 6,
+          "offsets": [
+            2,
+            4,
+            8,
+            12,
+            16,
+            32
+          ],
+          "products": 6,
+          "masks": 0,
+          "additions": 6,
+          "peak_live": 5,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 46296471,
+        "instructions": 19,
+        "slots": 64,
+        "cuts": [
+          10,
+          11,
+          19
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "demand": {
+        "source": "a5ec4a304f464af18e3c7f8e5547bf8453f98036c3cdd7289f9147cdfe701bde",
+        "program": "35abc8f8e0813c1d17387445210d39988e72ce358a2d0965a2f56595e8d9bb13",
+        "witness": "4c8b0f6724270eef2180f452eaecad56d9572b8c67edfc993ff5c29090d829fe",
+        "compile_ns": 1644087,
+        "decision": {
+          "layout": "shift4",
+          "baby": 2
+        },
+        "checked_as": "demand",
+        "check_bind_ns": 928668,
+        "work": 2413,
+        "counts": {
+          "rotations": 4,
+          "offsets": [
+            2,
+            8,
+            16,
+            32
+          ],
+          "products": 4,
+          "masks": 0,
+          "additions": 4,
+          "peak_live": 3,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 29698469,
+        "instructions": 13,
+        "slots": 64,
+        "cuts": [
+          4,
+          5,
+          13
+        ],
+        "free": [
+          32,
+          32,
+          0
+        ]
+      },
+      "periodic": {
+        "source": "a5ec4a304f464af18e3c7f8e5547bf8453f98036c3cdd7289f9147cdfe701bde",
+        "program": "15d49551bad1eeecae43aa51a4171d4f3f9d287f190afc23a35dbecfa897e190",
+        "witness": "1e8cbe175d799077434da004bd3ae5315653d458ba0dad3282fd2750cdf7d5e5",
+        "compile_ns": 715582,
+        "decision": {
+          "layout": "periodic",
+          "baby": 2
+        },
+        "checked_as": "periodic",
+        "check_bind_ns": 982204,
+        "work": 1803,
+        "counts": {
+          "rotations": 2,
+          "offsets": [
+            2,
+            8
+          ],
+          "products": 5,
+          "masks": 0,
+          "additions": 3,
+          "peak_live": 5,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 22381822,
+        "instructions": 11,
+        "slots": 64,
+        "cuts": [
+          1,
+          2,
+          11
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "shift2": {
+        "source": "a5ec4a304f464af18e3c7f8e5547bf8453f98036c3cdd7289f9147cdfe701bde",
+        "program": "388c9cd190ae971d92470f6c361cfcfc1aca0430bbf4ad6b536fcad117377b44",
+        "witness": "b5526a0fb850255d0e699dba6400ecdd36123276f19922659fc6274c5256be2f",
+        "compile_ns": 1355787,
+        "decision": {
+          "layout": "shift2",
+          "baby": 2
+        },
+        "checked_as": "shift2",
+        "check_bind_ns": 1073929,
+        "work": 1931,
+        "counts": {
+          "rotations": 3,
+          "offsets": [
+            2,
+            8,
+            16
+          ],
+          "products": 4,
+          "masks": 0,
+          "additions": 3,
+          "peak_live": 3,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 26527998,
+        "instructions": 11,
+        "slots": 64,
+        "cuts": [
+          4,
+          5,
+          11
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "union8": {
+      "strict": {
+        "source": "8c49a87798d6e27cb2890d1b8ecfab3cee8e467b47ae876c06549ffe2bc1d8ab",
+        "program": "3a67b95ee991bb54cac5f63d565bcaadc2bbb4961a0ff732b0e03077c4cd7344",
+        "witness": "596739550b849de3ed07c191556eba5491b6976c31ab4bf2870ba12643620472",
+        "compile_ns": 2185582,
+        "decision": {
+          "layout": "shift4",
+          "baby": 2
+        },
+        "checked_as": "strict",
+        "check_bind_ns": 2294283,
+        "work": 4955,
+        "counts": {
+          "rotations": 9,
+          "offsets": [
+            2,
+            4,
+            8,
+            12,
+            16,
+            32
+          ],
+          "products": 8,
+          "masks": 0,
+          "additions": 9,
+          "peak_live": 5,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 59827818,
+        "instructions": 27,
+        "slots": 64,
+        "cuts": [
+          10,
+          11,
+          19,
+          27
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "demand": {
+        "source": "8c49a87798d6e27cb2890d1b8ecfab3cee8e467b47ae876c06549ffe2bc1d8ab",
+        "program": "3a67b95ee991bb54cac5f63d565bcaadc2bbb4961a0ff732b0e03077c4cd7344",
+        "witness": "596739550b849de3ed07c191556eba5491b6976c31ab4bf2870ba12643620472",
+        "compile_ns": 2380712,
+        "decision": {
+          "layout": "shift4",
+          "baby": 2
+        },
+        "checked_as": "strict",
+        "check_bind_ns": 2294283,
+        "work": 4955,
+        "counts": {
+          "rotations": 9,
+          "offsets": [
+            2,
+            4,
+            8,
+            12,
+            16,
+            32
+          ],
+          "products": 8,
+          "masks": 0,
+          "additions": 9,
+          "peak_live": 5,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 59827818,
+        "instructions": 27,
+        "slots": 64,
+        "cuts": [
+          10,
+          11,
+          19,
+          27
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "periodic": {
+        "source": "8c49a87798d6e27cb2890d1b8ecfab3cee8e467b47ae876c06549ffe2bc1d8ab",
+        "program": "b5ee620587066385b8822ab2aa15a5da7b96e0dc6cd7da94c58e8e67c5e00747",
+        "witness": "1e8e94b4d85729d4ba4d41ae22db93670db7ae09f532e4878b487d328b03579f",
+        "compile_ns": 987513,
+        "decision": {
+          "layout": "periodic",
+          "baby": 2
+        },
+        "checked_as": "periodic",
+        "check_bind_ns": 1519918,
+        "work": 3221,
+        "counts": {
+          "rotations": 5,
+          "offsets": [
+            2,
+            4,
+            8,
+            12
+          ],
+          "products": 9,
+          "masks": 0,
+          "additions": 6,
+          "peak_live": 6,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 40013567,
+        "instructions": 21,
+        "slots": 64,
+        "cuts": [
+          1,
+          2,
+          11,
+          21
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "shift2": {
+        "source": "8c49a87798d6e27cb2890d1b8ecfab3cee8e467b47ae876c06549ffe2bc1d8ab",
+        "program": "daeb55997e2c30786c16222e349fc38b5ab5ea75e3d298f7321c8b37cc4dcf85",
+        "witness": "61325125edbfe2ac191637043472af18627a10d93f669d14f242341fcd651b85",
+        "compile_ns": 1784741,
+        "decision": {
+          "layout": "shift2",
+          "baby": 2
+        },
+        "checked_as": "shift2",
+        "check_bind_ns": 1329581,
+        "work": 3282,
+        "counts": {
+          "rotations": 6,
+          "offsets": [
+            2,
+            4,
+            8,
+            16
+          ],
+          "products": 6,
+          "masks": 0,
+          "additions": 5,
+          "peak_live": 4,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 40006918,
+        "instructions": 18,
+        "slots": 64,
+        "cuts": [
+          4,
+          5,
+          11,
+          18
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "copies128": {
+      "strict": {
+        "source": "4a33103d220f71ab7d63a21402e35b167456a7914d4d31e52eb39ee4a3c67b34",
+        "program": "21a9bd7794a23bf6bd20a1aa46ee8138fa420848fdafbd05280d61c190bba40d",
+        "witness": "6832b45dc308d2e47c782b3281f05b9d22d0783ef7902a31f8403d59e6c40a33",
+        "compile_ns": 87656818,
+        "decision": {
+          "layout": "shift4",
+          "baby": 8
+        },
+        "checked_as": "strict",
+        "check_bind_ns": 430423639,
+        "work": 2015347,
+        "counts": {
+          "rotations": 18,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ],
+          "products": 48,
+          "masks": 0,
+          "additions": 48,
+          "peak_live": 13,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 165598223,
+        "instructions": 115,
+        "slots": 4096,
+        "cuts": [
+          37,
+          38,
+          115
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "demand": {
+        "source": "4a33103d220f71ab7d63a21402e35b167456a7914d4d31e52eb39ee4a3c67b34",
+        "program": "ca0e66e8649734af888c1ccfaca8e64e4ca2a872e607d9a0ef5bf7b6044ccc98",
+        "witness": "e337cedf8b8cf73c58f3f88d2a4655a5d570ee9d130249619ad833b2d4fd6b0a",
+        "compile_ns": 135192296,
+        "decision": {
+          "layout": "shift4",
+          "baby": 8
+        },
+        "checked_as": "demand",
+        "check_bind_ns": 387165826,
+        "work": 1861729,
+        "counts": {
+          "rotations": 16,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            512,
+            1024,
+            2048
+          ],
+          "products": 40,
+          "masks": 0,
+          "additions": 40,
+          "peak_live": 13,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 137767275,
+        "instructions": 97,
+        "slots": 4096,
+        "cuts": [
+          19,
+          20,
+          97
+        ],
+        "free": [
+          2048,
+          2048,
+          0
+        ]
+      },
+      "periodic": {
+        "source": "4a33103d220f71ab7d63a21402e35b167456a7914d4d31e52eb39ee4a3c67b34",
+        "program": "c79e1cf113956e865b415c0e1543e7e4fb6f6b94ae7857a61c86e48e8617d61e",
+        "witness": "ee466d06bb7248c73a3b6e1d81de5ff7528c7d02cdac0be684f2e0f28d2a7ea2",
+        "compile_ns": 100569835,
+        "decision": {
+          "layout": "periodic",
+          "baby": 8
+        },
+        "checked_as": "periodic",
+        "check_bind_ns": 386128224,
+        "work": 1429656,
+        "counts": {
+          "rotations": 17,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            512,
+            576,
+            640,
+            704
+          ],
+          "products": 68,
+          "masks": 0,
+          "additions": 66,
+          "peak_live": 17,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 194938735,
+        "instructions": 152,
+        "slots": 4096,
+        "cuts": [
+          10,
+          11,
+          152
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "shift2": {
+        "source": "4a33103d220f71ab7d63a21402e35b167456a7914d4d31e52eb39ee4a3c67b34",
+        "program": "42ed0a8e8e07ab1d420e6056ae100e4fb157851f49cef01a4616d65510f1d2fc",
+        "witness": "84bd40c366c2e579a7bd8605b01c1e0352d6d10fc2b3174700be2c30fc0de7fa",
+        "compile_ns": 69533764,
+        "decision": {
+          "layout": "shift2",
+          "baby": 8
+        },
+        "checked_as": "shift2",
+        "check_bind_ns": 328383503,
+        "work": 1351775,
+        "counts": {
+          "rotations": 15,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            512,
+            1024
+          ],
+          "products": 40,
+          "masks": 0,
+          "additions": 39,
+          "peak_live": 13,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 134670660,
+        "instructions": 95,
+        "slots": 4096,
+        "cuts": [
+          19,
+          20,
+          95
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "skip8": {
+      "canonical": {
+        "source": "a29ae6227746dc5ae317dca2db5b84124b6fdb3e99158ef1ac212853d6d91f55",
+        "program": "e1c75d343eda83381e116db8f021b9b7af2d67421409f85bd4bf1303c4b759fa",
+        "witness": "9f788f4614a1b1fd204e193a0b10b0badafcf9e972723012f5b85d607b6a757e",
+        "compile_ns": 2571617,
+        "decision": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "predicted_ns": 64929649,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "share": true
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 1744030,
+        "work": 4932,
+        "counts": {
+          "rotations": 7,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "products": 14,
+          "masks": 0,
+          "additions": 13,
+          "peak_live": 8,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 64929649,
+        "instructions": 35,
+        "slots": 64,
+        "cuts": [
+          14,
+          15,
+          34,
+          35
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "source": "a29ae6227746dc5ae317dca2db5b84124b6fdb3e99158ef1ac212853d6d91f55",
+        "program": "e1c75d343eda83381e116db8f021b9b7af2d67421409f85bd4bf1303c4b759fa",
+        "witness": "9f788f4614a1b1fd204e193a0b10b0badafcf9e972723012f5b85d607b6a757e",
+        "compile_ns": 2627652,
+        "decision": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "predicted_ns": 64929649,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "share": true
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 1744030,
+        "work": 4932,
+        "counts": {
+          "rotations": 7,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "products": 14,
+          "masks": 0,
+          "additions": 13,
+          "peak_live": 8,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 64929649,
+        "instructions": 35,
+        "slots": 64,
+        "cuts": [
+          14,
+          15,
+          34,
+          35
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "dp": {
+        "source": "a29ae6227746dc5ae317dca2db5b84124b6fdb3e99158ef1ac212853d6d91f55",
+        "program": "e1c75d343eda83381e116db8f021b9b7af2d67421409f85bd4bf1303c4b759fa",
+        "witness": "9f788f4614a1b1fd204e193a0b10b0badafcf9e972723012f5b85d607b6a757e",
+        "compile_ns": 3099098,
+        "decision": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "predicted_ns": 64929649,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "share": true,
+          "feasible": 21,
+          "oracle_ns": 64929649
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 1744030,
+        "work": 4932,
+        "counts": {
+          "rotations": 7,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "products": 14,
+          "masks": 0,
+          "additions": 13,
+          "peak_live": 8,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 64929649,
+        "instructions": 35,
+        "slots": 64,
+        "cuts": [
+          14,
+          15,
+          34,
+          35
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "private": {
+        "source": "a29ae6227746dc5ae317dca2db5b84124b6fdb3e99158ef1ac212853d6d91f55",
+        "program": "e1c75d343eda83381e116db8f021b9b7af2d67421409f85bd4bf1303c4b759fa",
+        "witness": "9f788f4614a1b1fd204e193a0b10b0badafcf9e972723012f5b85d607b6a757e",
+        "compile_ns": 2836363,
+        "decision": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "predicted_ns": 64929649,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "share": false,
+          "feasible": 21,
+          "oracle_ns": 64929649
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 1744030,
+        "work": 4932,
+        "counts": {
+          "rotations": 7,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "products": 14,
+          "masks": 0,
+          "additions": 13,
+          "peak_live": 8,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 64929649,
+        "instructions": 35,
+        "slots": 64,
+        "cuts": [
+          14,
+          15,
+          34,
+          35
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unshared": {
+        "source": "a29ae6227746dc5ae317dca2db5b84124b6fdb3e99158ef1ac212853d6d91f55",
+        "program": "e1c75d343eda83381e116db8f021b9b7af2d67421409f85bd4bf1303c4b759fa",
+        "witness": "9f788f4614a1b1fd204e193a0b10b0badafcf9e972723012f5b85d607b6a757e",
+        "compile_ns": 2600283,
+        "decision": {
+          "path": "periodic>periodic/diagonal/3 | periodic | periodic>periodic/diagonal/4 | periodic",
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "predicted_ns": 64929649,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "share": false
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 1744030,
+        "work": 4932,
+        "counts": {
+          "rotations": 7,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "products": 14,
+          "masks": 0,
+          "additions": 13,
+          "peak_live": 8,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 64929649,
+        "instructions": 35,
+        "slots": 64,
+        "cuts": [
+          14,
+          15,
+          34,
+          35
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "fork8": {
+      "canonical": {
+        "source": "4bee53633f482403deca4ce6867a7247fdda17333d69c0147e7b496bc10c728e",
+        "program": "53245454cac17670bb2cc3db01cba8928df733c1ecb311448becb054e9356cd7",
+        "witness": "86bc76e69b5b3d803a333ac6b092ac57b75b368008806a78f1f593ee6e2e012c",
+        "compile_ns": 4095835,
+        "decision": {
+          "path": "periodic>periodic/diagonal/3 | periodic>periodic/diagonal/4 | periodic>periodic/diagonal/4",
+          "levels": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "predicted_ns": 88957450,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "share": true
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 2282776,
+        "work": 7333,
+        "counts": {
+          "rotations": 8,
+          "offsets": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "products": 22,
+          "masks": 0,
+          "additions": 19,
+          "peak_live": 8,
+          "depth": 2,
+          "squares": 0
+        },
+        "cost_ns": 88957450,
+        "instructions": 49,
+        "slots": 64,
+        "cuts": [
+          14,
+          33,
+          49
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "source": "4bee53633f482403deca4ce6867a7247fdda17333d69c0147e7b496bc10c728e",
+        "program": "af3ea8b785476602a90cc96fe5bf799bfe9508236ba6c90545336b463512d58e",
+        "witness": "a115f9f8212ea08ced80614c2d3757452fe95006f516ec6f942b45220cd30115",
+        "compile_ns": 3348363,
+        "decision": {
+          "path": "periodic>periodic/diagonal/3 | shift2>periodic/diagonal/2 | shift2>periodic/diagonal/2",
+          "levels": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "predicted_ns": 73351216,
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ],
+          "share": true
+        },
+        "checked_as": "greedy",
+        "check_bind_ns": 2461839,
+        "work": 10643,
+        "counts": {
+          "rotations": 9,
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ],
+          "products": 14,
+          "masks": 2,
+          "additions": 14,
+          "peak_live": 6,
+          "depth": 3,
+          "squares": 0
+        },
+        "cost_ns": 73351216,
+        "instructions": 39,
+        "slots": 64,
+        "cuts": [
+          14,
+          29,
+          39
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "dp": {
+        "source": "4bee53633f482403deca4ce6867a7247fdda17333d69c0147e7b496bc10c728e",
+        "program": "487d5793673304ca7a876c1c4e27f37dc11710cfb5ad1e9d2a2ea3c499ed5a76",
+        "witness": "7587a5e111389edcea84a3495600e0dd9ac1496d2aae2a3a13ae430452b896e2",
+        "compile_ns": 4222102,
+        "decision": {
+          "path": "shift2>periodic/diagonal/2 | shift2>periodic/diagonal/4 | shift2>periodic/diagonal/4",
+          "levels": [
+            0,
+            2,
+            4,
+            4
+          ],
+          "predicted_ns": 66420709,
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ],
+          "share": true,
+          "feasible": 499,
+          "oracle_ns": 66420709
+        },
+        "checked_as": "dp",
+        "check_bind_ns": 2881756,
+        "work": 12247,
+        "counts": {
+          "rotations": 10,
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ],
+          "products": 12,
+          "masks": 4,
+          "additions": 14,
+          "peak_live": 7,
+          "depth": 4,
+          "squares": 0
+        },
+        "cost_ns": 66420709,
+        "instructions": 40,
+        "slots": 64,
+        "cuts": [
+          15,
+          31,
+          40
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "private": {
+        "source": "4bee53633f482403deca4ce6867a7247fdda17333d69c0147e7b496bc10c728e",
+        "program": "e220aa9ddcfc399a2839bc3553b143e1029f538685bbe607c46ea082d144bde9",
+        "witness": "89656a5e994672c3978b5212d9514b71bf1984dd3b06188371eb12bf19b1ac23",
+        "compile_ns": 4573058,
+        "decision": {
+          "path": "periodic>shift4/diagonal/4 | shift4>periodic/diagonal/2 | shift4>periodic/diagonal/2",
+          "levels": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "predicted_ns": 71085447,
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16,
+            32
+          ],
+          "share": false,
+          "feasible": 499,
+          "oracle_ns": 71085447
+        },
+        "checked_as": "private",
+        "check_bind_ns": 1927579,
+        "work": 6950,
+        "counts": {
+          "rotations": 10,
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16,
+            32
+          ],
+          "products": 12,
+          "masks": 0,
+          "additions": 13,
+          "peak_live": 7,
+          "depth": 2,
+          "squares": 0
+        },
+        "cost_ns": 71085447,
+        "instructions": 35,
+        "slots": 64,
+        "cuts": [
+          19,
+          27,
+          35
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "unshared": {
+        "source": "4bee53633f482403deca4ce6867a7247fdda17333d69c0147e7b496bc10c728e",
+        "program": "e6c49e5a9b2a24fff7a647955a0f59a5eb0296e51927218a6c05fe408b83b976",
+        "witness": "da23aaa786241d8a780701fff1459530f693375497256fa8db720cce18fc8736",
+        "compile_ns": 3207966,
+        "decision": {
+          "path": "shift2>periodic/diagonal/2 | shift2>periodic/diagonal/4 | shift2>periodic/diagonal/4",
+          "levels": [
+            0,
+            2,
+            4,
+            4
+          ],
+          "predicted_ns": 80054296,
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ],
+          "share": false
+        },
+        "checked_as": "unshared",
+        "check_bind_ns": 2612731,
+        "work": 12254,
+        "counts": {
+          "rotations": 14,
+          "offsets": [
+            2,
+            4,
+            6,
+            8,
+            16
+          ],
+          "products": 12,
+          "masks": 6,
+          "additions": 15,
+          "peak_live": 6,
+          "depth": 4,
+          "squares": 0
+        },
+        "cost_ns": 80054296,
+        "instructions": 47,
+        "slots": 64,
+        "cuts": [
+          15,
+          31,
+          47
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "fork128": {
+      "canonical": {
+        "source": "367888a90aaae52a3a48f6232cd8ffec11f37a17c56417db7961f5e9981973b2",
+        "program": "af43e2ba1d5980735040691a09f979db0cda9e4a18a5696884c44c5e06070d4e",
+        "witness": "9d916f1e1347847e9ff3ebcbac1cfebf587041eab0608d304fdcc1993d85f816",
+        "compile_ns": 403856311,
+        "decision": {
+          "path": "periodic | periodic>periodic/diagonal/13 | periodic>periodic/diagonal/13",
+          "levels": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "predicted_ns": 772829682,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936
+          ],
+          "share": true
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 1445582115,
+        "work": 5284933,
+        "counts": {
+          "rotations": 30,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936
+          ],
+          "products": 256,
+          "masks": 0,
+          "additions": 254,
+          "peak_live": 25,
+          "depth": 2,
+          "squares": 1
+        },
+        "cost_ns": 772829682,
+        "instructions": 541,
+        "slots": 4096,
+        "cuts": [
+          1,
+          277,
+          541
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "source": "367888a90aaae52a3a48f6232cd8ffec11f37a17c56417db7961f5e9981973b2",
+        "program": "064c51d433dbcab48264a3e667d4fd9063a6f28e2246230c13d7508adc9d5e23",
+        "witness": "78f00b7f6b1b18a5b81cc45dd0a5d20dd8462e360f555faa0991929d4e009f54",
+        "compile_ns": 120984283,
+        "decision": {
+          "path": "periodic | shift4>periodic/diagonal/8 | shift4>periodic/diagonal/8",
+          "levels": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "predicted_ns": 205760659,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ],
+          "share": true
+        },
+        "checked_as": "greedy",
+        "check_bind_ns": 1935539520,
+        "work": 12656972,
+        "counts": {
+          "rotations": 20,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ],
+          "products": 64,
+          "masks": 4,
+          "additions": 69,
+          "peak_live": 14,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 205760659,
+        "instructions": 158,
+        "slots": 4096,
+        "cuts": [
+          1,
+          88,
+          158
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "dp": {
+        "source": "367888a90aaae52a3a48f6232cd8ffec11f37a17c56417db7961f5e9981973b2",
+        "program": "064c51d433dbcab48264a3e667d4fd9063a6f28e2246230c13d7508adc9d5e23",
+        "witness": "78f00b7f6b1b18a5b81cc45dd0a5d20dd8462e360f555faa0991929d4e009f54",
+        "compile_ns": 123876155,
+        "decision": {
+          "path": "periodic | shift4>periodic/diagonal/8 | shift4>periodic/diagonal/8",
+          "levels": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "predicted_ns": 205760659,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ],
+          "share": true,
+          "feasible": 144,
+          "oracle_ns": 205760659
+        },
+        "checked_as": "greedy",
+        "check_bind_ns": 1935539520,
+        "work": 12656972,
+        "counts": {
+          "rotations": 20,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ],
+          "products": 64,
+          "masks": 4,
+          "additions": 69,
+          "peak_live": 14,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 205760659,
+        "instructions": 158,
+        "slots": 4096,
+        "cuts": [
+          1,
+          88,
+          158
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "private": {
+        "source": "367888a90aaae52a3a48f6232cd8ffec11f37a17c56417db7961f5e9981973b2",
+        "program": "0bd788dc7ad1c6510f8eb910d47126565e09438d70a70db9e2db86f6f38c6b7b",
+        "witness": "ec93abc35697f22a59b82eaa4f2b4e6b240d5913c906441d1a7727376593e97c",
+        "compile_ns": 125256388,
+        "decision": {
+          "path": "periodic | shift4>periodic/diagonal/8 | shift4>periodic/diagonal/8",
+          "levels": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "predicted_ns": 241625100,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ],
+          "share": false,
+          "feasible": 144,
+          "oracle_ns": 241625100
+        },
+        "checked_as": "private",
+        "check_bind_ns": 1944724120,
+        "work": 12656989,
+        "counts": {
+          "rotations": 30,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ],
+          "products": 64,
+          "masks": 8,
+          "additions": 72,
+          "peak_live": 14,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 241625100,
+        "instructions": 175,
+        "slots": 4096,
+        "cuts": [
+          1,
+          88,
+          175
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      },
+      "unshared": {
+        "source": "367888a90aaae52a3a48f6232cd8ffec11f37a17c56417db7961f5e9981973b2",
+        "program": "0bd788dc7ad1c6510f8eb910d47126565e09438d70a70db9e2db86f6f38c6b7b",
+        "witness": "ec93abc35697f22a59b82eaa4f2b4e6b240d5913c906441d1a7727376593e97c",
+        "compile_ns": 127941688,
+        "decision": {
+          "path": "periodic | shift4>periodic/diagonal/8 | shift4>periodic/diagonal/8",
+          "levels": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "predicted_ns": 241625100,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ],
+          "share": false
+        },
+        "checked_as": "private",
+        "check_bind_ns": 1944724120,
+        "work": 12656989,
+        "counts": {
+          "rotations": 30,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            192,
+            256,
+            512,
+            768,
+            1024,
+            2048
+          ],
+          "products": 64,
+          "masks": 8,
+          "additions": 72,
+          "peak_live": 14,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 241625100,
+        "instructions": 175,
+        "slots": 4096,
+        "cuts": [
+          1,
+          88,
+          175
+        ],
+        "free": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "bert4": {
+      "canonical": {
+        "source": "7fabcbdd7f7ae26604efef511294121e037e315c3df2be635d32f7603af58030",
+        "program": "db09d569a84bc96b4acb26bef1b83e52eed69e098dfb73bcbb99dde88b02b344",
+        "witness": "713e491e87928dced98b7928e57726b99b4429cdc60e7ae9d7c9fab54f73edde",
+        "compile_ns": 441974821,
+        "decision": {
+          "path": "periodic>blocks/diagonal/13 | blocks | blocks>periodic/diagonal/13 | periodic",
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "predicted_ns": 693532559,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ],
+          "share": true
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 2786963390,
+        "work": 11682906,
+        "counts": {
+          "rotations": 44,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ],
+          "products": 256,
+          "masks": 0,
+          "additions": 257,
+          "peak_live": 25,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 693532559,
+        "instructions": 558,
+        "slots": 4096,
+        "cuts": [
+          276,
+          277,
+          557,
+          558
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "source": "7fabcbdd7f7ae26604efef511294121e037e315c3df2be635d32f7603af58030",
+        "program": "db09d569a84bc96b4acb26bef1b83e52eed69e098dfb73bcbb99dde88b02b344",
+        "witness": "713e491e87928dced98b7928e57726b99b4429cdc60e7ae9d7c9fab54f73edde",
+        "compile_ns": 457430079,
+        "decision": {
+          "path": "periodic>blocks/diagonal/13 | blocks | blocks>periodic/diagonal/13 | periodic",
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "predicted_ns": 693532559,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ],
+          "share": true
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 2786963390,
+        "work": 11682906,
+        "counts": {
+          "rotations": 44,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ],
+          "products": 256,
+          "masks": 0,
+          "additions": 257,
+          "peak_live": 25,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 693532559,
+        "instructions": 558,
+        "slots": 4096,
+        "cuts": [
+          276,
+          277,
+          557,
+          558
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "dp": {
+        "source": "7fabcbdd7f7ae26604efef511294121e037e315c3df2be635d32f7603af58030",
+        "program": "db09d569a84bc96b4acb26bef1b83e52eed69e098dfb73bcbb99dde88b02b344",
+        "witness": "713e491e87928dced98b7928e57726b99b4429cdc60e7ae9d7c9fab54f73edde",
+        "compile_ns": 435342270,
+        "decision": {
+          "path": "periodic>blocks/diagonal/13 | blocks | blocks>periodic/diagonal/13 | periodic",
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "predicted_ns": 693532559,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ],
+          "share": true,
+          "feasible": 48,
+          "oracle_ns": 693532559
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 2786963390,
+        "work": 11682906,
+        "counts": {
+          "rotations": 44,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ],
+          "products": 256,
+          "masks": 0,
+          "additions": 257,
+          "peak_live": 25,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 693532559,
+        "instructions": 558,
+        "slots": 4096,
+        "cuts": [
+          276,
+          277,
+          557,
+          558
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "private": {
+        "source": "7fabcbdd7f7ae26604efef511294121e037e315c3df2be635d32f7603af58030",
+        "program": "db09d569a84bc96b4acb26bef1b83e52eed69e098dfb73bcbb99dde88b02b344",
+        "witness": "713e491e87928dced98b7928e57726b99b4429cdc60e7ae9d7c9fab54f73edde",
+        "compile_ns": 447137689,
+        "decision": {
+          "path": "periodic>blocks/diagonal/13 | blocks | blocks>periodic/diagonal/13 | periodic",
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "predicted_ns": 693532559,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ],
+          "share": false,
+          "feasible": 48,
+          "oracle_ns": 693532559
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 2786963390,
+        "work": 11682906,
+        "counts": {
+          "rotations": 44,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ],
+          "products": 256,
+          "masks": 0,
+          "additions": 257,
+          "peak_live": 25,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 693532559,
+        "instructions": 558,
+        "slots": 4096,
+        "cuts": [
+          276,
+          277,
+          557,
+          558
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unshared": {
+        "source": "7fabcbdd7f7ae26604efef511294121e037e315c3df2be635d32f7603af58030",
+        "program": "db09d569a84bc96b4acb26bef1b83e52eed69e098dfb73bcbb99dde88b02b344",
+        "witness": "713e491e87928dced98b7928e57726b99b4429cdc60e7ae9d7c9fab54f73edde",
+        "compile_ns": 445645640,
+        "decision": {
+          "path": "periodic>blocks/diagonal/13 | blocks | blocks>periodic/diagonal/13 | periodic",
+          "levels": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "predicted_ns": 693532559,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ],
+          "share": false
+        },
+        "checked_as": "canonical",
+        "check_bind_ns": 2786963390,
+        "work": 11682906,
+        "counts": {
+          "rotations": 44,
+          "offsets": [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            208,
+            312,
+            416,
+            520,
+            624,
+            728,
+            832,
+            936,
+            1024,
+            2048
+          ],
+          "products": 256,
+          "masks": 0,
+          "additions": 257,
+          "peak_live": 25,
+          "depth": 3,
+          "squares": 1
+        },
+        "cost_ns": 693532559,
+        "instructions": 558,
+        "slots": 4096,
+        "cuts": [
+          276,
+          277,
+          557,
+          558
+        ],
+        "free": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

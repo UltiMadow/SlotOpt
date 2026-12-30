@@ -1,0 +1,16 @@
+{
+  "base": "57814fbffd11bd7fb8b0c84a32920b097e66c981",
+  "profiles": {
+    "results/phase20/calibration.json": "a50495d6baf2e7c47ca5cfa96ce5c8e7bf8e64e58c7596a0d5eda50ae1b22901",
+    "results/phase21/additions.json": "788092dda0da4a4237f433a22d2180bf20aa6a0ef02967dc85e13c2dddd759d3"
+  },
+  "model": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414",
+  "rotom": "e5823caf010690de425d0729f2f9b4bc4ac4af23",
+  "weights": 22001, "input": 22002, "order": 22003, "bootstrap": 22004,
+  "replicates": 10000, "rounds": 15, "depth": 4, "threads": 1, "bound": 0.1,
+  "tolerance": 1e-6, "budget": 60000000, "transitions": 1000000,
+  "widths": {"8": [2,3,4], "128": [4,8,11,13]},
+  "cases": ["copies8","union8","copies128","skip8","fork8","fork128","bert4"],
+  "timing_limit_s": 600,
+  "scaling": {"widths": [2,4,8,16,32,64,128], "squares": [1,2], "repeats": 3, "seconds": 6, "memory_mib": 768}
+}

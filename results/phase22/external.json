@@ -1,0 +1,647 @@
+[
+  {
+    "group": "rotom-0",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216"
+  },
+  {
+    "group": "rotom-0",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-1",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46"
+  },
+  {
+    "group": "rotom-1",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-2",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46"
+  },
+  {
+    "group": "rotom-2",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-3",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216"
+  },
+  {
+    "group": "rotom-3",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-4",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "b74ac5df4bb85db96b7f3e873bcf935dd6819e0e79f924b6db29d39e2a931654"
+  },
+  {
+    "group": "rotom-4",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-5",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "b74ac5df4bb85db96b7f3e873bcf935dd6819e0e79f924b6db29d39e2a931654"
+  },
+  {
+    "group": "rotom-5",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-6",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0"
+  },
+  {
+    "group": "rotom-6",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-7",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06"
+  },
+  {
+    "group": "rotom-7",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-8",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216"
+  },
+  {
+    "group": "rotom-8",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-9",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46"
+  },
+  {
+    "group": "rotom-9",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-10",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351"
+  },
+  {
+    "group": "rotom-10",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-11",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0"
+  },
+  {
+    "group": "rotom-11",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-12",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46"
+  },
+  {
+    "group": "rotom-12",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-13",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351"
+  },
+  {
+    "group": "rotom-13",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-14",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06"
+  },
+  {
+    "group": "rotom-14",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-15",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216"
+  },
+  {
+    "group": "rotom-15",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-16",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06"
+  },
+  {
+    "group": "rotom-16",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-17",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216"
+  },
+  {
+    "group": "rotom-17",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-18",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0"
+  },
+  {
+    "group": "rotom-18",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-19",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351"
+  },
+  {
+    "group": "rotom-19",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-20",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46"
+  },
+  {
+    "group": "rotom-20",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-21",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46"
+  },
+  {
+    "group": "rotom-21",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-22",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351"
+  },
+  {
+    "group": "rotom-22",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-23",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0"
+  },
+  {
+    "group": "rotom-23",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-24",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216"
+  },
+  {
+    "group": "rotom-24",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-25",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06"
+  },
+  {
+    "group": "rotom-25",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-26",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216"
+  },
+  {
+    "group": "rotom-26",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-27",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06"
+  },
+  {
+    "group": "rotom-27",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-28",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351"
+  },
+  {
+    "group": "rotom-28",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-29",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46"
+  },
+  {
+    "group": "rotom-29",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-30",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0"
+  },
+  {
+    "group": "rotom-30",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-31",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "d880cf9f6973f3fb2beaceecf5fa1252c10e3ad80a1078728381091ceb637351"
+  },
+  {
+    "group": "rotom-31",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-32",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "6980ae41fe4cf02e4d0a2285f1dfe94d7adebd1036409b9b6453f2e8c38dae46"
+  },
+  {
+    "group": "rotom-32",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-33",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "9b331fbb693d7919c51363f090403761251b1416b467bd9641c57ade1260e216"
+  },
+  {
+    "group": "rotom-33",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-34",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "78fdce88f9a54afd33f48d4e7323b12229700cb6e70c7c57cb3850bbe2cfeb06"
+  },
+  {
+    "group": "rotom-34",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-35",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "3d8f5d131adf3fcbe368cf6546bf3d1233d56cf66bfa2cf2485a0b6ebb6eeba0"
+  },
+  {
+    "group": "rotom-35",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-36",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": "",
+    "program": "c783e3981fb64750ea47dd893aa8150b7b04e54d97ff7826833d60a98ce70b00"
+  },
+  {
+    "group": "rotom-36",
+    "edit": "drop-mask-bit",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing routed operand",
+    "first_difference": "(0, 0, (0,), 1, 0)"
+  },
+  {
+    "group": "rotom-37",
+    "edit": "original",
+    "semantic": "unassessed",
+    "status": "UNSUPPORTED",
+    "detail": "multiple ciphertexts",
+    "first_difference": ""
+  },
+  {
+    "group": "rotom-38",
+    "edit": "original",
+    "semantic": "unassessed",
+    "status": "UNSUPPORTED",
+    "detail": "unsupported SUB",
+    "first_difference": ""
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "selection": "b529fc81cbde0ee311c5da839fcecabfe89527d604f6b19711241257de2edf08",
+  "status": {
+    "copies8": "OK",
+    "union8": "OK",
+    "copies128": "OK",
+    "skip8": "OK",
+    "fork8": "OK",
+    "fork128": "OK",
+    "bert4": "OK"
+  }
+}

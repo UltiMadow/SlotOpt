@@ -1,0 +1,1378 @@
+[
+  {
+    "group": "copies8",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "copies8",
+    "edit": "mul-r1",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r1, slot 0: label 1 expects 0.06579132074119493, got 1.0657913207411949",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(5298118847023595212161269316944956662059792817, 91343852333181432387730302044767688728495783936))"
+  },
+  {
+    "group": "copies8",
+    "edit": "mul-r2",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 1: r2, slot 0: label 17 expects -0.0, got 1.0",
+    "first_difference": ""
+  },
+  {
+    "group": "copies8",
+    "edit": "rotate-r3",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 32, r2, input slot 41: wrong token",
+    "first_difference": "(0, 0, (8, 8), Fraction(-19166724033491658595120921715758889624664106237, 93536104789177786765035829293842113257979682750464), 0)"
+  },
+  {
+    "group": "copies8",
+    "edit": "swap-r4",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "copies8",
+    "edit": "repeat-r4",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r1, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(1292095224190021581243105156467613729147234897, 1461501637330902918203684832716283019655932542976))"
+  },
+  {
+    "group": "copies8",
+    "edit": "square-r5",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: expected vector of width 2",
+    "first_difference": "(0, 0, (0,), 0, Fraction(1090199931953753435600123035209, 162259276829213363391578010288128))"
+  },
+  {
+    "group": "copies8",
+    "edit": "rotate-r6",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r8, input slot 3: wrong token",
+    "first_difference": "(0, 0, (2, 2), Fraction(2471359721245886319356367335250734458000267, 46768052394588893382517914646921056628989841375232), 0)"
+  },
+  {
+    "group": "copies8",
+    "edit": "mul-r7",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r7, slot 0: label 1 expects 0.05106202266595267, got 1.0510620226659526",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(207785329749047133274595039899599393825866253, 45671926166590716193865151022383844364247891968))"
+  },
+  {
+    "group": "copies8",
+    "edit": "mul-r8",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r8, slot 0: label 2 expects 0.047566295129352815, got 1.0475662951293527",
+    "first_difference": "(0, 0, (2, 2), Fraction(2471359721245886319356367335250734458000267, 46768052394588893382517914646921056628989841375232), Fraction(1700858467690407462305824386864302195433651, 1461501637330902918203684832716283019655932542976))"
+  },
+  {
+    "group": "copies8",
+    "edit": "swap-r9",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "copies8",
+    "edit": "repeat-r9",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r7, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(1292095224190021581243105156467613729147234897, 2923003274661805836407369665432566039311865085952))"
+  },
+  {
+    "group": "copies8",
+    "edit": "rotate-r10",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 13, r8, input slot 32: wrong token",
+    "first_difference": "(0, 13, (0, 0), 0, Fraction(-2761876412540582463459865817285261144114231181, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "copies8",
+    "edit": "swap-r11",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "copies8",
+    "edit": "repeat-r11",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r7, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(1292095224190021581243105156467613729147234897, 2923003274661805836407369665432566039311865085952))"
+  },
+  {
+    "group": "copies8",
+    "edit": "rotate-r12",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r7, input slot 33: wrong token",
+    "first_difference": "(0, 0, (8, 8), Fraction(-19166724033491658595120921715758889624664106237, 93536104789177786765035829293842113257979682750464), 0)"
+  },
+  {
+    "group": "copies8",
+    "edit": "swap-r13",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "copies8",
+    "edit": "repeat-r13",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r7, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(1292095224190021581243105156467613729147234897, 2923003274661805836407369665432566039311865085952))"
+  },
+  {
+    "group": "copies8",
+    "edit": "stale-label-1",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 1: r1, slot 0: label 0 expects 0, got 0.06579132074119493",
+    "first_difference": ""
+  },
+  {
+    "group": "copies8",
+    "edit": "stale-label-3",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 3: r7, slot 0: label 0 expects 0, got 0.05106202266595267",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "mul-r1",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r1, slot 0: label 1 expects 0.06579132074119493, got 1.0657913207411949",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(5298118847023595212161269316944956662059792817, 91343852333181432387730302044767688728495783936))"
+  },
+  {
+    "group": "union8",
+    "edit": "mul-r2",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r2, slot 0: label 33 expects 0.0, got 1.0",
+    "first_difference": "(1, 10, (0, 0), Fraction(1206218028256445662147176307810547260691168073, 5846006549323611672814739330865132078623730171904), Fraction(-430783871547557574913349589083130086340009018551, 5846006549323611672814739330865132078623730171904))"
+  },
+  {
+    "group": "union8",
+    "edit": "mul-r3",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r3, slot 0: label 17 expects -0.0, got 1.0",
+    "first_difference": "(1, 6, (0, 0), 0, Fraction(-5839140745943869, 72057594037927936))"
+  },
+  {
+    "group": "union8",
+    "edit": "mul-r4",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r4, slot 0: label 1 expects 0.06579132074119493, got 1.0657913207411949",
+    "first_difference": "(1, 2, (0, 0), Fraction(-1964421944264645386457840149515033070621206477, 23384026197294446691258957323460528314494920687616), Fraction(-8054933360611695176672045081927667750092833197, 365375409332725729550921208179070754913983135744))"
+  },
+  {
+    "group": "union8",
+    "edit": "rotate-r5",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 15, r2, input slot 20: wrong token",
+    "first_difference": "(0, 13, (4, 4), 0, Fraction(-10096458761627183912565371115689965600593090661, 93536104789177786765035829293842113257979682750464))"
+  },
+  {
+    "group": "union8",
+    "edit": "swap-r6",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "repeat-r6",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r1, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(1292095224190021581243105156467613729147234897, 1461501637330902918203684832716283019655932542976))"
+  },
+  {
+    "group": "union8",
+    "edit": "rotate-r7",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 31, r3, input slot 40: wrong token",
+    "first_difference": "(0, 0, (8, 8), Fraction(-19166724033491658595120921715758889624664106237, 93536104789177786765035829293842113257979682750464), 0)"
+  },
+  {
+    "group": "union8",
+    "edit": "swap-r8",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "repeat-r8",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r1, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(1292095224190021581243105156467613729147234897, 1461501637330902918203684832716283019655932542976))"
+  },
+  {
+    "group": "union8",
+    "edit": "rotate-r9",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 47, r4, input slot 60: wrong token",
+    "first_difference": "(0, 13, (7, 12), 0, Fraction(-2439392524854791024574226483682463931438217211, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "union8",
+    "edit": "swap-r10",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "repeat-r10",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r1, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(1292095224190021581243105156467613729147234897, 1461501637330902918203684832716283019655932542976))"
+  },
+  {
+    "group": "union8",
+    "edit": "square-r11",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: expected vector of width 2",
+    "first_difference": "(0, 0, (0,), 0, Fraction(1090199931953753435600123035209, 162259276829213363391578010288128))"
+  },
+  {
+    "group": "union8",
+    "edit": "rotate-r12",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r14, input slot 3: wrong token",
+    "first_difference": "(0, 0, (2, 2), Fraction(2471359721245886319356367335250734458000267, 46768052394588893382517914646921056628989841375232), 0)"
+  },
+  {
+    "group": "union8",
+    "edit": "mul-r13",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r13, slot 0: label 1 expects 0.05106202266595267, got 1.0510620226659526",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(207785329749047133274595039899599393825866253, 45671926166590716193865151022383844364247891968))"
+  },
+  {
+    "group": "union8",
+    "edit": "mul-r14",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r14, slot 0: label 2 expects 0.047566295129352815, got 1.0475662951293527",
+    "first_difference": "(0, 0, (2, 2), Fraction(2471359721245886319356367335250734458000267, 46768052394588893382517914646921056628989841375232), Fraction(1700858467690407462305824386864302195433651, 1461501637330902918203684832716283019655932542976))"
+  },
+  {
+    "group": "union8",
+    "edit": "swap-r15",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "repeat-r15",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r13, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(1292095224190021581243105156467613729147234897, 2923003274661805836407369665432566039311865085952))"
+  },
+  {
+    "group": "union8",
+    "edit": "rotate-r16",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 13, r14, input slot 32: wrong token",
+    "first_difference": "(0, 13, (0, 0), 0, Fraction(-2761876412540582463459865817285261144114231181, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "union8",
+    "edit": "swap-r17",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "repeat-r17",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r13, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(1292095224190021581243105156467613729147234897, 2923003274661805836407369665432566039311865085952))"
+  },
+  {
+    "group": "union8",
+    "edit": "rotate-r18",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r13, input slot 33: wrong token",
+    "first_difference": "(0, 0, (8, 8), Fraction(-19166724033491658595120921715758889624664106237, 93536104789177786765035829293842113257979682750464), 0)"
+  },
+  {
+    "group": "union8",
+    "edit": "swap-r19",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "repeat-r19",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r13, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), Fraction(1292095224190021581243105156467613729147234897, 2923003274661805836407369665432566039311865085952))"
+  },
+  {
+    "group": "union8",
+    "edit": "rotate-r20",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 4: slot 0, r22, input slot 19: wrong token",
+    "first_difference": "(1, 0, (6, 6), Fraction(272136300364846401380113785810746525764946385, 2923003274661805836407369665432566039311865085952), 0)"
+  },
+  {
+    "group": "union8",
+    "edit": "mul-r21",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 4: r21, slot 0: label 1 expects -0.0, got 1.0",
+    "first_difference": "(1, 0, (0, 0), 0, Fraction(1404677873111826618278848603089, 324518553658426726783156020576256))"
+  },
+  {
+    "group": "union8",
+    "edit": "mul-r22",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 4: r22, slot 0: label 2 expects -0.0, got 1.0",
+    "first_difference": "(1, 0, (2, 2), 0, Fraction(1442071774350382940017715641, 1298074214633706907132624082305024))"
+  },
+  {
+    "group": "union8",
+    "edit": "swap-r23",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "repeat-r23",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 4: slot 0, r21, input slot 16: duplicate feature 2",
+    "first_difference": "(1, 0, (4, 4), Fraction(-16878650542424201228653160786026608933702798009, 46768052394588893382517914646921056628989841375232), Fraction(-16878650542424201228653160786026608933702798009, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "union8",
+    "edit": "rotate-r24",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 4: slot 0, r21, input slot 17: wrong token",
+    "first_difference": "(1, 0, (4, 4), Fraction(-16878650542424201228653160786026608933702798009, 46768052394588893382517914646921056628989841375232), 0)"
+  },
+  {
+    "group": "union8",
+    "edit": "swap-r25",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "repeat-r25",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 4: slot 0: missing feature 2",
+    "first_difference": "(1, 0, (4, 4), Fraction(-16878650542424201228653160786026608933702798009, 46768052394588893382517914646921056628989841375232), 0)"
+  },
+  {
+    "group": "union8",
+    "edit": "rotate-r26",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 4: slot 0, r21, input slot 49: wrong token",
+    "first_difference": "(1, 0, (12, 12), Fraction(9396084398630637159646629165741641326809936067, 187072209578355573530071658587684226515959365500928), 0)"
+  },
+  {
+    "group": "union8",
+    "edit": "swap-r27",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "repeat-r27",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 4: slot 0, r21, input slot 16: duplicate feature 2",
+    "first_difference": "(1, 0, (4, 4), Fraction(-16878650542424201228653160786026608933702798009, 46768052394588893382517914646921056628989841375232), Fraction(-16878650542424201228653160786026608933702798009, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "union8",
+    "edit": "reverse-outputs",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "output 0: expected r19",
+    "first_difference": "(0, 0, (0, 0), Fraction(1292095224190021581243105156467613729147234897, 5846006549323611672814739330865132078623730171904), 0)"
+  },
+  {
+    "group": "union8",
+    "edit": "stale-label-1",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 1: r1, slot 0: label 0 expects 0, got 0.06579132074119493",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "stale-label-3",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 3: r13, slot 0: label 0 expects 0, got 0.05106202266595267",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "stale-label-4",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "mask-r1",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0: missing feature 0",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-11083754135282711986038328481439, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "rotate-r2",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r6, input slot 25: wrong token",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-48114721313214394429655960980039, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mask-r3",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r6, input slot 8: expected label 5, got 1",
+    "first_difference": "(0, 0, (8,), Fraction(16476671010355159892292418263247, 2596148429267413814265248164610048), Fraction(6706581702403145290140296433597, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r4",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r4",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r6, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-48114721313214394429655960980039, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "rotate-r5",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r7, input slot 3: wrong token",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-28070759444102145442857715066045, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r6",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r6, slot 0: label 1 expects -0.05535581392382465, got 0.9446441860761754",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(436815893264765464133591273572417, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r7",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r7, slot 0: label 2 expects 0.08279554852050372, got 1.0827955485205036",
+    "first_difference": "(0, 0, (2,), Fraction(39176143636978911767696075841053, 2596148429267413814265248164610048), Fraction(276249347496156555819242775188563, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r8",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r8",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r9, slot 0: label 2 expects 0.08279554852050372, got 0.09134636845551539",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-75062828673469153936595936024435, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r9",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r9, slot 0: label 49 expects 0.09134636845551539, got 1.0913463684555154",
+    "first_difference": "(0, 22, (0,), Fraction(103822208133685272961568384333163, 10384593717069655257060992658440192), Fraction(1076532571566261216719266141710611, 10384593717069655257060992658440192))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r10",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r10, slot 0: label 50 expects -0.05828682563121604, got 0.941713174368784",
+    "first_difference": "(0, 22, (2,), Fraction(420716780270808822718827737765, 10384593717069655257060992658440192), Fraction(973131080212846806576688673832701, 10384593717069655257060992658440192))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r11",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r11",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: extra label vectors",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-74550723556529314315317792814081, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "rotate-r12",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r9, input slot 5: wrong token",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-13344580042846218175019156541889, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r13",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r13",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: extra label vectors",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-13344580042846218175019156541889, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "rotate-r14",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r6, input slot 25: wrong token",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-740725126972968167980898951299, 81129638414606681695789005144064))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r15",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r15",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r6, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-740725126972968167980898951299, 40564819207303340847894502572032))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mask-r16",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: slot 0: missing feature 0",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-11083754135282711986038328481439, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "rotate-r17",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: slot 0, r23, input slot 25: wrong token",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-16170866645627098224149875784097, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mask-r18",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: slot 0, r23, input slot 8: expected label 5, got 1",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-28353625577840665629123630180387, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r19",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r19",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: slot 0, r23, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-16170866645627098224149875784097, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "rotate-r20",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: slot 0, r24, input slot 3: wrong token",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-43947651799687766245168474677985, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "rotate-r21",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: slot 0, r26, input slot 5: wrong token",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-210232584273385575322923451195, 162259276829213363391578010288128))"
+  },
+  {
+    "group": "fork8",
+    "edit": "rotate-r22",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: slot 0, r28, input slot 7: wrong token",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-49524381542106411121029824028441, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r23",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: r23, slot 0: label 1 expects 0.09131727646484197, got 1.091317276464842",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-324754333191903107319557574572135, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r24",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: r24, slot 0: label 2 expects 0.04927889388737425, got 1.0492788938873743",
+    "first_difference": "(0, 0, (2,), Fraction(39176143636978911767696075841053, 2596148429267413814265248164610048), Fraction(271497040572272553239463182650559, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r25",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r25",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: r26, slot 0: label 2 expects 0.04927889388737425, got -0.05395241869334993",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-69486098931050509060734586673979, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r26",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: r26, slot 0: label 3 expects -0.05395241869334993, got 0.9460475813066501",
+    "first_difference": "(0, 0, (4,), Fraction(-122306380140401474166973436730627, 10384593717069655257060992658440192), Fraction(-124952351587847321526988228501263, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r27",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r27",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: r28, slot 0: label 3 expects -0.05395241869334993, got 0.03251077421039056",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-25648752482013201461214056330585, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r28",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: r28, slot 0: label 4 expects 0.03251077421039056, got 1.0325107742103905",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(4259284980020411632356399878641, 81129638414606681695789005144064))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r29",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r29",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: extra label vectors",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-49524381542106411121029824028441, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "rotate-r30",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: slot 0, r23, input slot 25: wrong token",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-16170866645627098224149875784097, 5192296858534827628530496329220096))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r31",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r31",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: slot 0, r23, input slot 0: duplicate feature 0",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-16170866645627098224149875784097, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r32",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r32, slot 0: label 1 expects -0.02907773379407197, got 0.970922266205928",
+    "first_difference": "(1, 0, (0,), Fraction(-6499441726732086827789227987821, 649037107316853453566312041152512), Fraction(-42427419069021238435471874397037, 649037107316853453566312041152512))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r33",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r33, slot 0: label 2 expects 0.06367112242398587, got 1.0636711224239859",
+    "first_difference": "(1, 0, (2,), Fraction(12926180291260064602318193702701, 1298074214633706907132624082305024), Fraction(129086628758906882114101636118317, 1298074214633706907132624082305024))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r34",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r34",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r35, slot 0: label 2 expects 0.06367112242398587, got -0.06969080157753119",
+    "first_difference": "(1, 0, (0,), Fraction(-6499441726732086827789227987821, 649037107316853453566312041152512), Fraction(-22029112539305690398061091471975, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r35",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r35, slot 0: label 3 expects -0.06969080157753119, got 0.9303091984224688",
+    "first_difference": "(1, 0, (4,), Fraction(-9005074958512743839378957257427, 1298074214633706907132624082305024), Fraction(-49909730675848779236465250189043, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r36",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r36",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r37, slot 0: label 3 expects -0.06969080157753119, got -0.07801435352809592",
+    "first_difference": "(1, 0, (0,), Fraction(-6499441726732086827789227987821, 649037107316853453566312041152512), Fraction(-7703491543073922346968771291763, 2596148429267413814265248164610048))"
+  },
+  {
+    "group": "fork8",
+    "edit": "mul-r37",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r37, slot 0: label 4 expects -0.07801435352809592, got 0.9219856464719041",
+    "first_difference": "(1, 0, (0,), Fraction(-6499441726732086827789227987821, 649037107316853453566312041152512), Fraction(32241152420129943654023564969529, 649037107316853453566312041152512))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r38",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r38",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: extra label vectors",
+    "first_difference": "(1, 0, (0,), Fraction(-6499441726732086827789227987821, 649037107316853453566312041152512), Fraction(-16664342955295647926318158504279, 1298074214633706907132624082305024))"
+  },
+  {
+    "group": "fork8",
+    "edit": "rotate-r39",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r32, input slot 25: wrong token",
+    "first_difference": "(1, 0, (0,), Fraction(-6499441726732086827789227987821, 649037107316853453566312041152512), Fraction(-1977618246743244860983484489839, 649037107316853453566312041152512))"
+  },
+  {
+    "group": "fork8",
+    "edit": "swap-r40",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "repeat-r40",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r32, input slot 0: duplicate feature 0",
+    "first_difference": "(1, 0, (0,), Fraction(-6499441726732086827789227987821, 649037107316853453566312041152512), Fraction(-1977618246743244860983484489839, 324518553658426726783156020576256))"
+  },
+  {
+    "group": "fork8",
+    "edit": "reverse-outputs",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "output 0: expected r31",
+    "first_difference": "(0, 0, (0,), Fraction(-291644644168670988128772410737, 40564819207303340847894502572032), Fraction(-6499441726732086827789227987821, 649037107316853453566312041152512))"
+  },
+  {
+    "group": "fork8",
+    "edit": "stale-label-1",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 1: r6, slot 0: label 0 expects 0, got -0.05535581392382465",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "stale-label-2",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 2: r23, slot 0: label 0 expects 0, got 0.09131727646484197",
+    "first_difference": ""
+  },
+  {
+    "group": "fork8",
+    "edit": "stale-label-3",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 3: r32, slot 0: label 0 expects 0, got -0.02907773379407197",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "original",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "rotate-r1",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r4, input slot 3: wrong token",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-144976247717766487777178749437621126336306337, 730750818665451459101842416358141509827966271488))"
+  },
+  {
+    "group": "skip8",
+    "edit": "rotate-r2",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r6, input slot 5: wrong token",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-15121811729325639837068285752867923128574962993, 46768052394588893382517914646921056628989841375232))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r3",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r3, slot 0: label 1 expects -0.09511097273096464, got 0.9048890272690353",
+    "first_difference": "(0, 0, (0,), Fraction(-1713366965400071, 18014398509481984), Fraction(2037628943010239, 2251799813685248))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r4",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r4, slot 0: label 2 expects -0.039351458514940464, got 0.9606485414850595",
+    "first_difference": "(0, 0, (0, 2), Fraction(-7342509014249191785779128197640538647686761853, 93536104789177786765035829293842113257979682750464), Fraction(140879563129795344890181833571608287013707965827, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r5",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r5",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r6, slot 0: label 2 expects -0.039351458514940464, got 0.049533934897441956",
+    "first_difference": "(0, 0, (0,), Fraction(-1713366965400071, 18014398509481984), Fraction(-1713366965400071, 9007199254740992))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r6",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r6, slot 0: label 3 expects 0.049533934897441956, got 1.049533934897442",
+    "first_difference": "(0, 0, (0, 4), Fraction(1237180115668420544468429626086457316546533495, 5846006549323611672814739330865132078623730171904), Fraction(36915977711507831996339256940870966584820455543, 5846006549323611672814739330865132078623730171904))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r7",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r7",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r8, slot 0: label 3 expects 0.049533934897441956, got -0.000695702030972134",
+    "first_difference": "(0, 0, (0,), Fraction(-1713366965400071, 18014398509481984), Fraction(-1713366965400071, 9007199254740992))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r8",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r8, slot 0: label 41 expects -0.000695702030972134, got 0.9993042979690279",
+    "first_difference": "(0, 44, (0, 0), Fraction(282451781569717434270688501574807682468672540559, 374144419156711147060143317175368453031918731001856), Fraction(-32591435091254991588664997393865146667820025540721, 374144419156711147060143317175368453031918731001856))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r9",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r9, slot 0: label 42 expects -0.097608389560487, got 0.902391610439513",
+    "first_difference": "(0, 44, (0, 2), Fraction(74739739268917705135394344913523781640036770949, 187072209578355573530071658587684226515959365500928), Fraction(97642035480266351556422971496682307943308467749, 187072209578355573530071658587684226515959365500928))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r10",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r10",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r11, slot 0: label 42 expects -0.097608389560487, got 0.018624209055947014",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-2705434106009358031361915532747151036037423639, 11692013098647223345629478661730264157247460343808))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r11",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: r11, slot 0: label 43 expects 0.018624209055947014, got 1.018624209055947",
+    "first_difference": "(0, 44, (0, 4), Fraction(-4895378276739441648119517180533066299195505083, 5846006549323611672814739330865132078623730171904), Fraction(-1044920380033699116831737011402488628673880597, 1461501637330902918203684832716283019655932542976))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r12",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r12",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: extra label vectors",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-7991029059489374482596016895263840392899600695, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "skip8",
+    "edit": "rotate-r13",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: slot 0, r8, input slot 7: wrong token",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-7978159616306061378854871137723228122601044537, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r14",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r14",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 1: extra label vectors",
+    "first_difference": "(0, 0, (0,), Fraction(-1713366965400071, 18014398509481984), Fraction(-1713366965400071, 9007199254740992))"
+  },
+  {
+    "group": "skip8",
+    "edit": "square-r15",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 2: expected vector of width 2",
+    "first_difference": "(0, 0, (0,), Fraction(-1713366965400071, 18014398509481984), Fraction(-54897544088102066392682878882815, 649037107316853453566312041152512))"
+  },
+  {
+    "group": "skip8",
+    "edit": "rotate-r16",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r20, input slot 3: wrong token",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-10825404240275172986373964870856744243797343515, 46768052394588893382517914646921056628989841375232))"
+  },
+  {
+    "group": "skip8",
+    "edit": "rotate-r17",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r22, input slot 5: wrong token",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-9985015396467816652050789497288338199121265179, 46768052394588893382517914646921056628989841375232))"
+  },
+  {
+    "group": "skip8",
+    "edit": "rotate-r18",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r24, input slot 7: wrong token",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-14421157527315751816438655070577209943026255637, 46768052394588893382517914646921056628989841375232))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r19",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r19, slot 0: label 1 expects -0.03208413191438579, got 0.9679158680856143",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(412242387100169900359240808954630111111702211659, 46768052394588893382517914646921056628989841375232))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r20",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r20, slot 0: label 2 expects -0.08070021153991597, got 0.919299788460084",
+    "first_difference": "(0, 0, (2, 2), Fraction(-1716296334389424641948513329644660437435720036291, 1496577676626844588240573268701473812127674924007424), Fraction(11010080837963532903111077681428523190948110210557, 1496577676626844588240573268701473812127674924007424))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r21",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r21",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r22, slot 0: label 2 expects -0.08070021153991597, got 0.08444937058551047",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-24399738202191911916618871689095242006998242737, 46768052394588893382517914646921056628989841375232))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r22",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r22, slot 0: label 3 expects 0.08444937058551047, got 1.0844493705855105",
+    "first_difference": "(0, 0, (4, 4), Fraction(-154101381064755403688943665062520311938492936005, 374144419156711147060143317175368453031918731001856), Fraction(-150948171979096622274892126836156912693800887805, 374144419156711147060143317175368453031918731001856))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r23",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r23",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r24, slot 0: label 3 expects 0.08444937058551047, got 0.07917497375185584",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-24399738202191911916618871689095242006998242737, 46768052394588893382517914646921056628989841375232))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r24",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r24, slot 0: label 4 expects 0.07917497375185584, got 1.079174973751856",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(54053082932013476266569647756822747916807186631, 46768052394588893382517914646921056628989841375232))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r25",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r25",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r26, slot 0: label 4 expects 0.07917497375185584, got 0.04382401077712028",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-29536534535049735101636367944674826936451940551, 46768052394588893382517914646921056628989841375232))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r26",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r26, slot 0: label 33 expects 0.04382401077712028, got 1.0438240107771204",
+    "first_difference": "(0, 56, (0, 0), Fraction(19006175253810184556801871873794961936716234323, 187072209578355573530071658587684226515959365500928), Fraction(1711279554139873727917070708256787926950587959955, 187072209578355573530071658587684226515959365500928))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r27",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r27, slot 0: label 34 expects 0.09285965240352406, got 1.0928596524035241",
+    "first_difference": "(0, 56, (2, 2), Fraction(246472831856194525385339251092808963447390344377, 187072209578355573530071658587684226515959365500928), Fraction(1837269978400314395131750087605062298716350800897, 187072209578355573530071658587684226515959365500928))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r28",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r28",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r29, slot 0: label 34 expects 0.09285965240352406, got 0.010651219013118468",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-5415642790398023200027841860923308585923147885, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r29",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r29, slot 0: label 35 expects 0.010651219013118468, got 1.0106512190131185",
+    "first_difference": "(0, 56, (4, 4), Fraction(-115753254859938252533660694011684622657546678071, 374144419156711147060143317175368453031918731001856), Fraction(-112600045774279471119609155785321223412854629871, 374144419156711147060143317175368453031918731001856))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r30",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r30",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r31, slot 0: label 35 expects 0.010651219013118468, got -0.029945226526926993",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-4995725059029736601960681188029322167135271629, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "skip8",
+    "edit": "mul-r31",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: r31, slot 0: label 36 expects -0.029945226526926993, got 0.970054773473073",
+    "first_difference": "(0, 56, (0, 0), Fraction(19006175253810184556801871873794961936716234323, 187072209578355573530071658587684226515959365500928), Fraction(278522337467247899715290810909855677793587789395, 187072209578355573530071658587684226515959365500928))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r32",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r32",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: extra label vectors",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-5065869070463862327901880547558385200249120031, 23384026197294446691258957323460528314494920687616))"
+  },
+  {
+    "group": "skip8",
+    "edit": "rotate-r33",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: slot 0, r26, input slot 9: wrong token",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-131827878874814571984977445857476244166357431, 730750818665451459101842416358141509827966271488))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r34",
+    "semantic": "equal",
+    "status": "ACCEPT",
+    "detail": "all block and output obligations discharged",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r34",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 3: extra label vectors",
+    "first_difference": "(0, 0, (0, 0), Fraction(-10825957621345956124562818898637177450897669339, 46768052394588893382517914646921056628989841375232), Fraction(-131827878874814571984977445857476244166357431, 365375409332725729550921208179070754913983135744))"
+  },
+  {
+    "group": "skip8",
+    "edit": "swap-r35",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 4: expected vector of width 3",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "repeat-r35",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 4: r14: expected origin r34",
+    "first_difference": "(0, 0, (0,), Fraction(-1713366965400071, 18014398509481984), Fraction(-1713366965400071, 9007199254740992))"
+  },
+  {
+    "group": "skip8",
+    "edit": "stale-label-1",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 1: r3, slot 0: label 0 expects 0, got -0.09511097273096464",
+    "first_difference": ""
+  },
+  {
+    "group": "skip8",
+    "edit": "stale-label-3",
+    "semantic": "equal",
+    "status": "REJECT",
+    "detail": "node 3: r19, slot 0: label 0 expects 0, got -0.03208413191438579",
+    "first_difference": ""
+  },
+  {
+    "group": "union8",
+    "edit": "ignore-consumer",
+    "semantic": "different",
+    "status": "REJECT",
+    "detail": "node 4: slot 0, r15, input slot 16: reads ANY",
+    "first_difference": "(1, 0, (4, 4), Fraction(-16878650542424201228653160786026608933702798009, 46768052394588893382517914646921056628989841375232), 0)"
+  }
+]

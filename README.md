@@ -6,6 +6,26 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Can a compiler safely skip unused copies?
+
+The [Phase 22 evaluation](docs/evaluation.md) tests which intermediate
+slots can be left unspecified while preserving **every** public output.
+At width 128, pruning reduced the matched four-copy median from 188.83 to
+158.60 ms. A hand two-copy kernel took 150.86 ms. Adding a complementary
+consumer restored all obligations in the small control.
+
+[Repeat the study](docs/phase22-reproduction.md) · [Paired results](results/phase22/paired.svg) · [Clean repeat](results/phase22/repeat)
+
+Try the intentionally incorrect [two-consumer example](examples/phase22).
+This command should exit with status 1 and identify a read of an
+unspecified slot in node 4.
+
+```bash
+python -S -m slotopt.replay examples/phase22/{source,program,witness}.json
+```
+
+## From slot contracts to graph optimization
+
 **Cross-layer work.** [Phase 17](docs/phases/17.md) adds a packed output interface,
 slot contracts and backward dependency checks. Run `python -m examples.ffn_layout_probe`
 to see how a missing tile carry or an extra consumer can expose unspecified slots.
