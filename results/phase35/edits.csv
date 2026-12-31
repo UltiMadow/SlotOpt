@@ -1,0 +1,535 @@
+key,edit,reg,changed,first_delta,status
+rotom-0,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-0,rotate,2,True,"(0, 5, (6,), 1, 0)",no certificate no verified block proposal
+rotom-0,swap,4,False,,accepted
+rotom-0,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-1,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-1,rotate,2,True,"(0, 1, (1,), 1, 0)",no certificate no verified block proposal
+rotom-1,swap,4,False,,accepted
+rotom-1,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-2,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-2,rotate,2,True,"(0, 1, (2,), 1, 0)",no certificate no verified block proposal
+rotom-2,swap,4,False,,accepted
+rotom-2,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-3,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-3,rotate,2,True,"(0, 5, (5,), 1, 0)",no certificate no verified block proposal
+rotom-3,swap,4,False,,accepted
+rotom-3,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-4,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-4,rotate,2,True,"(0, 1, (4,), 1, 0)",no certificate no verified block proposal
+rotom-4,swap,4,False,,accepted
+rotom-4,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-5,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-5,rotate,2,True,"(0, 1, (1,), 1, 0)",no certificate no verified block proposal
+rotom-5,swap,4,False,,accepted
+rotom-5,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-6,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-6,rotate,2,True,"(0, 1, (2,), 1, 0)",no certificate no verified block proposal
+rotom-6,swap,4,False,,accepted
+rotom-6,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-7,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-7,rotate,2,True,"(0, 2, (4,), 1, 0)",no certificate no verified block proposal
+rotom-7,swap,4,False,,accepted
+rotom-7,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-8,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-8,rotate,2,True,"(0, 5, (6,), 1, 0)",no certificate no verified block proposal
+rotom-8,swap,4,False,,accepted
+rotom-8,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-9,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-9,rotate,2,True,"(0, 1, (2,), 1, 0)",no certificate no verified block proposal
+rotom-9,swap,4,False,,accepted
+rotom-9,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-10,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-10,rotate,2,True,"(0, 1, (4,), 1, 0)",no certificate no verified block proposal
+rotom-10,swap,4,False,,accepted
+rotom-10,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-11,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-11,rotate,2,True,"(0, 1, (1,), 1, 0)",no certificate no verified block proposal
+rotom-11,swap,4,False,,accepted
+rotom-11,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-12,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-12,rotate,2,True,"(0, 1, (1,), 1, 0)",no certificate no verified block proposal
+rotom-12,swap,4,False,,accepted
+rotom-12,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-13,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-13,rotate,2,True,"(0, 1, (4,), 1, 0)",no certificate no verified block proposal
+rotom-13,swap,4,False,,accepted
+rotom-13,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-14,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-14,rotate,2,True,"(0, 2, (4,), 1, 0)",no certificate no verified block proposal
+rotom-14,swap,4,False,,accepted
+rotom-14,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-15,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-15,rotate,2,True,"(0, 5, (5,), 1, 0)",no certificate no verified block proposal
+rotom-15,swap,4,False,,accepted
+rotom-15,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-16,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-16,rotate,2,True,"(0, 2, (2,), 1, 0)",no certificate no verified block proposal
+rotom-16,swap,4,False,,accepted
+rotom-16,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-17,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-17,rotate,2,True,"(0, 5, (6,), 1, 0)",no certificate no verified block proposal
+rotom-17,swap,4,False,,accepted
+rotom-17,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-18,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-18,rotate,2,True,"(0, 1, (4,), 1, 0)",no certificate no verified block proposal
+rotom-18,swap,4,False,,accepted
+rotom-18,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-19,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-19,rotate,2,True,"(0, 1, (2,), 1, 0)",no certificate no verified block proposal
+rotom-19,swap,4,False,,accepted
+rotom-19,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-20,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-20,rotate,2,True,"(0, 1, (4,), 1, 0)",no certificate no verified block proposal
+rotom-20,swap,4,False,,accepted
+rotom-20,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-21,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-21,rotate,2,True,"(0, 1, (1,), 1, 0)",no certificate no verified block proposal
+rotom-21,swap,4,False,,accepted
+rotom-21,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-22,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-22,rotate,2,True,"(0, 1, (2,), 1, 0)",no certificate no verified block proposal
+rotom-22,swap,4,False,,accepted
+rotom-22,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-23,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-23,rotate,2,True,"(0, 1, (1,), 1, 0)",no certificate no verified block proposal
+rotom-23,swap,4,False,,accepted
+rotom-23,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-24,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-24,rotate,2,True,"(0, 5, (3,), 1, 0)",no certificate no verified block proposal
+rotom-24,swap,4,False,,accepted
+rotom-24,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-25,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-25,rotate,2,True,"(0, 2, (2,), 1, 0)",no certificate no verified block proposal
+rotom-25,swap,4,False,,accepted
+rotom-25,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-26,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-26,rotate,2,True,"(0, 5, (5,), 1, 0)",no certificate no verified block proposal
+rotom-26,swap,4,False,,accepted
+rotom-26,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-27,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-27,rotate,2,True,"(0, 2, (1,), 1, 0)",no certificate no verified block proposal
+rotom-27,swap,4,False,,accepted
+rotom-27,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-28,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-28,rotate,2,True,"(0, 1, (1,), 1, 0)",no certificate no verified block proposal
+rotom-28,swap,4,False,,accepted
+rotom-28,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-29,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-29,rotate,2,True,"(0, 1, (4,), 1, 0)",no certificate no verified block proposal
+rotom-29,swap,4,False,,accepted
+rotom-29,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-30,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-30,rotate,2,True,"(0, 1, (4,), 1, 0)",no certificate no verified block proposal
+rotom-30,swap,4,False,,accepted
+rotom-30,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-31,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-31,rotate,2,True,"(0, 1, (1,), 1, 0)",no certificate no verified block proposal
+rotom-31,swap,4,False,,accepted
+rotom-31,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-32,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-32,rotate,2,True,"(0, 1, (2,), 1, 0)",no certificate no verified block proposal
+rotom-32,swap,4,False,,accepted
+rotom-32,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-33,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-33,rotate,2,True,"(0, 5, (3,), 1, 0)",no certificate no verified block proposal
+rotom-33,swap,4,False,,accepted
+rotom-33,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-34,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-34,rotate,2,True,"(0, 2, (1,), 1, 0)",no certificate no verified block proposal
+rotom-34,swap,4,False,,accepted
+rotom-34,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-35,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-35,rotate,2,True,"(0, 1, (2,), 1, 0)",no certificate no verified block proposal
+rotom-35,swap,4,False,,accepted
+rotom-35,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+rotom-36,rotate,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-36,mask,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+rotom-36,swap,5,False,,accepted
+rotom-36,add,5,True,"(0, 0, (0,), 1, 2)",no certificate unused register 4
+unary-sum-over-the-first-dim,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+unary-sum-over-the-first-dim,swap,2,False,,accepted
+unary-sum-over-the-first-dim,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-sum-over-the-first-dim,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-sum-over-a-middle-dim,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+unary-sum-over-a-middle-dim,swap,2,False,,accepted
+unary-sum-over-a-middle-dim,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-sum-over-a-middle-dim,mask,7,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-sum-twice,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+unary-sum-twice,swap,2,False,,accepted
+unary-sum-twice,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-sum-twice,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-sum-then-matmul,rotate,1,True,"(0, 0, (2,), 0, 3)",no certificate no verified block proposal
+unary-sum-then-matmul,swap,2,False,,accepted
+unary-sum-then-matmul,add,2,True,"(0, 0, (0,), 3, 0)",no certificate no verified block proposal
+unary-sum-then-matmul,mask,5,True,"(0, 0, (0,), 3, 0)",no certificate no verified block proposal
+unary-sum-then-matmul,mul,10,True,"(0, 0, (0,), 3, 4)",no certificate no verified block proposal
+unary-sum-then-transpose,rotate,1,True,"(0, 0, (2,), 0, 1)",no certificate no verified block proposal
+unary-sum-then-transpose,swap,2,False,,accepted
+unary-sum-then-transpose,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-sum-then-transpose,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-reshape-then-sum,rotate,1,True,"(0, 0, (4,), 1, 0)",no certificate no verified block proposal
+unary-reshape-then-sum,swap,2,False,,accepted
+unary-reshape-then-sum,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-reshape-then-sum,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-slice-with-a-step,mask,1,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+unary-slice-with-a-step,rotate,2,True,"(0, 2, (4,), 1, 0)",no certificate no verified block proposal
+unary-slice-with-a-step,swap,4,False,,accepted
+unary-slice-with-a-step,add,4,True,"(0, 0, (0,), 1, 2)",no certificate unused register 3
+unary-slice-with-a-start,rotate,1,True,"(0, 0, (4,), 1, 0)",no certificate no verified block proposal
+unary-slice-with-a-start,mask,2,True,"(0, 0, (4,), 1, 0)",no certificate no verified block proposal
+unary-slice-with-a-start,swap,5,False,,accepted
+unary-slice-with-a-start,add,5,True,"(0, 0, (4,), 1, 2)",no certificate unused register 4
+unary-negative-index,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+unary-negative-index,mask,2,True,"(0, 0, (48,), 1, 0)",no certificate no verified block proposal
+regression-sum11-256,rotate,1,True,"(0, 0, (1,), 1, 2)",no certificate no verified block proposal
+regression-sum11-256,swap,2,False,,accepted
+regression-sum11-256,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+regression-sum11-256,mask,7,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+regression-multi-slice,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+regression-multi-slice,mask,2,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+regression-multi-slice,swap,5,False,,accepted
+regression-multi-slice,add,5,True,"(0, 0, (1,), 1, 2)",no certificate unused register 4
+sum-4-2-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+sum-4-2-1,swap,2,False,,accepted
+sum-4-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-4-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-4-2-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+sum-4-2-2,swap,2,False,,accepted
+sum-4-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-4-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-8-2-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+sum-8-2-1,swap,2,False,,accepted
+sum-8-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-8-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-8-2-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+sum-8-2-2,swap,2,False,,accepted
+sum-8-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-8-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-8-4-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+sum-8-4-1,swap,2,False,,accepted
+sum-8-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-8-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-8-4-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+sum-8-4-2,swap,2,False,,accepted
+sum-8-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-8-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-16-2-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+sum-16-2-1,swap,2,False,,accepted
+sum-16-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-16-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-16-2-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+sum-16-2-2,swap,2,False,,accepted
+sum-16-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-16-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-16-4-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+sum-16-4-1,swap,2,False,,accepted
+sum-16-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-16-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-16-4-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+sum-16-4-2,swap,2,False,,accepted
+sum-16-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-16-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-32-2-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+sum-32-2-1,swap,2,False,,accepted
+sum-32-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-32-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-32-2-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+sum-32-2-2,swap,2,False,,accepted
+sum-32-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-32-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-32-4-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+sum-32-4-1,swap,2,False,,accepted
+sum-32-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-32-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-32-4-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+sum-32-4-2,swap,2,False,,accepted
+sum-32-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+sum-32-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-4-2-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+slice-4-2-2,swap,2,False,,accepted
+slice-4-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-4-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-8-2-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+slice-8-2-1,swap,2,False,,accepted
+slice-8-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-8-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-8-2-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+slice-8-2-2,swap,2,False,,accepted
+slice-8-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-8-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-8-4-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+slice-8-4-2,swap,2,False,,accepted
+slice-8-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-8-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-16-2-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+slice-16-2-1,swap,2,False,,accepted
+slice-16-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-16-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-16-2-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+slice-16-2-2,swap,2,False,,accepted
+slice-16-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-16-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-16-4-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+slice-16-4-1,swap,2,False,,accepted
+slice-16-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-16-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-16-4-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+slice-16-4-2,swap,2,False,,accepted
+slice-16-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-16-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-32-2-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+slice-32-2-1,swap,2,False,,accepted
+slice-32-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-32-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-32-2-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+slice-32-2-2,swap,2,False,,accepted
+slice-32-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-32-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-32-4-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+slice-32-4-1,swap,2,False,,accepted
+slice-32-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-32-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-32-4-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+slice-32-4-2,swap,2,False,,accepted
+slice-32-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+slice-32-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+square_slice-4-2-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+square_slice-4-2-2,swap,2,False,,accepted
+square_slice-4-2-2,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-4-2-2,mask,3,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-4-2-2,square,4,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-8-2-1,rotate,1,True,"(0, 0, (0, 1), 2, 0)",no certificate no verified block proposal
+square_slice-8-2-1,swap,2,False,,accepted
+square_slice-8-2-1,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-8-2-1,mask,3,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-8-2-1,square,4,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-8-2-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+square_slice-8-2-2,swap,2,False,,accepted
+square_slice-8-2-2,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-8-2-2,mask,3,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-8-2-2,square,4,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-8-4-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+square_slice-8-4-2,swap,2,False,,accepted
+square_slice-8-4-2,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-8-4-2,mask,5,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-8-4-2,square,6,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-16-2-1,rotate,1,True,"(0, 0, (0, 1), 2, 0)",no certificate no verified block proposal
+square_slice-16-2-1,swap,2,False,,accepted
+square_slice-16-2-1,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-16-2-1,mask,3,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-16-2-1,square,4,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-16-2-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+square_slice-16-2-2,swap,2,False,,accepted
+square_slice-16-2-2,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-16-2-2,mask,3,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-16-2-2,square,4,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-16-4-1,rotate,1,True,"(0, 0, (0, 1), 2, 0)",no certificate no verified block proposal
+square_slice-16-4-1,swap,2,False,,accepted
+square_slice-16-4-1,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-16-4-1,mask,5,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-16-4-1,square,6,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-16-4-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+square_slice-16-4-2,swap,2,False,,accepted
+square_slice-16-4-2,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-16-4-2,mask,5,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-16-4-2,square,6,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-32-2-1,rotate,1,True,"(0, 0, (0, 1), 2, 0)",no certificate no verified block proposal
+square_slice-32-2-1,swap,2,False,,accepted
+square_slice-32-2-1,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-32-2-1,mask,3,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-32-2-1,square,4,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-32-2-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+square_slice-32-2-2,swap,2,False,,accepted
+square_slice-32-2-2,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-32-2-2,mask,3,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-32-2-2,square,4,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-32-4-1,rotate,1,True,"(0, 0, (0, 1), 2, 0)",no certificate no verified block proposal
+square_slice-32-4-1,swap,2,False,,accepted
+square_slice-32-4-1,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-32-4-1,mask,5,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-32-4-1,square,6,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+square_slice-32-4-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+square_slice-32-4-2,swap,2,False,,accepted
+square_slice-32-4-2,add,2,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-32-4-2,mask,5,True,"(0, 0, (0, 0), 1, 0)",no certificate no verified block proposal
+square_slice-32-4-2,square,6,True,"(0, 0, (0,), 0, 2)",no certificate no verified block proposal
+split_add-4-2-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+split_add-4-2-2,swap,2,False,,accepted
+split_add-4-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-4-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-8-2-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+split_add-8-2-1,swap,2,False,,accepted
+split_add-8-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-8-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-8-2-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+split_add-8-2-2,swap,2,False,,accepted
+split_add-8-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-8-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-8-4-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+split_add-8-4-2,swap,2,False,,accepted
+split_add-8-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-8-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-16-2-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+split_add-16-2-1,swap,2,False,,accepted
+split_add-16-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-16-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-16-2-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+split_add-16-2-2,swap,2,False,,accepted
+split_add-16-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-16-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-16-4-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+split_add-16-4-1,swap,2,False,,accepted
+split_add-16-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-16-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-16-4-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+split_add-16-4-2,swap,2,False,,accepted
+split_add-16-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-16-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-32-2-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+split_add-32-2-1,swap,2,False,,accepted
+split_add-32-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-32-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-32-2-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+split_add-32-2-2,swap,2,False,,accepted
+split_add-32-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-32-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-32-4-1,rotate,1,True,"(0, 0, (1,), 1, 0)",no certificate no verified block proposal
+split_add-32-4-1,swap,2,False,,accepted
+split_add-32-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-32-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-32-4-2,rotate,1,True,"(0, 0, (2,), 1, 0)",no certificate no verified block proposal
+split_add-32-4-2,swap,2,False,,accepted
+split_add-32-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+split_add-32-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-4-2-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+residual_slice-4-2-2,swap,2,False,,accepted
+residual_slice-4-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-4-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-4-2-2,square,4,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-8-2-1,rotate,1,True,"(0, 0, (0, 1), 2, 0)",no certificate no verified block proposal
+residual_slice-8-2-1,swap,2,False,,accepted
+residual_slice-8-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-8-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-8-2-1,square,4,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-8-2-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+residual_slice-8-2-2,swap,2,False,,accepted
+residual_slice-8-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-8-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-8-2-2,square,4,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-8-4-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+residual_slice-8-4-2,swap,2,False,,accepted
+residual_slice-8-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-8-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-8-4-2,square,6,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-16-2-1,rotate,1,True,"(0, 0, (0, 1), 2, 0)",no certificate no verified block proposal
+residual_slice-16-2-1,swap,2,False,,accepted
+residual_slice-16-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-16-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-16-2-1,square,4,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-16-2-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+residual_slice-16-2-2,swap,2,False,,accepted
+residual_slice-16-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-16-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-16-2-2,square,4,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-16-4-1,rotate,1,True,"(0, 0, (0, 1), 2, 0)",no certificate no verified block proposal
+residual_slice-16-4-1,swap,2,False,,accepted
+residual_slice-16-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-16-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-16-4-1,square,6,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-16-4-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+residual_slice-16-4-2,swap,2,False,,accepted
+residual_slice-16-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-16-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-16-4-2,square,6,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-32-2-1,rotate,1,True,"(0, 0, (0, 1), 2, 0)",no certificate no verified block proposal
+residual_slice-32-2-1,swap,2,False,,accepted
+residual_slice-32-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-32-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-32-2-1,square,4,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-32-2-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+residual_slice-32-2-2,swap,2,False,,accepted
+residual_slice-32-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-32-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-32-2-2,square,4,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-32-4-1,rotate,1,True,"(0, 0, (0, 1), 2, 0)",no certificate no verified block proposal
+residual_slice-32-4-1,swap,2,False,,accepted
+residual_slice-32-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-32-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-32-4-1,square,6,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+residual_slice-32-4-2,rotate,1,True,"(0, 0, (0, 2), 2, 0)",no certificate no verified block proposal
+residual_slice-32-4-2,swap,2,False,,accepted
+residual_slice-32-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-32-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+residual_slice-32-4-2,square,6,True,"(0, 0, (0,), 1, 3)",no certificate no verified block proposal
+reduce_again-4-2-1,rotate,1,True,"(0, 0, (0,), 1, 2)",no certificate no verified block proposal
+reduce_again-4-2-1,swap,2,False,,accepted
+reduce_again-4-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-4-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-4-2-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+reduce_again-4-2-2,swap,2,False,,accepted
+reduce_again-4-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-4-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-8-2-1,rotate,1,True,"(0, 0, (0,), 1, 2)",no certificate no verified block proposal
+reduce_again-8-2-1,swap,2,False,,accepted
+reduce_again-8-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-8-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-8-2-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+reduce_again-8-2-2,swap,2,False,,accepted
+reduce_again-8-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-8-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-8-4-1,rotate,1,True,"(0, 0, (0,), 1, 2)",no certificate no verified block proposal
+reduce_again-8-4-1,swap,2,False,,accepted
+reduce_again-8-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-8-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-8-4-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+reduce_again-8-4-2,swap,2,False,,accepted
+reduce_again-8-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-8-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-16-2-1,rotate,1,True,"(0, 0, (0,), 1, 2)",no certificate no verified block proposal
+reduce_again-16-2-1,swap,2,False,,accepted
+reduce_again-16-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-16-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-16-2-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+reduce_again-16-2-2,swap,2,False,,accepted
+reduce_again-16-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-16-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-16-4-1,rotate,1,True,"(0, 0, (0,), 1, 2)",no certificate no verified block proposal
+reduce_again-16-4-1,swap,2,False,,accepted
+reduce_again-16-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-16-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-16-4-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+reduce_again-16-4-2,swap,2,False,,accepted
+reduce_again-16-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-16-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-32-2-1,rotate,1,True,"(0, 0, (0,), 1, 2)",no certificate no verified block proposal
+reduce_again-32-2-1,swap,2,False,,accepted
+reduce_again-32-2-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-32-2-1,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-32-2-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+reduce_again-32-2-2,swap,2,False,,accepted
+reduce_again-32-2-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-32-2-2,mask,3,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-32-4-1,rotate,1,True,"(0, 0, (0,), 1, 2)",no certificate no verified block proposal
+reduce_again-32-4-1,swap,2,False,,accepted
+reduce_again-32-4-1,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-32-4-1,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-32-4-2,rotate,1,True,"(0, 0, (1,), 0, 1)",no certificate no verified block proposal
+reduce_again-32-4-2,swap,2,False,,accepted
+reduce_again-32-4-2,add,2,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+reduce_again-32-4-2,mask,5,True,"(0, 0, (0,), 1, 0)",no certificate no verified block proposal
+weighted-chain,rotate,1,True,"(0, 0, (0,), 12, 18)",no certificate no verified block proposal
+weighted-chain,swap,2,False,,accepted
+weighted-chain,add,2,True,"(0, 0, (0,), 12, 0)",no certificate no verified block proposal
+weighted-chain,mul,5,True,"(0, 0, (0,), 12, 9)",no certificate no verified block proposal
+weighted-chain,mask,10,True,"(0, 0, (0,), 12, 3)",no certificate no verified block proposal
+weighted-join,rotate,1,True,"(0, 0, (0,), -6, -7)",no certificate no verified block proposal
+weighted-join,swap,2,False,,accepted
+weighted-join,add,2,True,"(0, 0, (0,), -6, 0)",no certificate no verified block proposal
+weighted-join,mul,5,True,"(0, 0, (0,), -6, -5)",no certificate no verified block proposal
+weighted-join,mask,10,True,"(0, 0, (0,), -6, -3)",no certificate no verified block proposal
+weighted-fork,rotate,1,True,"(0, 0, (0,), 18, 21)",no certificate no verified block proposal
+weighted-fork,swap,2,False,,accepted
+weighted-fork,add,2,True,"(0, 0, (0,), 18, -12)",no certificate no verified block proposal
+weighted-fork,mul,5,True,"(0, 0, (0,), 18, 12)",no certificate no verified block proposal
+weighted-fork,mask,10,True,"(0, 0, (0,), 18, 0)",no certificate no verified block proposal

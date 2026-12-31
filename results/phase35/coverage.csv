@@ -1,0 +1,150 @@
+group,key,reason,given,legacy,blocks,collapse,auto,method
+conversion,rotom-0,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-1,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-2,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-3,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-4,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-5,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-6,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-7,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-8,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-9,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-10,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-11,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-12,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-13,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-14,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-15,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-16,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-17,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-18,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-19,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-20,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-21,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-22,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-23,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-24,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-25,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-26,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-27,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-28,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-29,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-30,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-31,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-32,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-33,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-34,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-35,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-36,,accepted,accepted,accepted,accepted,accepted,collapse
+conversion,rotom-37,multiple ciphertexts,,,,,,
+conversion,rotom-38,unsupported SUB,,,,,,
+upstream,native-convolution,STRUCTURAL,,,,,,
+upstream,native-convolution_32768,STRUCTURAL,,,,,,
+upstream,unary-sum-over-the-first-dim,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+upstream,unary-sum-over-a-middle-dim,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+upstream,unary-sum-then-add,affine adapter only,,,,,,
+upstream,unary-sum-twice,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+upstream,unary-sum-then-matmul,,accepted,unknown only identity transfers,accepted,unknown nonbinary source,accepted,blocks
+upstream,unary-sum-then-transpose,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+upstream,unary-product-over-the-first-dim,ciphertext product other than square,,,,,,
+upstream,unary-product-then-add,ciphertext product other than square,,,,,,
+upstream,unary-reshape-then-sum,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+upstream,unary-slice-with-a-step,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+upstream,unary-slice-with-a-start,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+upstream,unary-slice-then-add,affine adapter only,,,,,,
+upstream,unary-negative-index,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+upstream,unary-index-after-a-matmul,multiple secret ciphertexts,,,,,,
+upstream,unary-sum-after-a-matmul,multiple secret ciphertexts,,,,,,
+upstream,unary-permute-then-add,affine adapter only,,,,,,
+upstream,regression-sum11-64,multiple secret ciphertexts,,,,,,
+upstream,regression-sum01-64,multiple secret ciphertexts,,,,,,
+upstream,regression-sum11-256,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+upstream,regression-multi-slice,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-4-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-4-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-8-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-8-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-8-4-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-8-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-16-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-16-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-16-4-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-16-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-32-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-32-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-32-4-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,sum-32-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-4-2-1,"ValueError assignment.py:685 kernel shape [2] does not match expected shape [1, 1]; term_op=TensorOp.INDEX; layout_dims=[(0, 2, <DimType.FILL: 0>), (",,,,,,
+grid,slice-4-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-8-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-8-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-8-4-1,"ValueError assignment.py:685 kernel shape [2] does not match expected shape [1, 1]; term_op=TensorOp.INDEX; layout_dims=[(0, 2, <DimType.FILL: 0>), (",,,,,,
+grid,slice-8-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-16-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-16-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-16-4-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-16-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-32-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-32-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-32-4-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,slice-32-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,square_slice-4-2-1,"ValueError assignment.py:685 kernel shape [2] does not match expected shape [1, 1]; term_op=TensorOp.INDEX; layout_dims=[(0, 2, <DimType.FILL: 0>), (",,,,,,
+grid,square_slice-4-2-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-8-2-1,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-8-2-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-8-4-1,"ValueError assignment.py:685 kernel shape [2] does not match expected shape [1, 1]; term_op=TensorOp.INDEX; layout_dims=[(0, 2, <DimType.FILL: 0>), (",,,,,,
+grid,square_slice-8-4-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-16-2-1,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-16-2-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-16-4-1,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-16-4-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-32-2-1,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-32-2-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-32-4-1,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,square_slice-32-4-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,split_add-4-2-1,"ValueError assignment.py:685 kernel shape [2] does not match expected shape [1, 1]; term_op=TensorOp.INDEX; layout_dims=[(0, 2, <DimType.FILL: 0>), (",,,,,,
+grid,split_add-4-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-8-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-8-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-8-4-1,"ValueError assignment.py:685 kernel shape [2] does not match expected shape [1, 1]; term_op=TensorOp.INDEX; layout_dims=[(0, 2, <DimType.FILL: 0>), (",,,,,,
+grid,split_add-8-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-16-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-16-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-16-4-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-16-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-32-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-32-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-32-4-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,split_add-32-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,residual_slice-4-2-1,"ValueError assignment.py:685 kernel shape [2] does not match expected shape [1, 1]; term_op=TensorOp.INDEX; layout_dims=[(0, 2, <DimType.FILL: 0>), (",,,,,,
+grid,residual_slice-4-2-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-8-2-1,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-8-2-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-8-4-1,"ValueError assignment.py:685 kernel shape [2] does not match expected shape [1, 1]; term_op=TensorOp.INDEX; layout_dims=[(0, 2, <DimType.FILL: 0>), (",,,,,,
+grid,residual_slice-8-4-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-16-2-1,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-16-2-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-16-4-1,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-16-4-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-32-2-1,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-32-2-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-32-4-1,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,residual_slice-32-4-2,,accepted,unknown only identity transfers,accepted,unknown nonlinear boundary,accepted,blocks
+grid,reduce_again-4-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-4-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-8-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-8-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-8-4-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-8-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-16-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-16-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-16-4-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-16-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-32-2-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-32-2-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-32-4-1,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+grid,reduce_again-32-4-2,,accepted,unknown only identity transfers,accepted,accepted,accepted,collapse
+weighted,weighted-chain,,,unknown only identity transfers,accepted,unknown nonbinary source,accepted,blocks
+weighted,weighted-join,,,unknown only identity transfers,accepted,unknown nonbinary source,accepted,blocks
+weighted,weighted-residual,multiple input encodings,,,,,,
+weighted,weighted-fork,,,unknown only identity transfers,accepted,unknown nonbinary source,accepted,blocks
