@@ -1,0 +1,85 @@
+{
+  "base": "ddf771bf211c0d5c24fcc5d041f75be028afa30b",
+  "weights": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414",
+  "calls": 100,
+  "scenarios": {
+    "generated": 17,
+    "bert": 5
+  },
+  "profiles": {
+    "32": [
+      2,
+      3,
+      4
+    ],
+    "128": [
+      2,
+      3
+    ],
+    "256": [
+      2,
+      3
+    ],
+    "512": [
+      1,
+      2,
+      3
+    ]
+  },
+  "features": [
+    8,
+    32,
+    64
+  ],
+  "motifs": [
+    "twins",
+    "asymmetric",
+    "shared",
+    "mix"
+  ],
+  "widths": {
+    "8": [
+      1,
+      2,
+      4
+    ],
+    "32": [
+      2,
+      4,
+      8
+    ],
+    "64": [
+      4,
+      8,
+      12
+    ],
+    "128": [
+      4,
+      8,
+      11,
+      16
+    ]
+  },
+  "policies": [
+    "incumbent",
+    "latest",
+    "margin",
+    "mean",
+    "robust",
+    "guard"
+  ],
+  "primary": [
+    "latest",
+    "robust"
+  ],
+  "margin_percent": 1,
+  "threads": 1,
+  "seed": 29031,
+  "rounds": 15,
+  "setup": 3,
+  "planning": 3,
+  "boot": 10000,
+  "tolerance": 0.000001,
+  "limit": 1000000,
+  "budget": 60000000
+}

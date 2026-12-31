@@ -6,6 +6,21 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Does a plan survive recalibration?
+
+[Phase 29](docs/uncertain-cost.md) keeps nondominated cost vectors while
+planning one verified deployment for multiple price scenarios. Against
+the latest calibration it saved backend time consistently on 1 of 12 new
+generated graphs. Four comparisons were inconclusive and seven chose the
+same program. Both policies also agreed on four tiny BERT fragments.
+After including compilation, no gain was stable across both runs.
+
+[Paired intervals](results/phase29/intervals.svg) · [Reproduction](docs/phases/29.md) · [Next research questions](docs/roadmap-30-34.md)
+
+```bash
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -m examples.robust artifacts/mix29 --demo mix-64 --execute
+```
+
 ## Which context should a DAG use?
 
 [Phase 28](docs/context-aware.md) jointly selects layouts, BSGS widths and
