@@ -209,79 +209,96 @@ def concrete (x : Nat → R) : Algebra R where
   byInt n v := coeff n * v
   sq v := v*v
 
-def denote (x : Nat → R) (m : Memory Poly) : Memory R := m.map (List.map (value x))
+/-- Both representations prove these five rules once. Shared DAG induction below
+    is independent of the choice of symbolic normal form. -/
+structure Interprets {A : Type} (alg : Algebra A) (ev : A → R) (x : Nat → R) : Prop where
+  zero : ev alg.z = 0
+  input : ∀ i, ev (alg.var i) = x i
+  add : ∀ p q, ev (alg.sum p q) = ev p + ev q
+  scale : ∀ k p, ev (alg.byInt k p) = coeff k * ev p
+  square : ∀ p, ev (alg.sq p) = ev p * ev p
 
-theorem read_sound (x : Nat → R) (m : Memory Poly) (r i : Nat) :
-    value x (read symbolic m r i) = read (concrete x) (denote x m) r i := by
-  simp only [read, denote, List.getElem?_map]
+section Generic
+variable {A : Type} {alg : Algebra A} {ev : A → R} {x : Nat → R}
+variable (h : Interprets alg ev x)
+include h
+
+def mapped (v : A → R) (m : Memory A) : Memory R := m.map (List.map v)
+
+theorem read_sound (m : Memory A) (r i : Nat) :
+    ev (read alg m r i) = read (concrete x) (mapped ev m) r i := by
+  simp only [read, mapped, List.getElem?_map]
   cases m[r]? with
-  | none => rfl
+  | none => exact h.zero
   | some row =>
-    change value x (row[i]?.getD []) = ((row.map (value x))[i]?).getD 0
+    change ev (row[i]?.getD alg.z) = ((row.map ev)[i]?).getD 0
     rw [List.getElem?_map]
-    cases row[i]? <;> rfl
+    cases row[i]? with
+    | none => exact h.zero
+    | some => rfl
 
-theorem dot_sound (x : Nat → R) (row : List Int) (f : Nat → Poly) (j : Nat) :
-    value x (dot symbolic row f j) =
-      dot (concrete x) row (fun k => value x (f k)) j := by
+theorem dot_sound (row : List Int) (f : Nat → A) (j : Nat) :
+    ev (dot alg row f j) = dot (concrete x) row (fun k => ev (f k)) j := by
   induction row generalizing j with
-  | nil => rfl
+  | nil => exact h.zero
   | cons c cs ih =>
-    rw [dot, dot]
-    change value x (plus (scale c (f j)) _) = _
-    rw [plus_sound, scale_sound, ih]
+    rw [dot, dot, h.add, h.scale, ih]
     rfl
 
-theorem gate_sound (x : Nat → R) (m : Memory Poly) (g : Gate) :
-    (gate symbolic m g).map (value x) = gate (concrete x) (denote x m) g := by
+theorem gate_sound (m : Memory A) (g : Gate) :
+    (gate alg m g).map ev = gate (concrete x) (mapped ev m) g := by
   cases g <;> simp only [gate, List.map_map, Function.comp_def] <;>
     apply List.map_congr_left <;> intro i _
-  · apply read_sound
-  · change value x (plus _ _) = _
-    rw [plus_sound, read_sound, read_sound]
+  · apply read_sound h
+  · rw [h.add, read_sound h, read_sound h]
     rfl
-  · change value x (times _ _) = _
-    rw [times_sound, read_sound]
+  · rw [h.square, read_sound h]
     rfl
-  · change value x (scale _ _) = _
-    rw [scale_sound, read_sound]
+  · rw [h.scale, read_sound h]
     rfl
-  · rw [dot_sound]
-    simp only [read_sound]
+  · rw [dot_sound h]
+    simp only [read_sound h]
 
-theorem dag_sound (x : Nat → R) (ops : List Gate) (m : Memory Poly) :
-    denote x (execute symbolic ops m) = execute (concrete x) ops (denote x m) := by
+theorem dag_sound (ops : List Gate) (m : Memory A) :
+    mapped ev (execute alg ops m) = execute (concrete x) ops (mapped ev m) := by
   induction ops generalizing m with
   | nil => rfl
   | cons g gs ih =>
     rw [execute, execute, ih]
-    simp only [denote, List.map_append, List.map_cons, List.map_nil, gate_sound]
+    simp only [mapped, List.map_append, List.map_cons, List.map_nil, gate_sound h]
 
-theorem run_sound (x : Nat → R) (p : Circuit) :
-    denote x (run symbolic p) = run (concrete x) p := by
-  have init : denote x [p.inputs.map fun i => (i.map symbolic.var).getD symbolic.z] =
+theorem interpret_run (p : Circuit) :
+    mapped ev (run alg p) = run (concrete x) p := by
+  have init : mapped ev [p.inputs.map fun i => (i.map alg.var).getD alg.z] =
       [p.inputs.map fun i => (i.map (concrete x).var).getD (concrete x).z] := by
-    simp only [denote, List.map_cons, List.map_nil, List.map_map, Function.comp_def]
+    simp only [mapped, List.map_cons, List.map_nil, List.map_map, Function.comp_def]
     congr 1
     apply List.map_congr_left
     intro i _
     cases i with
-    | none => rfl
-    | some j =>
-      change value x [([j],1)] = x j
-      simp only [value, val, word, coeff_one, om, mo, az]
+    | none => exact h.zero
+    | some j => exact h.input j
   unfold run
-  simp only [denote, List.map_map, Function.comp_def]
+  simp only [mapped, List.map_map, Function.comp_def]
   apply List.map_congr_left
   intro out _
   apply List.map_congr_left
   intro i _
   cases i with
-  | none => rfl
+  | none => exact h.zero
   | some j =>
     dsimp only [Option.map, Option.getD]
-    rw [read_sound, dag_sound]
+    rw [read_sound h, dag_sound h]
     exact congrArg (fun m => read (concrete x) (execute (concrete x) p.ops m) out.1 j) init
+end Generic
+
+theorem run_sound (x : Nat → R) (p : Circuit) :
+    mapped (value x) (run symbolic p) = run (concrete x) p := by
+  apply interpret_run (alg := symbolic)
+  exact ⟨rfl, fun i => by
+    change value x [([i],1)] = x i
+    simp only [value, val, word, coeff_one, om, mo, az],
+    plus_sound x, scale_sound x, fun p => times_sound x p p⟩
 
 def check (p q : Circuit) : Bool := decide (run symbolic p = run symbolic q)
 

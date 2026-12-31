@@ -1,0 +1,61 @@
+key,group,family,method,variant,delta,status
+pilot-sum-2-1,pilot,sum,collapse,swap,,unknown
+pilot-sum-2-1,pilot,sum,blocks,swap,,accept
+pilot-sum-2-1,pilot,sum,auto,swap,,accept
+pilot-sum-2-1,pilot,sum,full,swap,,accept
+pilot-sum-2-1,pilot,sum,local,swap,,accept
+pilot-sum-2-1,pilot,sum,fallback,swap,,accept
+pilot-sum-2-1,pilot,sum,collapse,edit,"unit input 0: expected 1, got 2",unknown
+pilot-sum-2-1,pilot,sum,blocks,edit,"unit input 0: expected 1, got 2",noWitness
+pilot-sum-2-1,pilot,sum,auto,edit,"unit input 0: expected 1, got 2",noWitness
+pilot-sum-2-1,pilot,sum,full,edit,"unit input 0: expected 1, got 2",unequalForms
+pilot-sum-2-1,pilot,sum,local,edit,"unit input 0: expected 1, got 2",unequalForms
+pilot-sum-2-1,pilot,sum,fallback,edit,"unit input 0: expected 1, got 2",unequalForms
+pilot-sum-4-1,pilot,sum,collapse,swap,,unknown
+pilot-sum-4-1,pilot,sum,blocks,swap,,accept
+pilot-sum-4-1,pilot,sum,auto,swap,,accept
+pilot-sum-4-1,pilot,sum,full,swap,,accept
+pilot-sum-4-1,pilot,sum,local,swap,,accept
+pilot-sum-4-1,pilot,sum,fallback,swap,,accept
+pilot-sum-4-1,pilot,sum,collapse,edit,"unit input 0: expected 1, got 2",unknown
+pilot-sum-4-1,pilot,sum,blocks,edit,"unit input 0: expected 1, got 2",noWitness
+pilot-sum-4-1,pilot,sum,auto,edit,"unit input 0: expected 1, got 2",noWitness
+pilot-sum-4-1,pilot,sum,full,edit,"unit input 0: expected 1, got 2",unequalForms
+pilot-sum-4-1,pilot,sum,local,edit,"unit input 0: expected 1, got 2",unequalForms
+pilot-sum-4-1,pilot,sum,fallback,edit,"unit input 0: expected 1, got 2",unequalForms
+pilot-sum-8-1,pilot,sum,collapse,swap,,unknown
+pilot-sum-8-1,pilot,sum,blocks,swap,,accept
+pilot-sum-8-1,pilot,sum,auto,swap,,accept
+pilot-sum-8-1,pilot,sum,full,swap,,accept
+pilot-sum-8-1,pilot,sum,local,swap,,accept
+pilot-sum-8-1,pilot,sum,fallback,swap,,accept
+pilot-sum-8-1,pilot,sum,collapse,edit,"unit input 0: expected 1, got 2",unknown
+pilot-sum-8-1,pilot,sum,blocks,edit,"unit input 0: expected 1, got 2",noWitness
+pilot-sum-8-1,pilot,sum,auto,edit,"unit input 0: expected 1, got 2",noWitness
+pilot-sum-8-1,pilot,sum,full,edit,"unit input 0: expected 1, got 2",unequalForms
+pilot-sum-8-1,pilot,sum,local,edit,"unit input 0: expected 1, got 2",unequalForms
+pilot-sum-8-1,pilot,sum,fallback,edit,"unit input 0: expected 1, got 2",unequalForms
+pilot-sum-16-2,pilot,sum,collapse,swap,,unknown
+pilot-sum-16-2,pilot,sum,blocks,swap,,accept
+pilot-sum-16-2,pilot,sum,auto,swap,,accept
+pilot-sum-16-2,pilot,sum,full,swap,,accept
+pilot-sum-16-2,pilot,sum,local,swap,,accept
+pilot-sum-16-2,pilot,sum,fallback,swap,,accept
+pilot-sum-16-2,pilot,sum,collapse,edit,"unit input 0: expected 1, got 4",unknown
+pilot-sum-16-2,pilot,sum,blocks,edit,"unit input 0: expected 1, got 4",noWitness
+pilot-sum-16-2,pilot,sum,auto,edit,"unit input 0: expected 1, got 4",noWitness
+pilot-sum-16-2,pilot,sum,full,edit,"unit input 0: expected 1, got 4",unequalForms
+pilot-sum-16-2,pilot,sum,local,edit,"unit input 0: expected 1, got 4",unequalForms
+pilot-sum-16-2,pilot,sum,fallback,edit,"unit input 0: expected 1, got 4",unequalForms
+pilot-sum-2-5,pilot,sum,collapse,swap,,unknown
+pilot-sum-2-5,pilot,sum,blocks,swap,,accept
+pilot-sum-2-5,pilot,sum,auto,swap,,accept
+pilot-sum-2-5,pilot,sum,full,swap,,resource
+pilot-sum-2-5,pilot,sum,local,swap,,accept
+pilot-sum-2-5,pilot,sum,fallback,swap,,accept
+pilot-sum-2-5,pilot,sum,collapse,edit,"unit input 0: expected 1, got 65536",unknown
+pilot-sum-2-5,pilot,sum,blocks,edit,"unit input 0: expected 1, got 65536",noWitness
+pilot-sum-2-5,pilot,sum,auto,edit,"unit input 0: expected 1, got 65536",noWitness
+pilot-sum-2-5,pilot,sum,full,edit,"unit input 0: expected 1, got 65536",resource
+pilot-sum-2-5,pilot,sum,local,edit,"unit input 0: expected 1, got 65536",unequalForms
+pilot-sum-2-5,pilot,sum,fallback,edit,"unit input 0: expected 1, got 65536",resource

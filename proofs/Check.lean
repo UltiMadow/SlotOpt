@@ -1,4 +1,5 @@
-import Ideal
+import Squares
+open SlotOpt
 open SlotOpt.Ideal
 
 structure Job where
@@ -9,7 +10,12 @@ structure Job where
   deriving Lean.FromJson
 
 def main (args : List String) : IO Unit := do
-  let [path] := args | throw (IO.userError "expected a JSON-lines file")
+  let path :: flags := args | throw (IO.userError "expected a JSON-lines file")
+  let method ← match flags with
+    | [] | ["full"] => pure judge
+    | ["local"] => pure Squares.judge
+    | ["fallback"] => pure Squares.fallback
+    | _ => throw (IO.userError "expected full, local or fallback")
   let h ← IO.FS.Handle.mk path .read
   repeat
     let line ← h.getLine
@@ -18,9 +24,12 @@ def main (args : List String) : IO Unit := do
     match (Lean.fromJson? j : Except String Job) with
     | .error e => throw (IO.userError e)
     | .ok job =>
-      let status := match judge job.src job.dst job.limit with
+      let start ← IO.monoNanosNow
+      let status := match method job.src job.dst job.limit with
         | .accept => "accept"
         | .unequalForms => "unequalForms"
         | .invalid => "invalid"
         | .unknown => "unknown"
-      IO.println (job.key ++ "," ++ status)
+      let finish ← IO.monoNanosNow
+      let extra := if flags.isEmpty then "" else "," ++ toString (finish-start)
+      IO.println (job.key ++ "," ++ status ++ extra)

@@ -1,0 +1,20 @@
+{
+  "base": "076e3e1283326a21ea57ef3364a70be4375e43a3",
+  "rotom": "e5823caf010690de425d0729f2f9b4bc4ac4af23",
+  "pilot": [[2,1],[4,1],[8,1],[16,2],[2,5]],
+  "upstream": ["cumsum","tile","concat","matvec"],
+  "tensor": ["tower","bypass","moments","energy"],
+  "rows": [2,4,8],
+  "widths": [2,4,8],
+  "depths": [2,3,4,6],
+  "methods": ["collapse","blocks","auto","full","local","fallback"],
+  "cpu_seconds": 2,
+  "memory_mib": 512,
+  "timeout": 7,
+  "lean_gates": 1024,
+  "python_work": 10000000,
+  "seed": 3703,
+  "repetitions": 3,
+  "ckks_depth_limit": 6,
+  "tolerance": 0.000001
+}

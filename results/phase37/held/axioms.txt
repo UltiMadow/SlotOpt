@@ -1,0 +1,2 @@
+'SlotOpt.Squares.sound' depends on axioms: [propext, Quot.sound]
+'SlotOpt.Squares.fallback_sound' depends on axioms: [propext, Quot.sound]

@@ -49,12 +49,13 @@ def build(d,tools):
     version = invoke(tools/"lean","--version").stdout.decode()
     if "version 4.19.0," not in version:
         raise ValueError(version)
-    lean("-o",d/"Ideal.olean","-c",d/"Ideal.c","proofs/Ideal.lean")
+    modules = ("Ideal", "Squares", "Check")
+    for name in modules:
+        lean("-o",d/(name+".olean"),"-c",d/(name+".c"),"proofs/"+name+".lean")
     log = lean("proofs/Audit.lean").stdout
     if b"sorryAx" in log or b"native_decide" in log:
         raise ValueError("unchecked theorem")
-    lean("-c",d/"Check.c","proofs/Check.lean")
-    invoke(tools/"leanc","-O2","-o",d/"check",d/"Ideal.c",d/"Check.c")
+    invoke(tools/"leanc","-O2","-o",d/"check",*(d/(m+".c") for m in modules))
     return log
 
 

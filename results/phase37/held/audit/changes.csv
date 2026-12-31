@@ -1,0 +1,325 @@
+key,group,family,method,variant,delta,status
+upstream-cumsum-0-0,upstream,cumsum,collapse,swap,,accept
+upstream-cumsum-0-0,upstream,cumsum,blocks,swap,,accept
+upstream-cumsum-0-0,upstream,cumsum,auto,swap,,accept
+upstream-cumsum-0-0,upstream,cumsum,full,swap,,accept
+upstream-cumsum-0-0,upstream,cumsum,local,swap,,accept
+upstream-cumsum-0-0,upstream,cumsum,fallback,swap,,accept
+upstream-cumsum-0-0,upstream,cumsum,collapse,edit,"(0, 0, (0,), 1, 0)",noWitness
+upstream-cumsum-0-0,upstream,cumsum,blocks,edit,"(0, 0, (0,), 1, 0)",noWitness
+upstream-cumsum-0-0,upstream,cumsum,auto,edit,"(0, 0, (0,), 1, 0)",noWitness
+upstream-cumsum-0-0,upstream,cumsum,full,edit,"(0, 0, (0,), 1, 0)",unequalForms
+upstream-cumsum-0-0,upstream,cumsum,local,edit,"(0, 0, (0,), 1, 0)",unequalForms
+upstream-cumsum-0-0,upstream,cumsum,fallback,edit,"(0, 0, (0,), 1, 0)",unequalForms
+upstream-matvec-0-0,upstream,matvec,collapse,swap,,unknown
+upstream-matvec-0-0,upstream,matvec,blocks,swap,,accept
+upstream-matvec-0-0,upstream,matvec,auto,swap,,accept
+upstream-matvec-0-0,upstream,matvec,full,swap,,accept
+upstream-matvec-0-0,upstream,matvec,local,swap,,accept
+upstream-matvec-0-0,upstream,matvec,fallback,swap,,accept
+upstream-matvec-0-0,upstream,matvec,collapse,edit,"(0, 0, (0,), 0, 1)",unknown
+upstream-matvec-0-0,upstream,matvec,blocks,edit,"(0, 0, (0,), 0, 1)",noWitness
+upstream-matvec-0-0,upstream,matvec,auto,edit,"(0, 0, (0,), 0, 1)",noWitness
+upstream-matvec-0-0,upstream,matvec,full,edit,"(0, 0, (0,), 0, 1)",unequalForms
+upstream-matvec-0-0,upstream,matvec,local,edit,"(0, 0, (0,), 0, 1)",unequalForms
+upstream-matvec-0-0,upstream,matvec,fallback,edit,"(0, 0, (0,), 0, 1)",unequalForms
+tensor-tower-2-0,tensor,tower,collapse,swap,,unknown
+tensor-tower-2-0,tensor,tower,blocks,swap,,accept
+tensor-tower-2-0,tensor,tower,auto,swap,,accept
+tensor-tower-2-0,tensor,tower,full,swap,,accept
+tensor-tower-2-0,tensor,tower,local,swap,,accept
+tensor-tower-2-0,tensor,tower,fallback,swap,,accept
+tensor-tower-2-0,tensor,tower,collapse,edit,"(0, 0, (0,), 0, 2)",unknown
+tensor-tower-2-0,tensor,tower,blocks,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-tower-2-0,tensor,tower,auto,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-tower-2-0,tensor,tower,full,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-tower-2-0,tensor,tower,local,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-tower-2-0,tensor,tower,fallback,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-tower-4-0,tensor,tower,collapse,swap,,unknown
+tensor-tower-4-0,tensor,tower,blocks,swap,,accept
+tensor-tower-4-0,tensor,tower,auto,swap,,accept
+tensor-tower-4-0,tensor,tower,full,swap,,accept
+tensor-tower-4-0,tensor,tower,local,swap,,accept
+tensor-tower-4-0,tensor,tower,fallback,swap,,accept
+tensor-tower-4-0,tensor,tower,collapse,edit,"(0, 0, (0,), 0, 2)",unknown
+tensor-tower-4-0,tensor,tower,blocks,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-tower-4-0,tensor,tower,auto,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-tower-4-0,tensor,tower,full,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-tower-4-0,tensor,tower,local,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-tower-4-0,tensor,tower,fallback,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-tower-8-0,tensor,tower,collapse,swap,,unknown
+tensor-tower-8-0,tensor,tower,blocks,swap,,accept
+tensor-tower-8-0,tensor,tower,auto,swap,,accept
+tensor-tower-8-0,tensor,tower,full,swap,,accept
+tensor-tower-8-0,tensor,tower,local,swap,,accept
+tensor-tower-8-0,tensor,tower,fallback,swap,,accept
+tensor-tower-8-0,tensor,tower,collapse,edit,"(0, 0, (0,), 0, 2)",unknown
+tensor-tower-8-0,tensor,tower,blocks,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-tower-8-0,tensor,tower,auto,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-tower-8-0,tensor,tower,full,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-tower-8-0,tensor,tower,local,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-tower-8-0,tensor,tower,fallback,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-bypass-2-0,tensor,bypass,collapse,swap,,unknown
+tensor-bypass-2-0,tensor,bypass,blocks,swap,,accept
+tensor-bypass-2-0,tensor,bypass,auto,swap,,accept
+tensor-bypass-2-0,tensor,bypass,full,swap,,accept
+tensor-bypass-2-0,tensor,bypass,local,swap,,accept
+tensor-bypass-2-0,tensor,bypass,fallback,swap,,accept
+tensor-bypass-2-0,tensor,bypass,collapse,edit,"(0, 0, (0, 0), 1, 9)",unknown
+tensor-bypass-2-0,tensor,bypass,blocks,edit,"(0, 0, (0, 0), 1, 9)",noWitness
+tensor-bypass-2-0,tensor,bypass,auto,edit,"(0, 0, (0, 0), 1, 9)",noWitness
+tensor-bypass-2-0,tensor,bypass,full,edit,"(0, 0, (0, 0), 1, 9)",unequalForms
+tensor-bypass-2-0,tensor,bypass,local,edit,"(0, 0, (0, 0), 1, 9)",unequalForms
+tensor-bypass-2-0,tensor,bypass,fallback,edit,"(0, 0, (0, 0), 1, 9)",unequalForms
+tensor-bypass-4-0,tensor,bypass,collapse,swap,,unknown
+tensor-bypass-4-0,tensor,bypass,blocks,swap,,accept
+tensor-bypass-4-0,tensor,bypass,auto,swap,,accept
+tensor-bypass-4-0,tensor,bypass,full,swap,,accept
+tensor-bypass-4-0,tensor,bypass,local,swap,,accept
+tensor-bypass-4-0,tensor,bypass,fallback,swap,,accept
+tensor-bypass-4-0,tensor,bypass,collapse,edit,"(0, 0, (0, 0), 1, 9)",unknown
+tensor-bypass-4-0,tensor,bypass,blocks,edit,"(0, 0, (0, 0), 1, 9)",noWitness
+tensor-bypass-4-0,tensor,bypass,auto,edit,"(0, 0, (0, 0), 1, 9)",noWitness
+tensor-bypass-4-0,tensor,bypass,full,edit,"(0, 0, (0, 0), 1, 9)",unequalForms
+tensor-bypass-4-0,tensor,bypass,local,edit,"(0, 0, (0, 0), 1, 9)",unequalForms
+tensor-bypass-4-0,tensor,bypass,fallback,edit,"(0, 0, (0, 0), 1, 9)",unequalForms
+tensor-bypass-8-0,tensor,bypass,collapse,swap,,unknown
+tensor-bypass-8-0,tensor,bypass,blocks,swap,,accept
+tensor-bypass-8-0,tensor,bypass,auto,swap,,accept
+tensor-bypass-8-0,tensor,bypass,full,swap,,accept
+tensor-bypass-8-0,tensor,bypass,local,swap,,accept
+tensor-bypass-8-0,tensor,bypass,fallback,swap,,accept
+tensor-bypass-8-0,tensor,bypass,collapse,edit,"(0, 0, (0, 0), 1, 9)",unknown
+tensor-bypass-8-0,tensor,bypass,blocks,edit,"(0, 0, (0, 0), 1, 9)",noWitness
+tensor-bypass-8-0,tensor,bypass,auto,edit,"(0, 0, (0, 0), 1, 9)",noWitness
+tensor-bypass-8-0,tensor,bypass,full,edit,"(0, 0, (0, 0), 1, 9)",unequalForms
+tensor-bypass-8-0,tensor,bypass,local,edit,"(0, 0, (0, 0), 1, 9)",unequalForms
+tensor-bypass-8-0,tensor,bypass,fallback,edit,"(0, 0, (0, 0), 1, 9)",unequalForms
+tensor-moments-2-0,tensor,moments,collapse,swap,,unknown
+tensor-moments-2-0,tensor,moments,blocks,swap,,accept
+tensor-moments-2-0,tensor,moments,auto,swap,,accept
+tensor-moments-2-0,tensor,moments,full,swap,,accept
+tensor-moments-2-0,tensor,moments,local,swap,,accept
+tensor-moments-2-0,tensor,moments,fallback,swap,,accept
+tensor-moments-2-0,tensor,moments,collapse,edit,"(0, 0, (0,), 0, 2)",unknown
+tensor-moments-2-0,tensor,moments,blocks,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-moments-2-0,tensor,moments,auto,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-moments-2-0,tensor,moments,full,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-moments-2-0,tensor,moments,local,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-moments-2-0,tensor,moments,fallback,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-moments-4-0,tensor,moments,collapse,swap,,unknown
+tensor-moments-4-0,tensor,moments,blocks,swap,,accept
+tensor-moments-4-0,tensor,moments,auto,swap,,accept
+tensor-moments-4-0,tensor,moments,full,swap,,accept
+tensor-moments-4-0,tensor,moments,local,swap,,accept
+tensor-moments-4-0,tensor,moments,fallback,swap,,accept
+tensor-moments-4-0,tensor,moments,collapse,edit,"(0, 0, (0,), 0, 2)",unknown
+tensor-moments-4-0,tensor,moments,blocks,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-moments-4-0,tensor,moments,auto,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-moments-4-0,tensor,moments,full,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-moments-4-0,tensor,moments,local,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-moments-4-0,tensor,moments,fallback,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-moments-8-0,tensor,moments,collapse,swap,,unknown
+tensor-moments-8-0,tensor,moments,blocks,swap,,accept
+tensor-moments-8-0,tensor,moments,auto,swap,,accept
+tensor-moments-8-0,tensor,moments,full,swap,,accept
+tensor-moments-8-0,tensor,moments,local,swap,,accept
+tensor-moments-8-0,tensor,moments,fallback,swap,,accept
+tensor-moments-8-0,tensor,moments,collapse,edit,"(0, 0, (0,), 0, 2)",unknown
+tensor-moments-8-0,tensor,moments,blocks,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-moments-8-0,tensor,moments,auto,edit,"(0, 0, (0,), 0, 2)",noWitness
+tensor-moments-8-0,tensor,moments,full,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-moments-8-0,tensor,moments,local,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-moments-8-0,tensor,moments,fallback,edit,"(0, 0, (0,), 0, 2)",unequalForms
+tensor-energy-2-0,tensor,energy,collapse,swap,,unknown
+tensor-energy-2-0,tensor,energy,blocks,swap,,accept
+tensor-energy-2-0,tensor,energy,auto,swap,,accept
+tensor-energy-2-0,tensor,energy,full,swap,,accept
+tensor-energy-2-0,tensor,energy,local,swap,,accept
+tensor-energy-2-0,tensor,energy,fallback,swap,,accept
+tensor-energy-2-0,tensor,energy,collapse,edit,"(0, 0, (0, 0), 1, 5)",unknown
+tensor-energy-2-0,tensor,energy,blocks,edit,"(0, 0, (0, 0), 1, 5)",noWitness
+tensor-energy-2-0,tensor,energy,auto,edit,"(0, 0, (0, 0), 1, 5)",noWitness
+tensor-energy-2-0,tensor,energy,full,edit,"(0, 0, (0, 0), 1, 5)",unequalForms
+tensor-energy-2-0,tensor,energy,local,edit,"(0, 0, (0, 0), 1, 5)",unequalForms
+tensor-energy-2-0,tensor,energy,fallback,edit,"(0, 0, (0, 0), 1, 5)",unequalForms
+tensor-energy-4-0,tensor,energy,collapse,swap,,unknown
+tensor-energy-4-0,tensor,energy,blocks,swap,,accept
+tensor-energy-4-0,tensor,energy,auto,swap,,accept
+tensor-energy-4-0,tensor,energy,full,swap,,accept
+tensor-energy-4-0,tensor,energy,local,swap,,accept
+tensor-energy-4-0,tensor,energy,fallback,swap,,accept
+tensor-energy-4-0,tensor,energy,collapse,edit,"(0, 0, (0, 0), 1, 5)",unknown
+tensor-energy-4-0,tensor,energy,blocks,edit,"(0, 0, (0, 0), 1, 5)",noWitness
+tensor-energy-4-0,tensor,energy,auto,edit,"(0, 0, (0, 0), 1, 5)",noWitness
+tensor-energy-4-0,tensor,energy,full,edit,"(0, 0, (0, 0), 1, 5)",unequalForms
+tensor-energy-4-0,tensor,energy,local,edit,"(0, 0, (0, 0), 1, 5)",unequalForms
+tensor-energy-4-0,tensor,energy,fallback,edit,"(0, 0, (0, 0), 1, 5)",unequalForms
+tensor-energy-8-0,tensor,energy,collapse,swap,,unknown
+tensor-energy-8-0,tensor,energy,blocks,swap,,accept
+tensor-energy-8-0,tensor,energy,auto,swap,,accept
+tensor-energy-8-0,tensor,energy,full,swap,,accept
+tensor-energy-8-0,tensor,energy,local,swap,,accept
+tensor-energy-8-0,tensor,energy,fallback,swap,,accept
+tensor-energy-8-0,tensor,energy,collapse,edit,"(0, 0, (0, 0), 1, 5)",unknown
+tensor-energy-8-0,tensor,energy,blocks,edit,"(0, 0, (0, 0), 1, 5)",noWitness
+tensor-energy-8-0,tensor,energy,auto,edit,"(0, 0, (0, 0), 1, 5)",noWitness
+tensor-energy-8-0,tensor,energy,full,edit,"(0, 0, (0, 0), 1, 5)",unequalForms
+tensor-energy-8-0,tensor,energy,local,edit,"(0, 0, (0, 0), 1, 5)",unequalForms
+tensor-energy-8-0,tensor,energy,fallback,edit,"(0, 0, (0, 0), 1, 5)",unequalForms
+stress-sum-2-2,stress,sum,collapse,swap,,unknown
+stress-sum-2-2,stress,sum,blocks,swap,,accept
+stress-sum-2-2,stress,sum,auto,swap,,accept
+stress-sum-2-2,stress,sum,full,swap,,accept
+stress-sum-2-2,stress,sum,local,swap,,accept
+stress-sum-2-2,stress,sum,fallback,swap,,accept
+stress-sum-2-2,stress,sum,collapse,edit,"unit input 0: expected 1, got 4",unknown
+stress-sum-2-2,stress,sum,blocks,edit,"unit input 0: expected 1, got 4",noWitness
+stress-sum-2-2,stress,sum,auto,edit,"unit input 0: expected 1, got 4",noWitness
+stress-sum-2-2,stress,sum,full,edit,"unit input 0: expected 1, got 4",unequalForms
+stress-sum-2-2,stress,sum,local,edit,"unit input 0: expected 1, got 4",unequalForms
+stress-sum-2-2,stress,sum,fallback,edit,"unit input 0: expected 1, got 4",unequalForms
+stress-sum-2-3,stress,sum,collapse,swap,,unknown
+stress-sum-2-3,stress,sum,blocks,swap,,accept
+stress-sum-2-3,stress,sum,auto,swap,,accept
+stress-sum-2-3,stress,sum,full,swap,,accept
+stress-sum-2-3,stress,sum,local,swap,,accept
+stress-sum-2-3,stress,sum,fallback,swap,,accept
+stress-sum-2-3,stress,sum,collapse,edit,"unit input 0: expected 1, got 16",unknown
+stress-sum-2-3,stress,sum,blocks,edit,"unit input 0: expected 1, got 16",noWitness
+stress-sum-2-3,stress,sum,auto,edit,"unit input 0: expected 1, got 16",noWitness
+stress-sum-2-3,stress,sum,full,edit,"unit input 0: expected 1, got 16",unequalForms
+stress-sum-2-3,stress,sum,local,edit,"unit input 0: expected 1, got 16",unequalForms
+stress-sum-2-3,stress,sum,fallback,edit,"unit input 0: expected 1, got 16",unequalForms
+stress-sum-2-4,stress,sum,collapse,swap,,unknown
+stress-sum-2-4,stress,sum,blocks,swap,,accept
+stress-sum-2-4,stress,sum,auto,swap,,accept
+stress-sum-2-4,stress,sum,full,swap,,accept
+stress-sum-2-4,stress,sum,local,swap,,accept
+stress-sum-2-4,stress,sum,fallback,swap,,accept
+stress-sum-2-4,stress,sum,collapse,edit,"unit input 0: expected 1, got 256",unknown
+stress-sum-2-4,stress,sum,blocks,edit,"unit input 0: expected 1, got 256",noWitness
+stress-sum-2-4,stress,sum,auto,edit,"unit input 0: expected 1, got 256",noWitness
+stress-sum-2-4,stress,sum,full,edit,"unit input 0: expected 1, got 256",unequalForms
+stress-sum-2-4,stress,sum,local,edit,"unit input 0: expected 1, got 256",unequalForms
+stress-sum-2-4,stress,sum,fallback,edit,"unit input 0: expected 1, got 256",unequalForms
+stress-sum-2-6,stress,sum,collapse,swap,,unknown
+stress-sum-2-6,stress,sum,blocks,swap,,accept
+stress-sum-2-6,stress,sum,auto,swap,,accept
+stress-sum-2-6,stress,sum,full,swap,,resource
+stress-sum-2-6,stress,sum,local,swap,,accept
+stress-sum-2-6,stress,sum,fallback,swap,,accept
+stress-sum-2-6,stress,sum,collapse,edit,"unit input 0: expected 1, got 4294967296",unknown
+stress-sum-2-6,stress,sum,blocks,edit,"unit input 0: expected 1, got 4294967296",noWitness
+stress-sum-2-6,stress,sum,auto,edit,"unit input 0: expected 1, got 4294967296",noWitness
+stress-sum-2-6,stress,sum,full,edit,"unit input 0: expected 1, got 4294967296",resource
+stress-sum-2-6,stress,sum,local,edit,"unit input 0: expected 1, got 4294967296",unequalForms
+stress-sum-2-6,stress,sum,fallback,edit,"unit input 0: expected 1, got 4294967296",resource
+stress-sum-4-2,stress,sum,collapse,swap,,unknown
+stress-sum-4-2,stress,sum,blocks,swap,,accept
+stress-sum-4-2,stress,sum,auto,swap,,accept
+stress-sum-4-2,stress,sum,full,swap,,accept
+stress-sum-4-2,stress,sum,local,swap,,accept
+stress-sum-4-2,stress,sum,fallback,swap,,accept
+stress-sum-4-2,stress,sum,collapse,edit,"unit input 0: expected 1, got 4",unknown
+stress-sum-4-2,stress,sum,blocks,edit,"unit input 0: expected 1, got 4",noWitness
+stress-sum-4-2,stress,sum,auto,edit,"unit input 0: expected 1, got 4",noWitness
+stress-sum-4-2,stress,sum,full,edit,"unit input 0: expected 1, got 4",unequalForms
+stress-sum-4-2,stress,sum,local,edit,"unit input 0: expected 1, got 4",unequalForms
+stress-sum-4-2,stress,sum,fallback,edit,"unit input 0: expected 1, got 4",unequalForms
+stress-sum-4-3,stress,sum,collapse,swap,,unknown
+stress-sum-4-3,stress,sum,blocks,swap,,accept
+stress-sum-4-3,stress,sum,auto,swap,,accept
+stress-sum-4-3,stress,sum,full,swap,,accept
+stress-sum-4-3,stress,sum,local,swap,,accept
+stress-sum-4-3,stress,sum,fallback,swap,,accept
+stress-sum-4-3,stress,sum,collapse,edit,"unit input 0: expected 1, got 16",unknown
+stress-sum-4-3,stress,sum,blocks,edit,"unit input 0: expected 1, got 16",noWitness
+stress-sum-4-3,stress,sum,auto,edit,"unit input 0: expected 1, got 16",noWitness
+stress-sum-4-3,stress,sum,full,edit,"unit input 0: expected 1, got 16",unequalForms
+stress-sum-4-3,stress,sum,local,edit,"unit input 0: expected 1, got 16",unequalForms
+stress-sum-4-3,stress,sum,fallback,edit,"unit input 0: expected 1, got 16",unequalForms
+stress-sum-4-4,stress,sum,collapse,swap,,unknown
+stress-sum-4-4,stress,sum,blocks,swap,,accept
+stress-sum-4-4,stress,sum,auto,swap,,accept
+stress-sum-4-4,stress,sum,full,swap,,resource
+stress-sum-4-4,stress,sum,local,swap,,accept
+stress-sum-4-4,stress,sum,fallback,swap,,accept
+stress-sum-4-4,stress,sum,collapse,edit,"unit input 0: expected 1, got 256",unknown
+stress-sum-4-4,stress,sum,blocks,edit,"unit input 0: expected 1, got 256",noWitness
+stress-sum-4-4,stress,sum,auto,edit,"unit input 0: expected 1, got 256",noWitness
+stress-sum-4-4,stress,sum,full,edit,"unit input 0: expected 1, got 256",resource
+stress-sum-4-4,stress,sum,local,edit,"unit input 0: expected 1, got 256",unequalForms
+stress-sum-4-4,stress,sum,fallback,edit,"unit input 0: expected 1, got 256",resource
+stress-sum-4-6,stress,sum,collapse,swap,,unknown
+stress-sum-4-6,stress,sum,blocks,swap,,accept
+stress-sum-4-6,stress,sum,auto,swap,,accept
+stress-sum-4-6,stress,sum,full,swap,,resource
+stress-sum-4-6,stress,sum,local,swap,,accept
+stress-sum-4-6,stress,sum,fallback,swap,,accept
+stress-sum-4-6,stress,sum,collapse,edit,"unit input 0: expected 1, got 4294967296",unknown
+stress-sum-4-6,stress,sum,blocks,edit,"unit input 0: expected 1, got 4294967296",noWitness
+stress-sum-4-6,stress,sum,auto,edit,"unit input 0: expected 1, got 4294967296",noWitness
+stress-sum-4-6,stress,sum,full,edit,"unit input 0: expected 1, got 4294967296",resource
+stress-sum-4-6,stress,sum,local,edit,"unit input 0: expected 1, got 4294967296",unequalForms
+stress-sum-4-6,stress,sum,fallback,edit,"unit input 0: expected 1, got 4294967296",resource
+stress-sum-8-2,stress,sum,collapse,swap,,unknown
+stress-sum-8-2,stress,sum,blocks,swap,,accept
+stress-sum-8-2,stress,sum,auto,swap,,accept
+stress-sum-8-2,stress,sum,full,swap,,accept
+stress-sum-8-2,stress,sum,local,swap,,accept
+stress-sum-8-2,stress,sum,fallback,swap,,accept
+stress-sum-8-2,stress,sum,collapse,edit,"unit input 0: expected 1, got 4",unknown
+stress-sum-8-2,stress,sum,blocks,edit,"unit input 0: expected 1, got 4",noWitness
+stress-sum-8-2,stress,sum,auto,edit,"unit input 0: expected 1, got 4",noWitness
+stress-sum-8-2,stress,sum,full,edit,"unit input 0: expected 1, got 4",unequalForms
+stress-sum-8-2,stress,sum,local,edit,"unit input 0: expected 1, got 4",unequalForms
+stress-sum-8-2,stress,sum,fallback,edit,"unit input 0: expected 1, got 4",unequalForms
+stress-sum-8-3,stress,sum,collapse,swap,,unknown
+stress-sum-8-3,stress,sum,blocks,swap,,accept
+stress-sum-8-3,stress,sum,auto,swap,,accept
+stress-sum-8-3,stress,sum,full,swap,,resource
+stress-sum-8-3,stress,sum,local,swap,,accept
+stress-sum-8-3,stress,sum,fallback,swap,,accept
+stress-sum-8-3,stress,sum,collapse,edit,"unit input 0: expected 1, got 16",unknown
+stress-sum-8-3,stress,sum,blocks,edit,"unit input 0: expected 1, got 16",noWitness
+stress-sum-8-3,stress,sum,auto,edit,"unit input 0: expected 1, got 16",noWitness
+stress-sum-8-3,stress,sum,full,edit,"unit input 0: expected 1, got 16",resource
+stress-sum-8-3,stress,sum,local,edit,"unit input 0: expected 1, got 16",unequalForms
+stress-sum-8-3,stress,sum,fallback,edit,"unit input 0: expected 1, got 16",resource
+stress-sum-8-4,stress,sum,collapse,swap,,unknown
+stress-sum-8-4,stress,sum,blocks,swap,,accept
+stress-sum-8-4,stress,sum,auto,swap,,accept
+stress-sum-8-4,stress,sum,full,swap,,resource
+stress-sum-8-4,stress,sum,local,swap,,accept
+stress-sum-8-4,stress,sum,fallback,swap,,accept
+stress-sum-8-4,stress,sum,collapse,edit,"unit input 0: expected 1, got 256",unknown
+stress-sum-8-4,stress,sum,blocks,edit,"unit input 0: expected 1, got 256",noWitness
+stress-sum-8-4,stress,sum,auto,edit,"unit input 0: expected 1, got 256",noWitness
+stress-sum-8-4,stress,sum,full,edit,"unit input 0: expected 1, got 256",resource
+stress-sum-8-4,stress,sum,local,edit,"unit input 0: expected 1, got 256",unequalForms
+stress-sum-8-4,stress,sum,fallback,edit,"unit input 0: expected 1, got 256",resource
+stress-sum-8-6,stress,sum,collapse,swap,,unknown
+stress-sum-8-6,stress,sum,blocks,swap,,accept
+stress-sum-8-6,stress,sum,auto,swap,,accept
+stress-sum-8-6,stress,sum,full,swap,,resource
+stress-sum-8-6,stress,sum,local,swap,,accept
+stress-sum-8-6,stress,sum,fallback,swap,,accept
+stress-sum-8-6,stress,sum,collapse,edit,"unit input 0: expected 1, got 4294967296",unknown
+stress-sum-8-6,stress,sum,blocks,edit,"unit input 0: expected 1, got 4294967296",noWitness
+stress-sum-8-6,stress,sum,auto,edit,"unit input 0: expected 1, got 4294967296",noWitness
+stress-sum-8-6,stress,sum,full,edit,"unit input 0: expected 1, got 4294967296",resource
+stress-sum-8-6,stress,sum,local,edit,"unit input 0: expected 1, got 4294967296",unequalForms
+stress-sum-8-6,stress,sum,fallback,edit,"unit input 0: expected 1, got 4294967296",resource
+control-distribute-2-0,control,distribute,collapse,swap,,unknown
+control-distribute-2-0,control,distribute,blocks,swap,,noWitness
+control-distribute-2-0,control,distribute,auto,swap,,noWitness
+control-distribute-2-0,control,distribute,full,swap,,accept
+control-distribute-2-0,control,distribute,local,swap,,unequalForms
+control-distribute-2-0,control,distribute,fallback,swap,,accept
+control-distribute-2-0,control,distribute,collapse,edit,"(0, 0, (0,), 0, 4)",unknown
+control-distribute-2-0,control,distribute,blocks,edit,"(0, 0, (0,), 0, 4)",noWitness
+control-distribute-2-0,control,distribute,auto,edit,"(0, 0, (0,), 0, 4)",noWitness
+control-distribute-2-0,control,distribute,full,edit,"(0, 0, (0,), 0, 4)",unequalForms
+control-distribute-2-0,control,distribute,local,edit,"(0, 0, (0,), 0, 4)",unequalForms
+control-distribute-2-0,control,distribute,fallback,edit,"(0, 0, (0,), 0, 4)",unequalForms

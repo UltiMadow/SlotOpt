@@ -4,9 +4,13 @@ import argparse
 import csv
 import json
 import math
+from hashlib import sha256
 from pathlib import Path
 import random
+import re
+from shutil import copytree
 from statistics import median
+from tempfile import TemporaryDirectory
 
 import numpy as np
 
@@ -477,6 +481,26 @@ def plot_bert(summary):
 
 
 def audit(root, output):
+    # Phase 14 shares deterministic per-workload metadata with the first run.
+    # Keep every independent measurement and verify the archived hash before use.
+    manifest = root / "shared-metadata.json"
+    if not manifest.is_file():
+        return _audit(root, output)
+    with TemporaryDirectory() as temp:
+        view = copytree(root, Path(temp)/"study", symlinks=True)
+        original = Path(__file__).resolve().parents[1] / "results"
+        for key, expected in json.loads(manifest.read_text()).items():
+            check(re.fullmatch(r"phase[0-9]+/[a-zA-Z0-9_-]+\.json", key), "invalid metadata path")
+            dest = view / key
+            check(not dest.parent.is_symlink(), "invalid metadata directory")
+            data = (original / key).read_bytes()
+            check(sha256(data).hexdigest() == expected, f"shared metadata changed: {key}")
+            with dest.open("xb") as f:
+                f.write(data)
+        return _audit(view, output)
+
+
+def _audit(root, output):
     all_rows = []
     def append(workload, table):
         all_rows.extend(dict(workload=workload, **row) for row in table.values())
