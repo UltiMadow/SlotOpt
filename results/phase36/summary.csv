@@ -1,0 +1,15 @@
+group,status,count
+budget,unknown,1
+cancel,accept,1
+composition,accept,99
+derived,accept,99
+direct,accept,127
+edit,accept,126
+edit,unequalForms,408
+factor,accept,1
+factor,unequalForms,1
+free,unequalForms,1
+heir,unequalForms,1
+order,unequalForms,1
+shape,invalid,1
+transport,accept,2

@@ -6,6 +6,37 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Can we check the result when an intermediate layout disappears?
+
+[Phase 34](docs/phases/34.md) captured paired Rotom programs and compared
+two independent HEIR reductions. In one pinned build, a row sum plus a
+column sum compiled to the same final module as twice the column sum.
+An impulse at (0, 1) distinguishes their source semantics.
+
+[Phase 35](docs/phases/35.md) recovers witnesses for sums, square
+boundaries and weighted reads. It verified all 127 standard development
+inputs in a 149-case ledger. A simple binary composition verified 99.
+The checked OpenFHE runs used the original tensor source as the reference.
+
+[Phase 36](docs/phases/36.md) adds a separate [executable Lean checker](proofs/Ideal.lean).
+It compares ordered outputs symbolically and proves that acceptance
+implies equality for every input under explicit ideal arithmetic laws.
+The proof covers the typed circuits. Export and approximate CKKS execution
+remain outside the theorem.
+
+With the project environment active, run the checked CKKS example and
+rebuild the Lean comparisons using Lean 4.19.0 as described in Phase 36.
+
+```bash
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python -m examples.check_shared
+d="$(mktemp -d)"
+python -m benchmarks.phase36.run "$d/checked"
+diff -r results/phase36 "$d/checked"
+```
+
+[Coverage](results/phase35/coverage.csv) · [Lean comparisons](results/phase36/summary.csv) · [Theorem dependencies](results/phase36/axioms.txt) · [Research roadmap](docs/roadmap-34-38.md)
+
 ## Where does a shared layout conversion end?
 
 A rotation can feed several readers while other paths bypass it.
