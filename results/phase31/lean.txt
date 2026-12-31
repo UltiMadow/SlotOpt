@@ -1,0 +1,4 @@
+'SlotOpt.Absorption.distribute' depends on axioms: [propext]
+'SlotOpt.Absorption.consumer' depends on axioms: [propext, Quot.sound]
+'SlotOpt.Absorption.reduceList' depends on axioms: [propext, Quot.sound]
+'SlotOpt.Absorption.selective' depends on axioms: [propext, Quot.sound]
