@@ -1,0 +1,50 @@
+{
+  "base": "246ed8f88ba95c83a57d869cffab099cd2f532bf",
+  "rotom": "e5823caf010690de425d0729f2f9b4bc4ac4af23",
+  "seed": 33053,
+  "dev": {
+    "rotom": [
+      "two",
+      "three"
+    ],
+    "packed": [
+      "pad2",
+      "pad3"
+    ],
+    "widths": [
+      8
+    ],
+    "replicas": 2
+  },
+  "held": {
+    "rotom": [
+      "tree",
+      "join",
+      "cascade"
+    ],
+    "packed": [
+      "fan",
+      "nested",
+      "serial"
+    ],
+    "widths": [
+      16,
+      32
+    ],
+    "replicas": 4
+  },
+  "schedules": [
+    "original",
+    "interleaved"
+  ],
+  "work": 3000000,
+  "search": 512,
+  "tolerance": 0.000001,
+  "methods": [
+    "legacy",
+    "common",
+    "full_no_demand",
+    "full"
+  ],
+  "rounds": 5
+}

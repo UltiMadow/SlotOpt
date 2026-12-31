@@ -6,6 +6,30 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Where does a shared layout conversion end?
+
+A rotation can feed several readers while other paths bypass it.
+[Phase 33](docs/phases/33.md) searches for registers that every relevant
+path must cross, reconstructs the slots each reader needs and checks the
+mapping from interleaved instructions to a verified execution order.
+On 48 held-out graphs with two schedules each, the full method verified
+both schedules for 48 graphs. Picking the latest common ancestor worked
+for 20. The study combines 24 controlled graphs using Rotom relayout
+kernels with 24 synthetic graphs containing copies and padding.
+
+Recover the [two shared boundaries](results/phase33/join.svg), replay the
+register mapping and execute the verified program in the CKKS environment.
+
+```bash
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+d="$(mktemp -d)"
+python -m examples.shared_dag "$d/demo" --demo join-16-2/interleaved
+python -m examples.shared_dag "$d/demo" --demo join-16-2/interleaved --replay
+python -m slotopt.execute "$d/demo"/{source,program,witness}.json --depth 3
+```
+
+[Recovery by graph](results/phase33/audit/coverage.csv) · [Mutation results](results/phase33/audit/mutations.csv) · [OpenFHE runs](results/phase33/ckks.json)
+
 ## Can two readers share a conversion safely?
 
 [Phase 30](docs/phases/30.md) distributed masked rotations into selected

@@ -1,0 +1,673 @@
+key,edit,wrong,output,slot,status,reason
+tree-16-0/original,shift,True,0,6,no_witness,public layout differs
+tree-16-0/original,drop,True,0,0,no_witness,public layout differs
+tree-16-0/original,duplicate,True,0,0,no_witness,unused register 3
+tree-16-0/original,bypass,True,0,1,no_witness,unused register 37
+tree-16-0/original,outputs,True,0,1,no_witness,public layout differs
+tree-16-0/original,commute,False,,,accepted,
+tree-16-0/interleaved,shift,True,0,9,no_witness,public layout differs
+tree-16-0/interleaved,drop,True,0,0,no_witness,public layout differs
+tree-16-0/interleaved,duplicate,True,0,0,no_witness,unused register 25
+tree-16-0/interleaved,bypass,True,0,1,no_witness,unused register 37
+tree-16-0/interleaved,outputs,True,0,1,no_witness,public layout differs
+tree-16-0/interleaved,commute,False,,,accepted,
+tree-16-1/original,shift,True,0,12,no_witness,public layout differs
+tree-16-1/original,drop,True,0,0,no_witness,public layout differs
+tree-16-1/original,duplicate,True,0,0,no_witness,unused register 3
+tree-16-1/original,bypass,True,0,1,no_witness,unused register 19
+tree-16-1/original,outputs,True,0,2,no_witness,public layout differs
+tree-16-1/original,commute,False,,,accepted,
+tree-16-1/interleaved,shift,True,0,1,no_witness,public layout differs
+tree-16-1/interleaved,drop,True,0,0,no_witness,public layout differs
+tree-16-1/interleaved,duplicate,True,0,0,no_witness,unused register 13
+tree-16-1/interleaved,bypass,True,0,1,no_witness,unused register 19
+tree-16-1/interleaved,outputs,True,0,2,no_witness,public layout differs
+tree-16-1/interleaved,commute,False,,,accepted,
+tree-16-2/original,shift,True,0,9,no_witness,public layout differs
+tree-16-2/original,drop,True,0,0,no_witness,public layout differs
+tree-16-2/original,duplicate,True,0,0,no_witness,unused register 3
+tree-16-2/original,bypass,True,0,1,no_witness,unused register 37
+tree-16-2/original,outputs,True,0,1,no_witness,public layout differs
+tree-16-2/original,commute,False,,,accepted,
+tree-16-2/interleaved,shift,True,0,6,no_witness,public layout differs
+tree-16-2/interleaved,drop,True,0,0,no_witness,public layout differs
+tree-16-2/interleaved,duplicate,True,0,0,no_witness,unused register 25
+tree-16-2/interleaved,bypass,True,0,1,no_witness,unused register 37
+tree-16-2/interleaved,outputs,True,0,1,no_witness,public layout differs
+tree-16-2/interleaved,commute,False,,,accepted,
+tree-16-3/original,shift,True,0,10,no_witness,public layout differs
+tree-16-3/original,drop,True,0,0,no_witness,public layout differs
+tree-16-3/original,duplicate,True,0,0,no_witness,unused register 3
+tree-16-3/original,bypass,True,0,2,no_witness,unused register 19
+tree-16-3/original,outputs,True,0,1,no_witness,public layout differs
+tree-16-3/original,commute,False,,,accepted,
+tree-16-3/interleaved,shift,True,0,4,no_witness,public layout differs
+tree-16-3/interleaved,drop,True,0,0,no_witness,public layout differs
+tree-16-3/interleaved,duplicate,True,0,0,no_witness,unused register 13
+tree-16-3/interleaved,bypass,True,0,2,no_witness,unused register 19
+tree-16-3/interleaved,outputs,True,0,1,no_witness,public layout differs
+tree-16-3/interleaved,commute,False,,,accepted,
+tree-32-0/original,shift,True,0,19,no_witness,public layout differs
+tree-32-0/original,drop,True,0,0,no_witness,public layout differs
+tree-32-0/original,duplicate,True,0,0,no_witness,unused register 3
+tree-32-0/original,bypass,True,0,1,no_witness,unused register 79
+tree-32-0/original,outputs,True,0,1,no_witness,public layout differs
+tree-32-0/original,commute,False,,,accepted,
+tree-32-0/interleaved,shift,True,0,12,no_witness,public layout differs
+tree-32-0/interleaved,drop,True,0,0,no_witness,public layout differs
+tree-32-0/interleaved,duplicate,True,0,0,no_witness,unused register 53
+tree-32-0/interleaved,bypass,True,0,1,no_witness,unused register 79
+tree-32-0/interleaved,outputs,True,0,1,no_witness,public layout differs
+tree-32-0/interleaved,commute,False,,,accepted,
+tree-32-1/original,shift,True,0,1,no_witness,public layout differs
+tree-32-1/original,drop,True,0,0,no_witness,public layout differs
+tree-32-1/original,duplicate,True,0,0,no_witness,unused register 3
+tree-32-1/original,bypass,True,0,1,no_witness,unused register 25
+tree-32-1/original,outputs,True,0,2,no_witness,public layout differs
+tree-32-1/original,commute,False,,,accepted,
+tree-32-1/interleaved,shift,True,0,4,no_witness,public layout differs
+tree-32-1/interleaved,drop,True,0,0,no_witness,public layout differs
+tree-32-1/interleaved,duplicate,True,0,0,no_witness,unused register 17
+tree-32-1/interleaved,bypass,True,0,1,no_witness,unused register 25
+tree-32-1/interleaved,outputs,True,0,2,no_witness,public layout differs
+tree-32-1/interleaved,commute,False,,,accepted,
+tree-32-2/original,shift,True,0,10,no_witness,public layout differs
+tree-32-2/original,drop,True,0,0,no_witness,public layout differs
+tree-32-2/original,duplicate,True,0,0,no_witness,unused register 3
+tree-32-2/original,bypass,True,0,1,no_witness,unused register 43
+tree-32-2/original,outputs,True,0,2,no_witness,public layout differs
+tree-32-2/original,commute,False,,,accepted,
+tree-32-2/interleaved,shift,True,0,5,no_witness,public layout differs
+tree-32-2/interleaved,drop,True,0,0,no_witness,public layout differs
+tree-32-2/interleaved,duplicate,True,0,0,no_witness,unused register 29
+tree-32-2/interleaved,bypass,True,0,1,no_witness,unused register 43
+tree-32-2/interleaved,outputs,True,0,2,no_witness,public layout differs
+tree-32-2/interleaved,commute,False,,,accepted,
+tree-32-3/original,shift,True,0,12,no_witness,public layout differs
+tree-32-3/original,drop,True,0,0,no_witness,public layout differs
+tree-32-3/original,duplicate,True,0,0,no_witness,unused register 3
+tree-32-3/original,bypass,True,0,1,no_witness,unused register 43
+tree-32-3/original,outputs,True,0,1,no_witness,public layout differs
+tree-32-3/original,commute,False,,,accepted,
+tree-32-3/interleaved,shift,True,0,8,no_witness,public layout differs
+tree-32-3/interleaved,drop,True,0,0,no_witness,public layout differs
+tree-32-3/interleaved,duplicate,True,0,0,no_witness,unused register 29
+tree-32-3/interleaved,bypass,True,0,1,no_witness,unused register 43
+tree-32-3/interleaved,outputs,True,0,1,no_witness,public layout differs
+tree-32-3/interleaved,commute,False,,,accepted,
+join-16-0/original,shift,True,0,3,no_witness,public layout differs
+join-16-0/original,drop,True,0,0,no_witness,public layout differs
+join-16-0/original,duplicate,True,0,0,no_witness,unused register 3
+join-16-0/original,bypass,True,0,1,no_witness,unused register 19
+join-16-0/original,outputs,True,0,0,no_witness,no compatible cuts
+join-16-0/original,commute,False,,,accepted,
+join-16-0/interleaved,shift,True,0,8,no_witness,public layout differs
+join-16-0/interleaved,drop,True,0,0,no_witness,public layout differs
+join-16-0/interleaved,duplicate,True,0,0,no_witness,unused register 13
+join-16-0/interleaved,bypass,True,0,1,no_witness,unused register 19
+join-16-0/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+join-16-0/interleaved,commute,False,,,accepted,
+join-16-1/original,shift,True,0,8,no_witness,public layout differs
+join-16-1/original,drop,True,0,0,no_witness,public layout differs
+join-16-1/original,duplicate,True,0,0,no_witness,unused register 3
+join-16-1/original,bypass,True,0,1,no_witness,unused register 37
+join-16-1/original,outputs,True,0,0,no_witness,no compatible cuts
+join-16-1/original,commute,False,,,accepted,
+join-16-1/interleaved,shift,True,0,7,no_witness,public layout differs
+join-16-1/interleaved,drop,True,0,0,no_witness,public layout differs
+join-16-1/interleaved,duplicate,True,0,0,no_witness,unused register 25
+join-16-1/interleaved,bypass,True,0,1,no_witness,unused register 37
+join-16-1/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+join-16-1/interleaved,commute,False,,,accepted,
+join-16-2/original,shift,True,0,2,no_witness,public layout differs
+join-16-2/original,drop,True,0,0,no_witness,public layout differs
+join-16-2/original,duplicate,True,0,0,no_witness,unused register 3
+join-16-2/original,bypass,True,0,1,no_witness,unused register 7
+join-16-2/original,outputs,True,0,0,no_witness,no compatible cuts
+join-16-2/original,commute,False,,,accepted,
+join-16-2/interleaved,shift,True,0,1,no_witness,public layout differs
+join-16-2/interleaved,drop,True,0,0,no_witness,public layout differs
+join-16-2/interleaved,duplicate,True,0,0,no_witness,unused register 5
+join-16-2/interleaved,bypass,True,0,1,no_witness,unused register 7
+join-16-2/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+join-16-2/interleaved,commute,False,,,accepted,
+join-16-3/original,shift,True,0,9,no_witness,public layout differs
+join-16-3/original,drop,True,0,0,no_witness,public layout differs
+join-16-3/original,duplicate,True,0,0,no_witness,unused register 3
+join-16-3/original,bypass,True,0,1,no_witness,unused register 19
+join-16-3/original,outputs,True,0,0,no_witness,no compatible cuts
+join-16-3/original,commute,False,,,accepted,
+join-16-3/interleaved,shift,True,0,2,no_witness,public layout differs
+join-16-3/interleaved,drop,True,0,0,no_witness,public layout differs
+join-16-3/interleaved,duplicate,True,0,0,no_witness,unused register 13
+join-16-3/interleaved,bypass,True,0,1,no_witness,unused register 19
+join-16-3/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+join-16-3/interleaved,commute,False,,,accepted,
+join-32-0/original,shift,True,0,1,no_witness,public layout differs
+join-32-0/original,drop,True,0,0,no_witness,public layout differs
+join-32-0/original,duplicate,True,0,0,no_witness,unused register 3
+join-32-0/original,bypass,True,0,1,no_witness,unused register 19
+join-32-0/original,outputs,True,0,0,no_witness,no compatible cuts
+join-32-0/original,commute,False,,,accepted,
+join-32-0/interleaved,shift,True,0,16,no_witness,public layout differs
+join-32-0/interleaved,drop,True,0,0,no_witness,public layout differs
+join-32-0/interleaved,duplicate,True,0,0,no_witness,unused register 13
+join-32-0/interleaved,bypass,True,0,1,no_witness,unused register 19
+join-32-0/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+join-32-0/interleaved,commute,False,,,accepted,
+join-32-1/original,shift,True,0,2,no_witness,public layout differs
+join-32-1/original,drop,True,0,0,no_witness,public layout differs
+join-32-1/original,duplicate,True,0,0,no_witness,unused register 3
+join-32-1/original,bypass,True,0,1,no_witness,unused register 73
+join-32-1/original,outputs,True,0,0,no_witness,no compatible cuts
+join-32-1/original,commute,False,,,accepted,
+join-32-1/interleaved,shift,True,0,29,no_witness,public layout differs
+join-32-1/interleaved,drop,True,0,0,no_witness,public layout differs
+join-32-1/interleaved,duplicate,True,0,0,no_witness,unused register 49
+join-32-1/interleaved,bypass,True,0,1,no_witness,unused register 73
+join-32-1/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+join-32-1/interleaved,commute,False,,,accepted,
+join-32-2/original,shift,True,0,16,no_witness,public layout differs
+join-32-2/original,drop,True,0,0,no_witness,public layout differs
+join-32-2/original,duplicate,True,0,0,no_witness,unused register 3
+join-32-2/original,bypass,True,0,1,no_witness,unused register 19
+join-32-2/original,outputs,True,0,0,no_witness,no compatible cuts
+join-32-2/original,commute,False,,,accepted,
+join-32-2/interleaved,shift,True,0,5,no_witness,public layout differs
+join-32-2/interleaved,drop,True,0,0,no_witness,public layout differs
+join-32-2/interleaved,duplicate,True,0,0,no_witness,unused register 13
+join-32-2/interleaved,bypass,True,0,1,no_witness,unused register 19
+join-32-2/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+join-32-2/interleaved,commute,False,,,accepted,
+join-32-3/original,shift,True,0,8,no_witness,public layout differs
+join-32-3/original,drop,True,0,0,no_witness,public layout differs
+join-32-3/original,duplicate,True,0,0,no_witness,unused register 3
+join-32-3/original,bypass,True,0,1,no_witness,unused register 37
+join-32-3/original,outputs,True,0,0,no_witness,no compatible cuts
+join-32-3/original,commute,False,,,accepted,
+join-32-3/interleaved,shift,True,0,21,no_witness,public layout differs
+join-32-3/interleaved,drop,True,0,0,no_witness,public layout differs
+join-32-3/interleaved,duplicate,True,0,0,no_witness,unused register 25
+join-32-3/interleaved,bypass,True,0,1,no_witness,unused register 37
+join-32-3/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+join-32-3/interleaved,commute,False,,,accepted,
+cascade-16-0/original,shift,True,0,1,no_witness,public layout differs
+cascade-16-0/original,drop,True,0,0,no_witness,public layout differs
+cascade-16-0/original,duplicate,True,0,0,no_witness,unused register 3
+cascade-16-0/original,bypass,True,0,1,no_witness,unused register 19
+cascade-16-0/original,outputs,True,0,0,no_witness,no compatible cuts
+cascade-16-0/original,commute,False,,,accepted,
+cascade-16-0/interleaved,shift,True,0,12,no_witness,public layout differs
+cascade-16-0/interleaved,drop,True,0,0,no_witness,public layout differs
+cascade-16-0/interleaved,duplicate,True,0,0,no_witness,unused register 13
+cascade-16-0/interleaved,bypass,True,0,1,no_witness,unused register 19
+cascade-16-0/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+cascade-16-0/interleaved,commute,False,,,accepted,
+cascade-16-1/original,shift,True,0,8,no_witness,public layout differs
+cascade-16-1/original,drop,True,0,0,no_witness,public layout differs
+cascade-16-1/original,duplicate,True,0,0,no_witness,unused register 3
+cascade-16-1/original,bypass,True,0,1,no_witness,unused register 19
+cascade-16-1/original,outputs,True,0,0,no_witness,no compatible cuts
+cascade-16-1/original,commute,False,,,accepted,
+cascade-16-1/interleaved,shift,True,0,5,no_witness,public layout differs
+cascade-16-1/interleaved,drop,True,0,0,no_witness,public layout differs
+cascade-16-1/interleaved,duplicate,True,0,0,no_witness,unused register 13
+cascade-16-1/interleaved,bypass,True,0,1,no_witness,unused register 19
+cascade-16-1/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+cascade-16-1/interleaved,commute,False,,,accepted,
+cascade-16-2/original,shift,True,0,3,no_witness,public layout differs
+cascade-16-2/original,drop,True,0,0,no_witness,public layout differs
+cascade-16-2/original,duplicate,True,0,0,no_witness,unused register 3
+cascade-16-2/original,bypass,True,0,1,no_witness,unused register 37
+cascade-16-2/original,outputs,True,0,0,no_witness,no compatible cuts
+cascade-16-2/original,commute,False,,,accepted,
+cascade-16-2/interleaved,shift,True,0,12,no_witness,public layout differs
+cascade-16-2/interleaved,drop,True,0,0,no_witness,public layout differs
+cascade-16-2/interleaved,duplicate,True,0,0,no_witness,unused register 25
+cascade-16-2/interleaved,bypass,True,0,1,no_witness,unused register 37
+cascade-16-2/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+cascade-16-2/interleaved,commute,False,,,accepted,
+cascade-16-3/original,shift,True,0,4,no_witness,public layout differs
+cascade-16-3/original,drop,True,0,0,no_witness,public layout differs
+cascade-16-3/original,duplicate,True,0,0,no_witness,unused register 3
+cascade-16-3/original,bypass,True,0,2,no_witness,unused register 19
+cascade-16-3/original,outputs,True,0,0,no_witness,no compatible cuts
+cascade-16-3/original,commute,False,,,accepted,
+cascade-16-3/interleaved,shift,True,0,10,no_witness,public layout differs
+cascade-16-3/interleaved,drop,True,0,0,no_witness,public layout differs
+cascade-16-3/interleaved,duplicate,True,0,0,no_witness,unused register 13
+cascade-16-3/interleaved,bypass,True,0,2,no_witness,unused register 19
+cascade-16-3/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+cascade-16-3/interleaved,commute,False,,,accepted,
+cascade-32-0/original,shift,True,0,5,no_witness,public layout differs
+cascade-32-0/original,drop,True,0,0,no_witness,public layout differs
+cascade-32-0/original,duplicate,True,0,0,no_witness,unused register 3
+cascade-32-0/original,bypass,True,0,1,no_witness,unused register 43
+cascade-32-0/original,outputs,True,0,0,no_witness,no compatible cuts
+cascade-32-0/original,commute,False,,,accepted,
+cascade-32-0/interleaved,shift,True,0,4,no_witness,public layout differs
+cascade-32-0/interleaved,drop,True,0,0,no_witness,public layout differs
+cascade-32-0/interleaved,duplicate,True,0,0,no_witness,unused register 29
+cascade-32-0/interleaved,bypass,True,0,1,no_witness,unused register 43
+cascade-32-0/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+cascade-32-0/interleaved,commute,False,,,accepted,
+cascade-32-1/original,shift,True,0,3,no_witness,public layout differs
+cascade-32-1/original,drop,True,0,0,no_witness,public layout differs
+cascade-32-1/original,duplicate,True,0,0,no_witness,unused register 3
+cascade-32-1/original,bypass,True,0,1,no_witness,unused register 43
+cascade-32-1/original,outputs,True,0,0,no_witness,no compatible cuts
+cascade-32-1/original,commute,False,,,accepted,
+cascade-32-1/interleaved,shift,True,0,4,no_witness,public layout differs
+cascade-32-1/interleaved,drop,True,0,0,no_witness,public layout differs
+cascade-32-1/interleaved,duplicate,True,0,0,no_witness,unused register 29
+cascade-32-1/interleaved,bypass,True,0,1,no_witness,unused register 43
+cascade-32-1/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+cascade-32-1/interleaved,commute,False,,,accepted,
+cascade-32-2/original,shift,True,0,22,no_witness,public layout differs
+cascade-32-2/original,drop,True,0,0,no_witness,public layout differs
+cascade-32-2/original,duplicate,True,0,0,no_witness,unused register 3
+cascade-32-2/original,bypass,True,0,1,no_witness,unused register 37
+cascade-32-2/original,outputs,True,0,0,no_witness,no compatible cuts
+cascade-32-2/original,commute,False,,,accepted,
+cascade-32-2/interleaved,shift,True,0,1,no_witness,public layout differs
+cascade-32-2/interleaved,drop,True,0,0,no_witness,public layout differs
+cascade-32-2/interleaved,duplicate,True,0,0,no_witness,unused register 25
+cascade-32-2/interleaved,bypass,True,0,1,no_witness,unused register 37
+cascade-32-2/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+cascade-32-2/interleaved,commute,False,,,accepted,
+cascade-32-3/original,shift,True,0,4,no_witness,public layout differs
+cascade-32-3/original,drop,True,0,0,no_witness,public layout differs
+cascade-32-3/original,duplicate,True,0,0,no_witness,unused register 3
+cascade-32-3/original,bypass,True,0,1,no_witness,unused register 7
+cascade-32-3/original,outputs,True,0,0,no_witness,no compatible cuts
+cascade-32-3/original,commute,False,,,accepted,
+cascade-32-3/interleaved,shift,True,0,1,no_witness,public layout differs
+cascade-32-3/interleaved,drop,True,0,0,no_witness,public layout differs
+cascade-32-3/interleaved,duplicate,True,0,0,no_witness,unused register 5
+cascade-32-3/interleaved,bypass,True,0,1,no_witness,unused register 7
+cascade-32-3/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+cascade-32-3/interleaved,commute,False,,,accepted,
+fan-16-0/original,shift,True,0,10,no_witness,public layout differs
+fan-16-0/original,drop,True,0,5,no_witness,public layout differs
+fan-16-0/original,duplicate,True,0,5,no_witness,unused register 3
+fan-16-0/original,bypass,True,0,0,no_witness,unused register 31
+fan-16-0/original,outputs,True,0,0,no_witness,public layout differs
+fan-16-0/original,commute,False,,,accepted,
+fan-16-0/original,padding,True,0,9,no_witness,no compatible cuts
+fan-16-0/original,batch,True,0,0,no_witness,public layout differs
+fan-16-0/interleaved,shift,True,0,2,no_witness,public layout differs
+fan-16-0/interleaved,drop,True,0,5,no_witness,public layout differs
+fan-16-0/interleaved,duplicate,True,0,5,no_witness,unused register 21
+fan-16-0/interleaved,bypass,True,0,0,no_witness,unused register 31
+fan-16-0/interleaved,outputs,True,0,0,no_witness,public layout differs
+fan-16-0/interleaved,commute,False,,,accepted,
+fan-16-0/interleaved,padding,True,0,9,no_witness,no compatible cuts
+fan-16-0/interleaved,batch,True,0,0,no_witness,public layout differs
+fan-16-1/original,shift,True,1,15,no_witness,public layout differs
+fan-16-1/original,drop,True,1,15,no_witness,public layout differs
+fan-16-1/original,duplicate,True,1,7,no_witness,unused register 4
+fan-16-1/original,bypass,True,0,0,no_witness,unused register 29
+fan-16-1/original,outputs,True,0,0,no_witness,public layout differs
+fan-16-1/original,commute,False,,,accepted,
+fan-16-1/original,padding,True,0,4,no_witness,no compatible cuts
+fan-16-1/original,batch,True,0,0,no_witness,public layout differs
+fan-16-1/interleaved,shift,True,0,6,no_witness,public layout differs
+fan-16-1/interleaved,drop,False,,,accepted,
+fan-16-1/interleaved,duplicate,True,1,7,no_witness,unused register 19
+fan-16-1/interleaved,bypass,True,0,0,no_witness,unused register 29
+fan-16-1/interleaved,outputs,True,0,0,no_witness,public layout differs
+fan-16-1/interleaved,commute,False,,,accepted,
+fan-16-1/interleaved,padding,True,0,4,no_witness,no compatible cuts
+fan-16-1/interleaved,batch,True,0,0,no_witness,public layout differs
+fan-16-2/original,shift,True,0,7,no_witness,public layout differs
+fan-16-2/original,drop,True,0,6,no_witness,public layout differs
+fan-16-2/original,duplicate,True,0,6,no_witness,unused register 3
+fan-16-2/original,bypass,True,0,0,no_witness,unused register 25
+fan-16-2/original,outputs,True,0,0,no_witness,public layout differs
+fan-16-2/original,commute,False,,,accepted,
+fan-16-2/original,padding,True,0,2,no_witness,no compatible cuts
+fan-16-2/original,batch,True,0,0,no_witness,public layout differs
+fan-16-2/interleaved,shift,True,0,3,no_witness,public layout differs
+fan-16-2/interleaved,drop,True,0,6,no_witness,public layout differs
+fan-16-2/interleaved,duplicate,True,0,6,no_witness,unused register 17
+fan-16-2/interleaved,bypass,True,0,0,no_witness,unused register 25
+fan-16-2/interleaved,outputs,True,0,0,no_witness,public layout differs
+fan-16-2/interleaved,commute,False,,,accepted,
+fan-16-2/interleaved,padding,True,0,2,no_witness,no compatible cuts
+fan-16-2/interleaved,batch,True,0,0,no_witness,public layout differs
+fan-16-3/original,shift,True,0,8,no_witness,public layout differs
+fan-16-3/original,drop,False,,,accepted,
+fan-16-3/original,duplicate,True,0,8,no_witness,unused register 3
+fan-16-3/original,bypass,True,0,0,no_witness,unused register 28
+fan-16-3/original,outputs,True,0,0,no_witness,public layout differs
+fan-16-3/original,commute,False,,,accepted,
+fan-16-3/original,padding,True,0,6,no_witness,no compatible cuts
+fan-16-3/original,batch,True,0,0,no_witness,public layout differs
+fan-16-3/interleaved,shift,True,0,2,no_witness,public layout differs
+fan-16-3/interleaved,drop,False,,,accepted,
+fan-16-3/interleaved,duplicate,True,0,8,no_witness,unused register 19
+fan-16-3/interleaved,bypass,True,0,0,no_witness,unused register 28
+fan-16-3/interleaved,outputs,True,0,0,no_witness,public layout differs
+fan-16-3/interleaved,commute,False,,,accepted,
+fan-16-3/interleaved,padding,True,0,6,no_witness,no compatible cuts
+fan-16-3/interleaved,batch,True,0,0,no_witness,public layout differs
+fan-32-0/original,shift,True,0,10,no_witness,public layout differs
+fan-32-0/original,drop,True,0,14,no_witness,public layout differs
+fan-32-0/original,duplicate,True,0,10,no_witness,unused register 4
+fan-32-0/original,bypass,True,0,0,no_witness,unused register 62
+fan-32-0/original,outputs,True,0,0,no_witness,public layout differs
+fan-32-0/original,commute,False,,,accepted,
+fan-32-0/original,padding,True,0,1,no_witness,no compatible cuts
+fan-32-0/original,batch,True,0,0,no_witness,public layout differs
+fan-32-0/interleaved,shift,True,0,5,no_witness,public layout differs
+fan-32-0/interleaved,drop,True,0,23,no_witness,public layout differs
+fan-32-0/interleaved,duplicate,True,0,10,no_witness,unused register 41
+fan-32-0/interleaved,bypass,True,0,0,no_witness,unused register 62
+fan-32-0/interleaved,outputs,True,0,0,no_witness,public layout differs
+fan-32-0/interleaved,commute,False,,,accepted,
+fan-32-0/interleaved,padding,True,0,1,no_witness,no compatible cuts
+fan-32-0/interleaved,batch,True,0,0,no_witness,public layout differs
+fan-32-1/original,shift,False,,,accepted,
+fan-32-1/original,drop,False,,,accepted,
+fan-32-1/original,duplicate,True,0,25,no_witness,unused register 4
+fan-32-1/original,bypass,True,0,0,no_witness,unused register 77
+fan-32-1/original,outputs,True,0,0,no_witness,public layout differs
+fan-32-1/original,commute,False,,,accepted,
+fan-32-1/original,padding,True,0,6,no_witness,no compatible cuts
+fan-32-1/original,batch,True,0,0,no_witness,public layout differs
+fan-32-1/interleaved,shift,False,,,accepted,
+fan-32-1/interleaved,drop,False,,,accepted,
+fan-32-1/interleaved,duplicate,True,0,25,no_witness,unused register 51
+fan-32-1/interleaved,bypass,True,0,0,no_witness,unused register 77
+fan-32-1/interleaved,outputs,True,0,0,no_witness,public layout differs
+fan-32-1/interleaved,commute,False,,,accepted,
+fan-32-1/interleaved,padding,True,0,6,no_witness,no compatible cuts
+fan-32-1/interleaved,batch,True,0,0,no_witness,public layout differs
+fan-32-2/original,shift,False,,,accepted,
+fan-32-2/original,drop,True,0,20,no_witness,public layout differs
+fan-32-2/original,duplicate,True,0,20,no_witness,unused register 3
+fan-32-2/original,bypass,True,0,0,no_witness,unused register 55
+fan-32-2/original,outputs,True,0,0,no_witness,public layout differs
+fan-32-2/original,commute,False,,,accepted,
+fan-32-2/original,padding,True,0,1,no_witness,no compatible cuts
+fan-32-2/original,batch,True,0,0,no_witness,public layout differs
+fan-32-2/interleaved,shift,True,0,3,no_witness,public layout differs
+fan-32-2/interleaved,drop,True,0,20,no_witness,public layout differs
+fan-32-2/interleaved,duplicate,True,0,20,no_witness,unused register 37
+fan-32-2/interleaved,bypass,True,0,0,no_witness,unused register 55
+fan-32-2/interleaved,outputs,True,0,0,no_witness,public layout differs
+fan-32-2/interleaved,commute,False,,,accepted,
+fan-32-2/interleaved,padding,True,0,1,no_witness,no compatible cuts
+fan-32-2/interleaved,batch,True,0,0,no_witness,public layout differs
+fan-32-3/original,shift,True,0,6,no_witness,public layout differs
+fan-32-3/original,drop,False,,,accepted,
+fan-32-3/original,duplicate,True,0,6,no_witness,unused register 3
+fan-32-3/original,bypass,True,0,0,no_witness,unused register 55
+fan-32-3/original,outputs,True,0,0,no_witness,public layout differs
+fan-32-3/original,commute,False,,,accepted,
+fan-32-3/original,padding,True,0,2,no_witness,no compatible cuts
+fan-32-3/original,batch,True,0,0,no_witness,public layout differs
+fan-32-3/interleaved,shift,True,0,4,no_witness,public layout differs
+fan-32-3/interleaved,drop,False,,,accepted,
+fan-32-3/interleaved,duplicate,True,0,6,no_witness,unused register 37
+fan-32-3/interleaved,bypass,True,0,0,no_witness,unused register 55
+fan-32-3/interleaved,outputs,True,0,0,no_witness,public layout differs
+fan-32-3/interleaved,commute,False,,,accepted,
+fan-32-3/interleaved,padding,True,0,2,no_witness,no compatible cuts
+fan-32-3/interleaved,batch,True,0,0,no_witness,public layout differs
+nested-16-0/original,shift,True,2,12,no_witness,public layout differs
+nested-16-0/original,drop,False,,,accepted,
+nested-16-0/original,duplicate,True,2,12,no_witness,unused register 3
+nested-16-0/original,bypass,True,0,5,no_witness,unused register 34
+nested-16-0/original,outputs,True,0,0,no_witness,public layout differs
+nested-16-0/original,commute,False,,,accepted,
+nested-16-0/original,padding,True,0,2,no_witness,no compatible cuts
+nested-16-0/original,batch,True,0,0,no_witness,public layout differs
+nested-16-0/interleaved,shift,True,2,13,no_witness,public layout differs
+nested-16-0/interleaved,drop,False,,,accepted,
+nested-16-0/interleaved,duplicate,True,2,12,no_witness,unused register 23
+nested-16-0/interleaved,bypass,True,0,5,no_witness,unused register 34
+nested-16-0/interleaved,outputs,True,0,0,no_witness,public layout differs
+nested-16-0/interleaved,commute,False,,,accepted,
+nested-16-0/interleaved,padding,True,0,2,no_witness,no compatible cuts
+nested-16-0/interleaved,batch,True,0,0,no_witness,public layout differs
+nested-16-1/original,shift,True,0,7,no_witness,public layout differs
+nested-16-1/original,drop,False,,,accepted,
+nested-16-1/original,duplicate,True,0,7,no_witness,unused register 3
+nested-16-1/original,bypass,True,0,0,no_witness,unused register 31
+nested-16-1/original,outputs,True,0,0,no_witness,public layout differs
+nested-16-1/original,commute,False,,,accepted,
+nested-16-1/original,padding,True,0,4,no_witness,no compatible cuts
+nested-16-1/original,batch,True,0,0,no_witness,public layout differs
+nested-16-1/interleaved,shift,True,0,10,no_witness,public layout differs
+nested-16-1/interleaved,drop,False,,,accepted,
+nested-16-1/interleaved,duplicate,True,0,7,no_witness,unused register 21
+nested-16-1/interleaved,bypass,True,0,0,no_witness,unused register 31
+nested-16-1/interleaved,outputs,True,0,0,no_witness,public layout differs
+nested-16-1/interleaved,commute,False,,,accepted,
+nested-16-1/interleaved,padding,True,0,4,no_witness,no compatible cuts
+nested-16-1/interleaved,batch,True,0,0,no_witness,public layout differs
+nested-16-2/original,shift,True,0,3,no_witness,public layout differs
+nested-16-2/original,drop,True,0,7,no_witness,public layout differs
+nested-16-2/original,duplicate,True,0,3,no_witness,unused register 3
+nested-16-2/original,bypass,True,0,1,no_witness,unused register 31
+nested-16-2/original,outputs,True,0,2,no_witness,public layout differs
+nested-16-2/original,commute,False,,,accepted,
+nested-16-2/original,padding,True,0,0,no_witness,no compatible cuts
+nested-16-2/original,batch,True,0,0,no_witness,public layout differs
+nested-16-2/interleaved,shift,False,,,accepted,
+nested-16-2/interleaved,drop,True,0,7,no_witness,public layout differs
+nested-16-2/interleaved,duplicate,True,0,3,no_witness,unused register 21
+nested-16-2/interleaved,bypass,True,0,1,no_witness,unused register 31
+nested-16-2/interleaved,outputs,True,0,2,no_witness,public layout differs
+nested-16-2/interleaved,commute,False,,,accepted,
+nested-16-2/interleaved,padding,True,0,0,no_witness,no compatible cuts
+nested-16-2/interleaved,batch,True,0,0,no_witness,public layout differs
+nested-16-3/original,shift,True,0,4,no_witness,public layout differs
+nested-16-3/original,drop,False,,,accepted,
+nested-16-3/original,duplicate,True,0,4,no_witness,unused register 3
+nested-16-3/original,bypass,True,0,0,no_witness,unused register 34
+nested-16-3/original,outputs,True,0,0,no_witness,public layout differs
+nested-16-3/original,commute,False,,,accepted,
+nested-16-3/original,padding,True,0,3,no_witness,no compatible cuts
+nested-16-3/original,batch,True,0,0,no_witness,public layout differs
+nested-16-3/interleaved,shift,True,0,1,no_witness,public layout differs
+nested-16-3/interleaved,drop,False,,,accepted,
+nested-16-3/interleaved,duplicate,True,0,4,no_witness,unused register 23
+nested-16-3/interleaved,bypass,True,0,0,no_witness,unused register 34
+nested-16-3/interleaved,outputs,True,0,0,no_witness,public layout differs
+nested-16-3/interleaved,commute,False,,,accepted,
+nested-16-3/interleaved,padding,True,0,3,no_witness,no compatible cuts
+nested-16-3/interleaved,batch,True,0,0,no_witness,public layout differs
+nested-32-0/original,shift,True,0,26,no_witness,public layout differs
+nested-32-0/original,drop,True,0,2,no_witness,public layout differs
+nested-32-0/original,duplicate,True,0,2,no_witness,unused register 3
+nested-32-0/original,bypass,True,0,0,no_witness,unused register 55
+nested-32-0/original,outputs,True,0,0,no_witness,public layout differs
+nested-32-0/original,commute,False,,,accepted,
+nested-32-0/original,padding,True,0,3,no_witness,no compatible cuts
+nested-32-0/original,batch,True,0,0,no_witness,public layout differs
+nested-32-0/interleaved,shift,True,0,8,no_witness,public layout differs
+nested-32-0/interleaved,drop,True,0,2,no_witness,public layout differs
+nested-32-0/interleaved,duplicate,True,0,2,no_witness,unused register 37
+nested-32-0/interleaved,bypass,True,0,0,no_witness,unused register 55
+nested-32-0/interleaved,outputs,True,0,0,no_witness,public layout differs
+nested-32-0/interleaved,commute,False,,,accepted,
+nested-32-0/interleaved,padding,True,0,3,no_witness,no compatible cuts
+nested-32-0/interleaved,batch,True,0,0,no_witness,public layout differs
+nested-32-1/original,shift,False,,,accepted,
+nested-32-1/original,drop,True,0,5,no_witness,public layout differs
+nested-32-1/original,duplicate,True,0,5,no_witness,unused register 3
+nested-32-1/original,bypass,True,0,1,no_witness,unused register 52
+nested-32-1/original,outputs,True,0,0,no_witness,public layout differs
+nested-32-1/original,commute,False,,,accepted,
+nested-32-1/original,padding,True,0,3,no_witness,no compatible cuts
+nested-32-1/original,batch,True,0,0,no_witness,public layout differs
+nested-32-1/interleaved,shift,False,,,accepted,
+nested-32-1/interleaved,drop,True,0,5,no_witness,public layout differs
+nested-32-1/interleaved,duplicate,True,0,5,no_witness,unused register 35
+nested-32-1/interleaved,bypass,True,0,1,no_witness,unused register 52
+nested-32-1/interleaved,outputs,True,0,0,no_witness,public layout differs
+nested-32-1/interleaved,commute,False,,,accepted,
+nested-32-1/interleaved,padding,True,0,3,no_witness,no compatible cuts
+nested-32-1/interleaved,batch,True,0,0,no_witness,public layout differs
+nested-32-2/original,shift,True,0,22,no_witness,public layout differs
+nested-32-2/original,drop,True,2,4,no_witness,public layout differs
+nested-32-2/original,duplicate,True,0,22,no_witness,unused register 4
+nested-32-2/original,bypass,True,0,1,no_witness,unused register 62
+nested-32-2/original,outputs,True,0,0,no_witness,public layout differs
+nested-32-2/original,commute,False,,,accepted,
+nested-32-2/original,padding,True,0,0,no_witness,no compatible cuts
+nested-32-2/original,batch,True,0,0,no_witness,public layout differs
+nested-32-2/interleaved,shift,False,,,accepted,
+nested-32-2/interleaved,drop,False,,,accepted,
+nested-32-2/interleaved,duplicate,True,0,22,no_witness,unused register 41
+nested-32-2/interleaved,bypass,True,0,1,no_witness,unused register 62
+nested-32-2/interleaved,outputs,True,0,0,no_witness,public layout differs
+nested-32-2/interleaved,commute,False,,,accepted,
+nested-32-2/interleaved,padding,True,0,0,no_witness,no compatible cuts
+nested-32-2/interleaved,batch,True,0,0,no_witness,public layout differs
+nested-32-3/original,shift,True,2,10,no_witness,public layout differs
+nested-32-3/original,drop,True,0,10,no_witness,public layout differs
+nested-32-3/original,duplicate,True,0,10,no_witness,unused register 3
+nested-32-3/original,bypass,True,0,0,no_witness,unused register 61
+nested-32-3/original,outputs,True,0,0,no_witness,public layout differs
+nested-32-3/original,commute,False,,,accepted,
+nested-32-3/original,padding,True,0,1,no_witness,no compatible cuts
+nested-32-3/original,batch,True,0,0,no_witness,public layout differs
+nested-32-3/interleaved,shift,True,0,27,no_witness,public layout differs
+nested-32-3/interleaved,drop,True,0,10,no_witness,public layout differs
+nested-32-3/interleaved,duplicate,True,0,10,no_witness,unused register 41
+nested-32-3/interleaved,bypass,True,0,0,no_witness,unused register 61
+nested-32-3/interleaved,outputs,True,0,0,no_witness,public layout differs
+nested-32-3/interleaved,commute,False,,,accepted,
+nested-32-3/interleaved,padding,True,0,1,no_witness,no compatible cuts
+nested-32-3/interleaved,batch,True,0,0,no_witness,public layout differs
+serial-16-0/original,shift,False,,,accepted,
+serial-16-0/original,drop,True,0,6,no_witness,public layout differs
+serial-16-0/original,duplicate,True,0,5,no_witness,unused register 3
+serial-16-0/original,bypass,True,0,0,no_witness,unused register 19
+serial-16-0/original,outputs,True,0,0,no_witness,no compatible cuts
+serial-16-0/original,commute,False,,,accepted,
+serial-16-0/original,padding,True,0,2,no_witness,no compatible cuts
+serial-16-0/original,batch,True,0,0,no_witness,public layout differs
+serial-16-0/interleaved,shift,True,0,1,no_witness,public layout differs
+serial-16-0/interleaved,drop,True,0,6,no_witness,public layout differs
+serial-16-0/interleaved,duplicate,True,0,5,no_witness,unused register 13
+serial-16-0/interleaved,bypass,True,0,0,no_witness,unused register 19
+serial-16-0/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+serial-16-0/interleaved,commute,False,,,accepted,
+serial-16-0/interleaved,padding,True,0,2,no_witness,no compatible cuts
+serial-16-0/interleaved,batch,True,0,0,no_witness,public layout differs
+serial-16-1/original,shift,True,1,4,no_witness,public layout differs
+serial-16-1/original,drop,True,1,4,no_witness,public layout differs
+serial-16-1/original,duplicate,True,1,4,no_witness,unused register 4
+serial-16-1/original,bypass,True,0,1,no_witness,unused register 23
+serial-16-1/original,outputs,True,0,1,no_witness,no compatible cuts
+serial-16-1/original,commute,False,,,accepted,
+serial-16-1/original,padding,True,0,0,no_witness,no compatible cuts
+serial-16-1/original,batch,True,0,0,no_witness,public layout differs
+serial-16-1/interleaved,shift,True,0,4,no_witness,public layout differs
+serial-16-1/interleaved,drop,True,0,6,no_witness,public layout differs
+serial-16-1/interleaved,duplicate,True,1,4,no_witness,unused register 15
+serial-16-1/interleaved,bypass,True,0,1,no_witness,unused register 23
+serial-16-1/interleaved,outputs,True,0,1,no_witness,no compatible cuts
+serial-16-1/interleaved,commute,False,,,accepted,
+serial-16-1/interleaved,padding,True,0,0,no_witness,no compatible cuts
+serial-16-1/interleaved,batch,True,0,0,no_witness,public layout differs
+serial-16-2/original,shift,True,0,1,no_witness,public layout differs
+serial-16-2/original,drop,True,0,6,no_witness,public layout differs
+serial-16-2/original,duplicate,True,0,1,no_witness,unused register 3
+serial-16-2/original,bypass,True,0,0,no_witness,unused register 25
+serial-16-2/original,outputs,True,0,0,no_witness,no compatible cuts
+serial-16-2/original,commute,False,,,accepted,
+serial-16-2/original,padding,True,0,11,no_witness,no compatible cuts
+serial-16-2/original,batch,True,0,0,no_witness,public layout differs
+serial-16-2/interleaved,shift,False,,,accepted,
+serial-16-2/interleaved,drop,True,0,6,no_witness,public layout differs
+serial-16-2/interleaved,duplicate,True,0,1,no_witness,unused register 17
+serial-16-2/interleaved,bypass,True,0,0,no_witness,unused register 25
+serial-16-2/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+serial-16-2/interleaved,commute,False,,,accepted,
+serial-16-2/interleaved,padding,True,0,11,no_witness,no compatible cuts
+serial-16-2/interleaved,batch,True,0,0,no_witness,public layout differs
+serial-16-3/original,shift,True,0,3,no_witness,public layout differs
+serial-16-3/original,drop,True,0,12,no_witness,public layout differs
+serial-16-3/original,duplicate,True,0,3,no_witness,unused register 3
+serial-16-3/original,bypass,True,0,0,no_witness,unused register 25
+serial-16-3/original,outputs,True,0,0,no_witness,no compatible cuts
+serial-16-3/original,commute,False,,,accepted,
+serial-16-3/original,padding,True,0,1,no_witness,no compatible cuts
+serial-16-3/original,batch,True,0,0,no_witness,public layout differs
+serial-16-3/interleaved,shift,True,1,12,no_witness,public layout differs
+serial-16-3/interleaved,drop,True,0,12,no_witness,public layout differs
+serial-16-3/interleaved,duplicate,True,0,3,no_witness,unused register 17
+serial-16-3/interleaved,bypass,True,0,0,no_witness,unused register 25
+serial-16-3/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+serial-16-3/interleaved,commute,False,,,accepted,
+serial-16-3/interleaved,padding,True,0,1,no_witness,no compatible cuts
+serial-16-3/interleaved,batch,True,0,0,no_witness,public layout differs
+serial-32-0/original,shift,True,0,8,no_witness,public layout differs
+serial-32-0/original,drop,True,0,7,no_witness,public layout differs
+serial-32-0/original,duplicate,True,0,7,no_witness,unused register 3
+serial-32-0/original,bypass,True,0,1,no_witness,unused register 58
+serial-32-0/original,outputs,True,0,0,no_witness,no compatible cuts
+serial-32-0/original,commute,False,,,accepted,
+serial-32-0/original,padding,True,0,0,no_witness,no compatible cuts
+serial-32-0/original,batch,True,0,0,no_witness,public layout differs
+serial-32-0/interleaved,shift,True,0,11,no_witness,public layout differs
+serial-32-0/interleaved,drop,True,0,7,no_witness,public layout differs
+serial-32-0/interleaved,duplicate,True,0,7,no_witness,unused register 39
+serial-32-0/interleaved,bypass,True,0,1,no_witness,unused register 58
+serial-32-0/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+serial-32-0/interleaved,commute,False,,,accepted,
+serial-32-0/interleaved,padding,True,0,0,no_witness,no compatible cuts
+serial-32-0/interleaved,batch,True,0,0,no_witness,public layout differs
+serial-32-1/original,shift,True,0,21,no_witness,public layout differs
+serial-32-1/original,drop,True,0,21,no_witness,public layout differs
+serial-32-1/original,duplicate,True,0,2,no_witness,unused register 4
+serial-32-1/original,bypass,True,0,0,no_witness,unused register 53
+serial-32-1/original,outputs,True,0,0,no_witness,no compatible cuts
+serial-32-1/original,commute,False,,,accepted,
+serial-32-1/original,padding,True,0,1,no_witness,no compatible cuts
+serial-32-1/original,batch,True,0,0,no_witness,public layout differs
+serial-32-1/interleaved,shift,True,0,9,no_witness,public layout differs
+serial-32-1/interleaved,drop,True,0,9,no_witness,public layout differs
+serial-32-1/interleaved,duplicate,True,0,2,no_witness,unused register 35
+serial-32-1/interleaved,bypass,True,0,0,no_witness,unused register 53
+serial-32-1/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+serial-32-1/interleaved,commute,False,,,accepted,
+serial-32-1/interleaved,padding,True,0,1,no_witness,no compatible cuts
+serial-32-1/interleaved,batch,True,0,0,no_witness,public layout differs
+serial-32-2/original,shift,True,1,20,no_witness,public layout differs
+serial-32-2/original,drop,True,1,20,no_witness,public layout differs
+serial-32-2/original,duplicate,True,1,20,no_witness,unused register 4
+serial-32-2/original,bypass,True,0,0,no_witness,unused register 62
+serial-32-2/original,outputs,True,0,0,no_witness,no compatible cuts
+serial-32-2/original,commute,False,,,accepted,
+serial-32-2/original,padding,True,0,5,no_witness,no compatible cuts
+serial-32-2/original,batch,True,0,0,no_witness,public layout differs
+serial-32-2/interleaved,shift,True,0,11,no_witness,public layout differs
+serial-32-2/interleaved,drop,True,0,11,no_witness,public layout differs
+serial-32-2/interleaved,duplicate,True,1,20,no_witness,unused register 41
+serial-32-2/interleaved,bypass,True,0,0,no_witness,unused register 62
+serial-32-2/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+serial-32-2/interleaved,commute,False,,,accepted,
+serial-32-2/interleaved,padding,True,0,5,no_witness,no compatible cuts
+serial-32-2/interleaved,batch,True,0,0,no_witness,public layout differs
+serial-32-3/original,shift,True,3,7,no_witness,public layout differs
+serial-32-3/original,drop,True,3,7,no_witness,public layout differs
+serial-32-3/original,duplicate,True,3,7,no_witness,unused register 4
+serial-32-3/original,bypass,True,0,0,no_witness,unused register 65
+serial-32-3/original,outputs,True,0,0,no_witness,no compatible cuts
+serial-32-3/original,commute,False,,,accepted,
+serial-32-3/original,padding,True,0,5,no_witness,no compatible cuts
+serial-32-3/original,batch,True,0,0,no_witness,public layout differs
+serial-32-3/interleaved,shift,False,,,accepted,
+serial-32-3/interleaved,drop,False,,,accepted,
+serial-32-3/interleaved,duplicate,True,3,7,no_witness,unused register 43
+serial-32-3/interleaved,bypass,True,0,0,no_witness,unused register 65
+serial-32-3/interleaved,outputs,True,0,0,no_witness,no compatible cuts
+serial-32-3/interleaved,commute,False,,,accepted,
+serial-32-3/interleaved,padding,True,0,5,no_witness,no compatible cuts
+serial-32-3/interleaved,batch,True,0,0,no_witness,public layout differs

@@ -1,0 +1,481 @@
+key,method,status,reason,merged,exact,demanded,any_slots,trials,work,reordered
+tree-16-0/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+tree-16-0/original,common,accepted,,0,True,True,0,1,23283,False
+tree-16-0/original,full_no_demand,accepted,,0,True,True,0,1,23283,False
+tree-16-0/original,full,accepted,,0,True,True,0,1,23283,False
+tree-16-0/original,given,accepted,,0,True,True,0,1,23269,False
+tree-16-0/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+tree-16-0/interleaved,common,accepted,,0,True,True,0,1,23283,True
+tree-16-0/interleaved,full_no_demand,accepted,,0,True,True,0,1,23283,True
+tree-16-0/interleaved,full,accepted,,0,True,True,0,1,23283,True
+tree-16-0/interleaved,given,accepted,,0,True,True,0,1,23269,True
+tree-16-1/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+tree-16-1/original,common,accepted,,0,True,True,0,1,20581,False
+tree-16-1/original,full_no_demand,accepted,,0,True,True,0,1,20581,False
+tree-16-1/original,full,accepted,,0,True,True,0,1,20581,False
+tree-16-1/original,given,accepted,,0,True,True,0,1,20567,False
+tree-16-1/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+tree-16-1/interleaved,common,accepted,,0,True,True,0,1,20581,True
+tree-16-1/interleaved,full_no_demand,accepted,,0,True,True,0,1,20581,True
+tree-16-1/interleaved,full,accepted,,0,True,True,0,1,20581,True
+tree-16-1/interleaved,given,accepted,,0,True,True,0,1,20567,True
+tree-16-2/original,legacy,unavailable,expected two ordered cuts,10,,,,,,
+tree-16-2/original,common,no_witness,edge bypasses guessed cut,10,,,,,,
+tree-16-2/original,full_no_demand,accepted,,10,True,True,0,1,21314,False
+tree-16-2/original,full,accepted,,10,True,True,0,1,21314,False
+tree-16-2/original,given,accepted,,10,True,True,0,1,21300,False
+tree-16-2/interleaved,legacy,unavailable,expected two ordered cuts,10,,,,,,
+tree-16-2/interleaved,common,no_witness,edge bypasses guessed cut,10,,,,,,
+tree-16-2/interleaved,full_no_demand,accepted,,10,True,True,0,1,21314,True
+tree-16-2/interleaved,full,accepted,,10,True,True,0,1,21314,True
+tree-16-2/interleaved,given,accepted,,10,True,True,0,1,21300,True
+tree-16-3/original,legacy,unavailable,expected two ordered cuts,14,,,,,,
+tree-16-3/original,common,no_witness,edge bypasses guessed cut,14,,,,,,
+tree-16-3/original,full_no_demand,accepted,,14,True,True,0,1,20441,False
+tree-16-3/original,full,accepted,,14,True,True,0,1,20441,False
+tree-16-3/original,given,accepted,,14,True,True,0,1,20427,False
+tree-16-3/interleaved,legacy,unavailable,expected two ordered cuts,14,,,,,,
+tree-16-3/interleaved,common,no_witness,edge bypasses guessed cut,14,,,,,,
+tree-16-3/interleaved,full_no_demand,accepted,,14,True,True,0,1,20441,True
+tree-16-3/interleaved,full,accepted,,14,True,True,0,1,20441,True
+tree-16-3/interleaved,given,accepted,,14,True,True,0,1,20427,True
+tree-32-0/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+tree-32-0/original,common,accepted,,0,True,True,0,1,80575,False
+tree-32-0/original,full_no_demand,accepted,,0,True,True,0,1,80575,False
+tree-32-0/original,full,accepted,,0,True,True,0,1,80575,False
+tree-32-0/original,given,accepted,,0,True,True,0,1,80561,False
+tree-32-0/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+tree-32-0/interleaved,common,accepted,,0,True,True,0,1,80575,True
+tree-32-0/interleaved,full_no_demand,accepted,,0,True,True,0,1,80575,True
+tree-32-0/interleaved,full,accepted,,0,True,True,0,1,80575,True
+tree-32-0/interleaved,given,accepted,,0,True,True,0,1,80561,True
+tree-32-1/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+tree-32-1/original,common,accepted,,0,True,True,0,1,72976,False
+tree-32-1/original,full_no_demand,accepted,,0,True,True,0,1,72976,False
+tree-32-1/original,full,accepted,,0,True,True,0,1,72976,False
+tree-32-1/original,given,accepted,,0,True,True,0,1,72962,False
+tree-32-1/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+tree-32-1/interleaved,common,accepted,,0,True,True,0,1,72976,True
+tree-32-1/interleaved,full_no_demand,accepted,,0,True,True,0,1,72976,True
+tree-32-1/interleaved,full,accepted,,0,True,True,0,1,72976,True
+tree-32-1/interleaved,given,accepted,,0,True,True,0,1,72962,True
+tree-32-2/original,legacy,unavailable,expected two ordered cuts,14,,,,,,
+tree-32-2/original,common,no_witness,edge bypasses guessed cut,14,,,,,,
+tree-32-2/original,full_no_demand,accepted,,14,True,True,0,1,63192,False
+tree-32-2/original,full,accepted,,14,True,True,0,1,63192,False
+tree-32-2/original,given,accepted,,14,True,True,0,1,63178,False
+tree-32-2/interleaved,legacy,unavailable,expected two ordered cuts,14,,,,,,
+tree-32-2/interleaved,common,no_witness,edge bypasses guessed cut,14,,,,,,
+tree-32-2/interleaved,full_no_demand,accepted,,14,True,True,0,1,63192,True
+tree-32-2/interleaved,full,accepted,,14,True,True,0,1,63192,True
+tree-32-2/interleaved,given,accepted,,14,True,True,0,1,63178,True
+tree-32-3/original,legacy,unavailable,expected two ordered cuts,38,,,,,,
+tree-32-3/original,common,no_witness,edge bypasses guessed cut,38,,,,,,
+tree-32-3/original,full_no_demand,accepted,,38,True,True,0,1,85216,False
+tree-32-3/original,full,accepted,,38,True,True,0,1,85216,False
+tree-32-3/original,given,accepted,,38,True,True,0,1,85202,False
+tree-32-3/interleaved,legacy,unavailable,expected two ordered cuts,38,,,,,,
+tree-32-3/interleaved,common,no_witness,edge bypasses guessed cut,38,,,,,,
+tree-32-3/interleaved,full_no_demand,accepted,,38,True,True,0,1,85216,True
+tree-32-3/interleaved,full,accepted,,38,True,True,0,1,85216,True
+tree-32-3/interleaved,given,accepted,,38,True,True,0,1,85202,True
+join-16-0/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+join-16-0/original,common,accepted,,0,True,True,0,1,16801,False
+join-16-0/original,full_no_demand,accepted,,0,True,True,0,1,16801,False
+join-16-0/original,full,accepted,,0,True,True,0,1,16801,False
+join-16-0/original,given,accepted,,0,True,True,0,1,16787,False
+join-16-0/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+join-16-0/interleaved,common,accepted,,0,True,True,0,1,16801,True
+join-16-0/interleaved,full_no_demand,accepted,,0,True,True,0,1,16801,True
+join-16-0/interleaved,full,accepted,,0,True,True,0,1,16801,True
+join-16-0/interleaved,given,accepted,,0,True,True,0,1,16787,True
+join-16-1/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+join-16-1/original,common,accepted,,0,True,True,0,1,17412,False
+join-16-1/original,full_no_demand,accepted,,0,True,True,0,1,17412,False
+join-16-1/original,full,accepted,,0,True,True,0,1,17412,False
+join-16-1/original,given,accepted,,0,True,True,0,1,17398,False
+join-16-1/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+join-16-1/interleaved,common,accepted,,0,True,True,0,1,17412,True
+join-16-1/interleaved,full_no_demand,accepted,,0,True,True,0,1,17412,True
+join-16-1/interleaved,full,accepted,,0,True,True,0,1,17412,True
+join-16-1/interleaved,given,accepted,,0,True,True,0,1,17398,True
+join-16-2/original,legacy,unavailable,expected two ordered cuts,20,,,,,,
+join-16-2/original,common,no_witness,edge bypasses guessed cut,20,,,,,,
+join-16-2/original,full_no_demand,accepted,,20,True,True,0,1,17622,False
+join-16-2/original,full,accepted,,20,True,True,0,1,17622,False
+join-16-2/original,given,accepted,,20,True,True,0,1,17608,False
+join-16-2/interleaved,legacy,unavailable,expected two ordered cuts,20,,,,,,
+join-16-2/interleaved,common,no_witness,edge bypasses guessed cut,20,,,,,,
+join-16-2/interleaved,full_no_demand,accepted,,20,True,True,0,1,17622,True
+join-16-2/interleaved,full,accepted,,20,True,True,0,1,17622,True
+join-16-2/interleaved,given,accepted,,20,True,True,0,1,17608,True
+join-16-3/original,legacy,unavailable,expected two ordered cuts,14,,,,,,
+join-16-3/original,common,no_witness,edge bypasses guessed cut,14,,,,,,
+join-16-3/original,full_no_demand,accepted,,14,True,True,0,1,17928,False
+join-16-3/original,full,accepted,,14,True,True,0,1,17928,False
+join-16-3/original,given,accepted,,14,True,True,0,1,17914,False
+join-16-3/interleaved,legacy,unavailable,expected two ordered cuts,14,,,,,,
+join-16-3/interleaved,common,no_witness,edge bypasses guessed cut,14,,,,,,
+join-16-3/interleaved,full_no_demand,accepted,,14,True,True,0,1,17928,True
+join-16-3/interleaved,full,accepted,,14,True,True,0,1,17928,True
+join-16-3/interleaved,given,accepted,,14,True,True,0,1,17914,True
+join-32-0/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+join-32-0/original,common,accepted,,0,True,True,0,1,70717,False
+join-32-0/original,full_no_demand,accepted,,0,True,True,0,1,70717,False
+join-32-0/original,full,accepted,,0,True,True,0,1,70717,False
+join-32-0/original,given,accepted,,0,True,True,0,1,70703,False
+join-32-0/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+join-32-0/interleaved,common,accepted,,0,True,True,0,1,70717,True
+join-32-0/interleaved,full_no_demand,accepted,,0,True,True,0,1,70717,True
+join-32-0/interleaved,full,accepted,,0,True,True,0,1,70717,True
+join-32-0/interleaved,given,accepted,,0,True,True,0,1,70703,True
+join-32-1/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+join-32-1/original,common,accepted,,0,True,True,0,1,84898,False
+join-32-1/original,full_no_demand,accepted,,0,True,True,0,1,84898,False
+join-32-1/original,full,accepted,,0,True,True,0,1,84898,False
+join-32-1/original,given,accepted,,0,True,True,0,1,84884,False
+join-32-1/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+join-32-1/interleaved,common,accepted,,0,True,True,0,1,84898,True
+join-32-1/interleaved,full_no_demand,accepted,,0,True,True,0,1,84898,True
+join-32-1/interleaved,full,accepted,,0,True,True,0,1,84898,True
+join-32-1/interleaved,given,accepted,,0,True,True,0,1,84884,True
+join-32-2/original,legacy,unavailable,expected two ordered cuts,28,,,,,,
+join-32-2/original,common,no_witness,edge bypasses guessed cut,28,,,,,,
+join-32-2/original,full_no_demand,accepted,,28,True,True,0,1,66629,False
+join-32-2/original,full,accepted,,28,True,True,0,1,66629,False
+join-32-2/original,given,accepted,,28,True,True,0,1,66615,False
+join-32-2/interleaved,legacy,unavailable,expected two ordered cuts,28,,,,,,
+join-32-2/interleaved,common,no_witness,edge bypasses guessed cut,28,,,,,,
+join-32-2/interleaved,full_no_demand,accepted,,28,True,True,0,1,66629,True
+join-32-2/interleaved,full,accepted,,28,True,True,0,1,66629,True
+join-32-2/interleaved,given,accepted,,28,True,True,0,1,66615,True
+join-32-3/original,legacy,unavailable,expected two ordered cuts,14,,,,,,
+join-32-3/original,common,no_witness,edge bypasses guessed cut,14,,,,,,
+join-32-3/original,full_no_demand,accepted,,14,True,True,0,1,53087,False
+join-32-3/original,full,accepted,,14,True,True,0,1,53087,False
+join-32-3/original,given,accepted,,14,True,True,0,1,53073,False
+join-32-3/interleaved,legacy,unavailable,expected two ordered cuts,14,,,,,,
+join-32-3/interleaved,common,no_witness,edge bypasses guessed cut,14,,,,,,
+join-32-3/interleaved,full_no_demand,accepted,,14,True,True,0,1,53087,True
+join-32-3/interleaved,full,accepted,,14,True,True,0,1,53087,True
+join-32-3/interleaved,given,accepted,,14,True,True,0,1,53073,True
+cascade-16-0/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+cascade-16-0/original,common,accepted,,0,True,True,0,1,20325,False
+cascade-16-0/original,full_no_demand,accepted,,0,True,True,0,1,20325,False
+cascade-16-0/original,full,accepted,,0,True,True,0,1,20325,False
+cascade-16-0/original,given,accepted,,0,True,True,0,1,20309,False
+cascade-16-0/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+cascade-16-0/interleaved,common,accepted,,0,True,True,0,1,20325,True
+cascade-16-0/interleaved,full_no_demand,accepted,,0,True,True,0,1,20325,True
+cascade-16-0/interleaved,full,accepted,,0,True,True,0,1,20325,True
+cascade-16-0/interleaved,given,accepted,,0,True,True,0,1,20309,True
+cascade-16-1/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+cascade-16-1/original,common,accepted,,0,True,True,0,1,20325,False
+cascade-16-1/original,full_no_demand,accepted,,0,True,True,0,1,20325,False
+cascade-16-1/original,full,accepted,,0,True,True,0,1,20325,False
+cascade-16-1/original,given,accepted,,0,True,True,0,1,20309,False
+cascade-16-1/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+cascade-16-1/interleaved,common,accepted,,0,True,True,0,1,20325,True
+cascade-16-1/interleaved,full_no_demand,accepted,,0,True,True,0,1,20325,True
+cascade-16-1/interleaved,full,accepted,,0,True,True,0,1,20325,True
+cascade-16-1/interleaved,given,accepted,,0,True,True,0,1,20309,True
+cascade-16-2/original,legacy,unavailable,expected two ordered cuts,18,,,,,,
+cascade-16-2/original,common,no_witness,edge bypasses guessed cut,18,,,,,,
+cascade-16-2/original,full_no_demand,accepted,,18,True,True,0,1,26015,False
+cascade-16-2/original,full,accepted,,18,True,True,0,1,26015,False
+cascade-16-2/original,given,accepted,,18,True,True,0,1,25999,False
+cascade-16-2/interleaved,legacy,unavailable,expected two ordered cuts,18,,,,,,
+cascade-16-2/interleaved,common,no_witness,edge bypasses guessed cut,18,,,,,,
+cascade-16-2/interleaved,full_no_demand,accepted,,18,True,True,0,1,26015,True
+cascade-16-2/interleaved,full,accepted,,18,True,True,0,1,26015,True
+cascade-16-2/interleaved,given,accepted,,18,True,True,0,1,25999,True
+cascade-16-3/original,legacy,unavailable,expected two ordered cuts,14,,,,,,
+cascade-16-3/original,common,no_witness,edge bypasses guessed cut,14,,,,,,
+cascade-16-3/original,full_no_demand,accepted,,14,True,True,0,1,19551,False
+cascade-16-3/original,full,accepted,,14,True,True,0,1,19551,False
+cascade-16-3/original,given,accepted,,14,True,True,0,1,19535,False
+cascade-16-3/interleaved,legacy,unavailable,expected two ordered cuts,14,,,,,,
+cascade-16-3/interleaved,common,no_witness,edge bypasses guessed cut,14,,,,,,
+cascade-16-3/interleaved,full_no_demand,accepted,,14,True,True,0,1,19551,True
+cascade-16-3/interleaved,full,accepted,,14,True,True,0,1,19551,True
+cascade-16-3/interleaved,given,accepted,,14,True,True,0,1,19535,True
+cascade-32-0/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+cascade-32-0/original,common,accepted,,0,True,True,0,1,91153,False
+cascade-32-0/original,full_no_demand,accepted,,0,True,True,0,1,91153,False
+cascade-32-0/original,full,accepted,,0,True,True,0,1,91153,False
+cascade-32-0/original,given,accepted,,0,True,True,0,1,91137,False
+cascade-32-0/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+cascade-32-0/interleaved,common,accepted,,0,True,True,0,1,91153,True
+cascade-32-0/interleaved,full_no_demand,accepted,,0,True,True,0,1,91153,True
+cascade-32-0/interleaved,full,accepted,,0,True,True,0,1,91153,True
+cascade-32-0/interleaved,given,accepted,,0,True,True,0,1,91137,True
+cascade-32-1/original,legacy,unavailable,expected two ordered cuts,0,,,,,,
+cascade-32-1/original,common,accepted,,0,True,True,0,1,66985,False
+cascade-32-1/original,full_no_demand,accepted,,0,True,True,0,1,66985,False
+cascade-32-1/original,full,accepted,,0,True,True,0,1,66985,False
+cascade-32-1/original,given,accepted,,0,True,True,0,1,66969,False
+cascade-32-1/interleaved,legacy,unavailable,expected two ordered cuts,0,,,,,,
+cascade-32-1/interleaved,common,accepted,,0,True,True,0,1,66985,True
+cascade-32-1/interleaved,full_no_demand,accepted,,0,True,True,0,1,66985,True
+cascade-32-1/interleaved,full,accepted,,0,True,True,0,1,66985,True
+cascade-32-1/interleaved,given,accepted,,0,True,True,0,1,66969,True
+cascade-32-2/original,legacy,unavailable,expected two ordered cuts,34,,,,,,
+cascade-32-2/original,common,no_witness,edge bypasses guessed cut,34,,,,,,
+cascade-32-2/original,full_no_demand,accepted,,34,True,True,0,1,86983,False
+cascade-32-2/original,full,accepted,,34,True,True,0,1,86983,False
+cascade-32-2/original,given,accepted,,34,True,True,0,1,86967,False
+cascade-32-2/interleaved,legacy,unavailable,expected two ordered cuts,34,,,,,,
+cascade-32-2/interleaved,common,no_witness,edge bypasses guessed cut,34,,,,,,
+cascade-32-2/interleaved,full_no_demand,accepted,,34,True,True,0,1,86983,True
+cascade-32-2/interleaved,full,accepted,,34,True,True,0,1,86983,True
+cascade-32-2/interleaved,given,accepted,,34,True,True,0,1,86967,True
+cascade-32-3/original,legacy,unavailable,expected two ordered cuts,20,,,,,,
+cascade-32-3/original,common,no_witness,edge bypasses guessed cut,20,,,,,,
+cascade-32-3/original,full_no_demand,accepted,,20,True,True,0,1,62769,False
+cascade-32-3/original,full,accepted,,20,True,True,0,1,62769,False
+cascade-32-3/original,given,accepted,,20,True,True,0,1,62753,False
+cascade-32-3/interleaved,legacy,unavailable,expected two ordered cuts,20,,,,,,
+cascade-32-3/interleaved,common,no_witness,edge bypasses guessed cut,20,,,,,,
+cascade-32-3/interleaved,full_no_demand,accepted,,20,True,True,0,1,62769,True
+cascade-32-3/interleaved,full,accepted,,20,True,True,0,1,62769,True
+cascade-32-3/interleaved,given,accepted,,20,True,True,0,1,62753,True
+fan-16-0/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+fan-16-0/original,common,accepted,,0,True,True,4,1,11964,False
+fan-16-0/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+fan-16-0/original,full,accepted,,0,True,True,4,1,11964,False
+fan-16-0/original,given,accepted,,0,True,True,4,1,11954,False
+fan-16-0/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+fan-16-0/interleaved,common,accepted,,0,True,True,4,1,11964,True
+fan-16-0/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+fan-16-0/interleaved,full,accepted,,0,True,True,4,1,11964,True
+fan-16-0/interleaved,given,accepted,,0,True,True,4,1,11954,True
+fan-16-1/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+fan-16-1/original,common,accepted,,0,True,True,4,1,12365,False
+fan-16-1/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+fan-16-1/original,full,accepted,,0,True,True,4,1,12365,False
+fan-16-1/original,given,accepted,,0,True,True,4,1,12355,False
+fan-16-1/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+fan-16-1/interleaved,common,accepted,,0,True,True,4,1,12365,True
+fan-16-1/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+fan-16-1/interleaved,full,accepted,,0,True,True,4,1,12365,True
+fan-16-1/interleaved,given,accepted,,0,True,True,4,1,12355,True
+fan-16-2/original,legacy,unavailable,expected one packed permutation,21,,,,,,
+fan-16-2/original,common,no_witness,edge bypasses guessed cut,21,,,,,,
+fan-16-2/original,full_no_demand,no_witness,node 1 lacks a demanded origin,21,,,,,,
+fan-16-2/original,full,accepted,,21,True,True,4,1,11109,False
+fan-16-2/original,given,accepted,,21,True,True,4,1,11099,False
+fan-16-2/interleaved,legacy,unavailable,expected one packed permutation,21,,,,,,
+fan-16-2/interleaved,common,no_witness,edge bypasses guessed cut,21,,,,,,
+fan-16-2/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,21,,,,,,
+fan-16-2/interleaved,full,accepted,,21,True,True,4,1,11109,True
+fan-16-2/interleaved,given,accepted,,21,True,True,4,1,11099,True
+fan-16-3/original,legacy,unavailable,expected one packed permutation,16,,,,,,
+fan-16-3/original,common,no_witness,edge bypasses guessed cut,16,,,,,,
+fan-16-3/original,full_no_demand,no_witness,node 1 lacks a demanded origin,16,,,,,,
+fan-16-3/original,full,accepted,,16,True,True,4,1,10833,False
+fan-16-3/original,given,accepted,,16,True,True,4,1,10823,False
+fan-16-3/interleaved,legacy,unavailable,expected one packed permutation,16,,,,,,
+fan-16-3/interleaved,common,no_witness,edge bypasses guessed cut,16,,,,,,
+fan-16-3/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,16,,,,,,
+fan-16-3/interleaved,full,accepted,,16,True,True,4,1,10833,True
+fan-16-3/interleaved,given,accepted,,16,True,True,4,1,10823,True
+fan-32-0/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+fan-32-0/original,common,accepted,,0,True,True,9,1,41094,False
+fan-32-0/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+fan-32-0/original,full,accepted,,0,True,True,9,1,41094,False
+fan-32-0/original,given,accepted,,0,True,True,9,1,41084,False
+fan-32-0/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+fan-32-0/interleaved,common,accepted,,0,True,True,9,1,41094,True
+fan-32-0/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+fan-32-0/interleaved,full,accepted,,0,True,True,9,1,41094,True
+fan-32-0/interleaved,given,accepted,,0,True,True,9,1,41084,True
+fan-32-1/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+fan-32-1/original,common,accepted,,0,True,True,8,1,50818,False
+fan-32-1/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+fan-32-1/original,full,accepted,,0,True,True,8,1,50818,False
+fan-32-1/original,given,accepted,,0,True,True,8,1,50808,False
+fan-32-1/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+fan-32-1/interleaved,common,accepted,,0,True,True,8,1,50818,True
+fan-32-1/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+fan-32-1/interleaved,full,accepted,,0,True,True,8,1,50818,True
+fan-32-1/interleaved,given,accepted,,0,True,True,8,1,50808,True
+fan-32-2/original,legacy,unavailable,expected one packed permutation,39,,,,,,
+fan-32-2/original,common,no_witness,edge bypasses guessed cut,39,,,,,,
+fan-32-2/original,full_no_demand,no_witness,node 1 lacks a demanded origin,39,,,,,,
+fan-32-2/original,full,accepted,,39,True,True,8,1,41394,False
+fan-32-2/original,given,accepted,,39,True,True,8,1,41384,False
+fan-32-2/interleaved,legacy,unavailable,expected one packed permutation,39,,,,,,
+fan-32-2/interleaved,common,no_witness,edge bypasses guessed cut,39,,,,,,
+fan-32-2/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,39,,,,,,
+fan-32-2/interleaved,full,accepted,,39,True,True,8,1,41394,True
+fan-32-2/interleaved,given,accepted,,39,True,True,8,1,41384,True
+fan-32-3/original,legacy,unavailable,expected one packed permutation,38,,,,,,
+fan-32-3/original,common,no_witness,edge bypasses guessed cut,38,,,,,,
+fan-32-3/original,full_no_demand,no_witness,node 1 lacks a demanded origin,38,,,,,,
+fan-32-3/original,full,accepted,,38,True,True,8,1,40218,False
+fan-32-3/original,given,accepted,,38,True,True,8,1,40208,False
+fan-32-3/interleaved,legacy,unavailable,expected one packed permutation,38,,,,,,
+fan-32-3/interleaved,common,no_witness,edge bypasses guessed cut,38,,,,,,
+fan-32-3/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,38,,,,,,
+fan-32-3/interleaved,full,accepted,,38,True,True,8,1,40218,True
+fan-32-3/interleaved,given,accepted,,38,True,True,8,1,40208,True
+nested-16-0/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+nested-16-0/original,common,accepted,,0,True,True,16,1,23381,False
+nested-16-0/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+nested-16-0/original,full,accepted,,0,True,True,16,1,23381,False
+nested-16-0/original,given,accepted,,0,True,True,16,1,23365,False
+nested-16-0/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+nested-16-0/interleaved,common,accepted,,0,True,True,16,1,23381,True
+nested-16-0/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+nested-16-0/interleaved,full,accepted,,0,True,True,16,1,23381,True
+nested-16-0/interleaved,given,accepted,,0,True,True,16,1,23365,True
+nested-16-1/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+nested-16-1/original,common,accepted,,0,True,True,15,1,20481,False
+nested-16-1/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+nested-16-1/original,full,accepted,,0,True,True,15,1,20481,False
+nested-16-1/original,given,accepted,,0,True,True,15,1,20465,False
+nested-16-1/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+nested-16-1/interleaved,common,accepted,,0,True,True,15,1,20481,True
+nested-16-1/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+nested-16-1/interleaved,full,accepted,,0,True,True,15,1,20481,True
+nested-16-1/interleaved,given,accepted,,0,True,True,15,1,20465,True
+nested-16-2/original,legacy,unavailable,expected one packed permutation,30,,,,,,
+nested-16-2/original,common,no_witness,edge bypasses guessed cut,30,,,,,,
+nested-16-2/original,full_no_demand,no_witness,node 1 lacks a demanded origin,30,,,,,,
+nested-16-2/original,full,accepted,,30,True,True,15,1,22166,False
+nested-16-2/original,given,accepted,,30,True,True,15,1,22150,False
+nested-16-2/interleaved,legacy,unavailable,expected one packed permutation,30,,,,,,
+nested-16-2/interleaved,common,no_witness,edge bypasses guessed cut,30,,,,,,
+nested-16-2/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,30,,,,,,
+nested-16-2/interleaved,full,accepted,,30,True,True,15,1,22166,True
+nested-16-2/interleaved,given,accepted,,30,True,True,15,1,22150,True
+nested-16-3/original,legacy,unavailable,expected one packed permutation,23,,,,,,
+nested-16-3/original,common,no_witness,edge bypasses guessed cut,23,,,,,,
+nested-16-3/original,full_no_demand,no_witness,node 1 lacks a demanded origin,23,,,,,,
+nested-16-3/original,full,accepted,,23,True,True,14,1,20401,False
+nested-16-3/original,given,accepted,,23,True,True,14,1,20385,False
+nested-16-3/interleaved,legacy,unavailable,expected one packed permutation,23,,,,,,
+nested-16-3/interleaved,common,no_witness,edge bypasses guessed cut,23,,,,,,
+nested-16-3/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,23,,,,,,
+nested-16-3/interleaved,full,accepted,,23,True,True,14,1,20401,True
+nested-16-3/interleaved,given,accepted,,23,True,True,14,1,20385,True
+nested-32-0/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+nested-32-0/original,common,accepted,,0,True,True,27,1,77200,False
+nested-32-0/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+nested-32-0/original,full,accepted,,0,True,True,27,1,77200,False
+nested-32-0/original,given,accepted,,0,True,True,27,1,77184,False
+nested-32-0/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+nested-32-0/interleaved,common,accepted,,0,True,True,27,1,77200,True
+nested-32-0/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+nested-32-0/interleaved,full,accepted,,0,True,True,27,1,77200,True
+nested-32-0/interleaved,given,accepted,,0,True,True,27,1,77184,True
+nested-32-1/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+nested-32-1/original,common,accepted,,0,True,True,34,1,77076,False
+nested-32-1/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+nested-32-1/original,full,accepted,,0,True,True,34,1,77076,False
+nested-32-1/original,given,accepted,,0,True,True,34,1,77060,False
+nested-32-1/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+nested-32-1/interleaved,common,accepted,,0,True,True,34,1,77076,True
+nested-32-1/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+nested-32-1/interleaved,full,accepted,,0,True,True,34,1,77076,True
+nested-32-1/interleaved,given,accepted,,0,True,True,34,1,77060,True
+nested-32-2/original,legacy,unavailable,expected one packed permutation,44,,,,,,
+nested-32-2/original,common,no_witness,edge bypasses guessed cut,44,,,,,,
+nested-32-2/original,full_no_demand,no_witness,node 1 lacks a demanded origin,44,,,,,,
+nested-32-2/original,full,accepted,,44,True,True,32,1,76171,False
+nested-32-2/original,given,accepted,,44,True,True,32,1,76155,False
+nested-32-2/interleaved,legacy,unavailable,expected one packed permutation,44,,,,,,
+nested-32-2/interleaved,common,no_witness,edge bypasses guessed cut,44,,,,,,
+nested-32-2/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,44,,,,,,
+nested-32-2/interleaved,full,accepted,,44,True,True,32,1,76171,True
+nested-32-2/interleaved,given,accepted,,44,True,True,32,1,76155,True
+nested-32-3/original,legacy,unavailable,expected one packed permutation,48,,,,,,
+nested-32-3/original,common,no_witness,edge bypasses guessed cut,48,,,,,,
+nested-32-3/original,full_no_demand,no_witness,node 1 lacks a demanded origin,48,,,,,,
+nested-32-3/original,full,accepted,,48,True,True,28,1,77365,False
+nested-32-3/original,given,accepted,,48,True,True,28,1,77349,False
+nested-32-3/interleaved,legacy,unavailable,expected one packed permutation,48,,,,,,
+nested-32-3/interleaved,common,no_witness,edge bypasses guessed cut,48,,,,,,
+nested-32-3/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,48,,,,,,
+nested-32-3/interleaved,full,accepted,,48,True,True,28,1,77365,True
+nested-32-3/interleaved,given,accepted,,48,True,True,28,1,77349,True
+serial-16-0/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+serial-16-0/original,common,no_witness,edge bypasses guessed cut,0,,,,,,
+serial-16-0/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+serial-16-0/original,full,accepted,,0,True,True,12,1,13827,False
+serial-16-0/original,given,accepted,,0,True,True,12,1,13815,False
+serial-16-0/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+serial-16-0/interleaved,common,no_witness,edge bypasses guessed cut,0,,,,,,
+serial-16-0/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+serial-16-0/interleaved,full,accepted,,0,True,True,12,1,13827,True
+serial-16-0/interleaved,given,accepted,,0,True,True,12,1,13815,True
+serial-16-1/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+serial-16-1/original,common,no_witness,edge bypasses guessed cut,0,,,,,,
+serial-16-1/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+serial-16-1/original,full,accepted,,0,True,True,11,1,15637,False
+serial-16-1/original,given,accepted,,0,True,True,11,1,15625,False
+serial-16-1/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+serial-16-1/interleaved,common,no_witness,edge bypasses guessed cut,0,,,,,,
+serial-16-1/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+serial-16-1/interleaved,full,accepted,,0,True,True,11,1,15637,True
+serial-16-1/interleaved,given,accepted,,0,True,True,11,1,15625,True
+serial-16-2/original,legacy,unavailable,expected one packed permutation,22,,,,,,
+serial-16-2/original,common,no_witness,edge bypasses guessed cut,22,,,,,,
+serial-16-2/original,full_no_demand,no_witness,node 1 lacks a demanded origin,22,,,,,,
+serial-16-2/original,full,accepted,,22,True,True,12,1,14020,False
+serial-16-2/original,given,accepted,,22,True,True,12,1,14008,False
+serial-16-2/interleaved,legacy,unavailable,expected one packed permutation,22,,,,,,
+serial-16-2/interleaved,common,no_witness,edge bypasses guessed cut,22,,,,,,
+serial-16-2/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,22,,,,,,
+serial-16-2/interleaved,full,accepted,,22,True,True,12,1,14020,True
+serial-16-2/interleaved,given,accepted,,22,True,True,12,1,14008,True
+serial-16-3/original,legacy,unavailable,expected one packed permutation,18,,,,,,
+serial-16-3/original,common,no_witness,edge bypasses guessed cut,18,,,,,,
+serial-16-3/original,full_no_demand,no_witness,node 1 lacks a demanded origin,18,,,,,,
+serial-16-3/original,full,accepted,,18,True,True,12,1,12228,False
+serial-16-3/original,given,accepted,,18,True,True,12,1,12216,False
+serial-16-3/interleaved,legacy,unavailable,expected one packed permutation,18,,,,,,
+serial-16-3/interleaved,common,no_witness,edge bypasses guessed cut,18,,,,,,
+serial-16-3/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,18,,,,,,
+serial-16-3/interleaved,full,accepted,,18,True,True,12,1,12228,True
+serial-16-3/interleaved,given,accepted,,18,True,True,12,1,12216,True
+serial-32-0/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+serial-32-0/original,common,no_witness,edge bypasses guessed cut,0,,,,,,
+serial-32-0/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+serial-32-0/original,full,accepted,,0,True,True,22,1,59880,False
+serial-32-0/original,given,accepted,,0,True,True,22,1,59868,False
+serial-32-0/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+serial-32-0/interleaved,common,no_witness,edge bypasses guessed cut,0,,,,,,
+serial-32-0/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+serial-32-0/interleaved,full,accepted,,0,True,True,22,1,59880,True
+serial-32-0/interleaved,given,accepted,,0,True,True,22,1,59868,True
+serial-32-1/original,legacy,unavailable,expected one packed permutation,0,,,,,,
+serial-32-1/original,common,no_witness,edge bypasses guessed cut,0,,,,,,
+serial-32-1/original,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+serial-32-1/original,full,accepted,,0,True,True,23,1,58004,False
+serial-32-1/original,given,accepted,,0,True,True,23,1,57992,False
+serial-32-1/interleaved,legacy,unavailable,expected one packed permutation,0,,,,,,
+serial-32-1/interleaved,common,no_witness,edge bypasses guessed cut,0,,,,,,
+serial-32-1/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,0,,,,,,
+serial-32-1/interleaved,full,accepted,,0,True,True,23,1,58004,True
+serial-32-1/interleaved,given,accepted,,0,True,True,23,1,57992,True
+serial-32-2/original,legacy,unavailable,expected one packed permutation,40,,,,,,
+serial-32-2/original,common,no_witness,edge bypasses guessed cut,40,,,,,,
+serial-32-2/original,full_no_demand,no_witness,node 1 lacks a demanded origin,40,,,,,,
+serial-32-2/original,full,accepted,,40,True,True,23,1,51404,False
+serial-32-2/original,given,accepted,,40,True,True,23,1,51392,False
+serial-32-2/interleaved,legacy,unavailable,expected one packed permutation,40,,,,,,
+serial-32-2/interleaved,common,no_witness,edge bypasses guessed cut,40,,,,,,
+serial-32-2/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,40,,,,,,
+serial-32-2/interleaved,full,accepted,,40,True,True,23,1,51404,True
+serial-32-2/interleaved,given,accepted,,40,True,True,23,1,51392,True
+serial-32-3/original,legacy,unavailable,expected one packed permutation,38,,,,,,
+serial-32-3/original,common,no_witness,edge bypasses guessed cut,38,,,,,,
+serial-32-3/original,full_no_demand,no_witness,node 1 lacks a demanded origin,38,,,,,,
+serial-32-3/original,full,accepted,,38,True,True,20,1,52106,False
+serial-32-3/original,given,accepted,,38,True,True,20,1,52094,False
+serial-32-3/interleaved,legacy,unavailable,expected one packed permutation,38,,,,,,
+serial-32-3/interleaved,common,no_witness,edge bypasses guessed cut,38,,,,,,
+serial-32-3/interleaved,full_no_demand,no_witness,node 1 lacks a demanded origin,38,,,,,,
+serial-32-3/interleaved,full,accepted,,38,True,True,20,1,52106,True
+serial-32-3/interleaved,given,accepted,,38,True,True,20,1,52094,True
