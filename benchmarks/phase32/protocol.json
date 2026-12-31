@@ -1,0 +1,22 @@
+{
+  "base": "d8f2f3271f4695a481578253697bebd17ad043ba",
+  "revision": "e5823caf010690de425d0729f2f9b4bc4ac4af23",
+  "axes": [
+    0,
+    1,
+    2
+  ],
+  "shape": [
+    2,
+    2,
+    2
+  ],
+  "cases": 310,
+  "basis": 8,
+  "seed": 32061,
+  "tolerance": 0.000001,
+  "depth": 2,
+  "rounds": 9,
+  "cache": 32,
+  "work": 1000000
+}

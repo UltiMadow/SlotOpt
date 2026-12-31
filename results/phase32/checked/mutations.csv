@@ -1,0 +1,1861 @@
+name,kind,changed,status,detail
+fork-00-0,shift,True,REJECT,shared cut lacks unique origins
+fork-00-0,mask,True,REJECT,shared cut lacks unique origins
+fork-00-0,bypass,True,REJECT,no proper shared cut
+fork-00-0,outputs,True,REJECT,expected two ordered cuts
+fork-00-0,commute,False,ACCEPT,
+fork-00-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+shift-00-0,shift,True,REJECT,REJECT: node 2: slot 0: misaligned route
+shift-00-0,mask,True,REJECT,shared cut lacks unique origins
+shift-00-0,bypass,True,REJECT,no proper shared cut
+shift-00-0,outputs,True,REJECT,expected two ordered cuts
+shift-00-0,commute,False,ACCEPT,
+shift-00-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-00-1,shift,True,REJECT,shared cut lacks unique origins
+fork-00-1,mask,True,REJECT,shared cut lacks unique origins
+fork-00-1,bypass,True,REJECT,no proper shared cut
+fork-00-1,outputs,True,REJECT,expected two ordered cuts
+fork-00-1,commute,False,ACCEPT,
+fork-00-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+shift-00-1,shift,True,REJECT,REJECT: node 2: slot 0: misaligned route
+shift-00-1,mask,True,REJECT,shared cut lacks unique origins
+shift-00-1,bypass,True,REJECT,no proper shared cut
+shift-00-1,outputs,True,REJECT,expected two ordered cuts
+shift-00-1,commute,False,ACCEPT,
+shift-00-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-00-2,shift,True,REJECT,shared cut lacks unique origins
+fork-00-2,mask,True,REJECT,shared cut lacks unique origins
+fork-00-2,bypass,True,REJECT,no proper shared cut
+fork-00-2,outputs,True,REJECT,expected two ordered cuts
+fork-00-2,commute,False,ACCEPT,
+fork-00-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+shift-00-2,shift,True,REJECT,REJECT: node 2: slot 0: misaligned route
+shift-00-2,mask,True,REJECT,shared cut lacks unique origins
+shift-00-2,bypass,True,REJECT,no proper shared cut
+shift-00-2,outputs,True,REJECT,expected two ordered cuts
+shift-00-2,commute,False,ACCEPT,
+shift-00-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-00-3,shift,True,REJECT,shared cut lacks unique origins
+fork-00-3,mask,True,REJECT,shared cut lacks unique origins
+fork-00-3,bypass,True,REJECT,no proper shared cut
+fork-00-3,outputs,True,REJECT,expected two ordered cuts
+fork-00-3,commute,False,ACCEPT,
+fork-00-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+shift-00-3,shift,True,REJECT,REJECT: node 2: slot 0: misaligned route
+shift-00-3,mask,True,REJECT,shared cut lacks unique origins
+shift-00-3,bypass,True,REJECT,no proper shared cut
+shift-00-3,outputs,True,REJECT,expected two ordered cuts
+shift-00-3,commute,False,ACCEPT,
+shift-00-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-00-4,shift,True,REJECT,shared cut lacks unique origins
+fork-00-4,mask,True,REJECT,shared cut lacks unique origins
+fork-00-4,bypass,True,REJECT,no proper shared cut
+fork-00-4,outputs,True,REJECT,expected two ordered cuts
+fork-00-4,commute,False,ACCEPT,
+fork-00-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+shift-00-4,shift,True,REJECT,REJECT: node 2: slot 0: misaligned route
+shift-00-4,mask,True,REJECT,shared cut lacks unique origins
+shift-00-4,bypass,True,REJECT,no proper shared cut
+shift-00-4,outputs,True,REJECT,expected two ordered cuts
+shift-00-4,commute,False,ACCEPT,
+shift-00-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-00-5,shift,True,REJECT,shared cut lacks unique origins
+fork-00-5,mask,True,REJECT,shared cut lacks unique origins
+fork-00-5,bypass,True,REJECT,no proper shared cut
+fork-00-5,outputs,True,REJECT,expected two ordered cuts
+fork-00-5,commute,False,ACCEPT,
+fork-00-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+shift-00-5,shift,True,REJECT,REJECT: node 2: slot 0: misaligned route
+shift-00-5,mask,True,REJECT,shared cut lacks unique origins
+shift-00-5,bypass,True,REJECT,no proper shared cut
+shift-00-5,outputs,True,REJECT,expected two ordered cuts
+shift-00-5,commute,False,ACCEPT,
+shift-00-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-00-6,shift,True,REJECT,shared cut lacks unique origins
+fork-00-6,mask,True,REJECT,shared cut lacks unique origins
+fork-00-6,bypass,True,REJECT,no proper shared cut
+fork-00-6,outputs,True,REJECT,expected two ordered cuts
+fork-00-6,commute,False,ACCEPT,
+fork-00-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+shift-00-6,shift,True,REJECT,REJECT: node 2: slot 0: misaligned route
+shift-00-6,mask,True,REJECT,shared cut lacks unique origins
+shift-00-6,bypass,True,REJECT,no proper shared cut
+shift-00-6,outputs,True,REJECT,expected two ordered cuts
+shift-00-6,commute,False,ACCEPT,
+shift-00-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-00-7,shift,True,REJECT,shared cut lacks unique origins
+fork-00-7,mask,True,REJECT,shared cut lacks unique origins
+fork-00-7,bypass,True,REJECT,no proper shared cut
+fork-00-7,outputs,True,REJECT,expected two ordered cuts
+fork-00-7,commute,False,ACCEPT,
+fork-00-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+shift-00-7,shift,True,REJECT,REJECT: node 2: slot 0: misaligned route
+shift-00-7,mask,True,REJECT,shared cut lacks unique origins
+shift-00-7,bypass,True,REJECT,no proper shared cut
+shift-00-7,outputs,True,REJECT,expected two ordered cuts
+shift-00-7,commute,False,ACCEPT,
+shift-00-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-00-8,shift,True,REJECT,shared cut lacks unique origins
+fork-00-8,mask,True,REJECT,shared cut lacks unique origins
+fork-00-8,bypass,True,REJECT,no proper shared cut
+fork-00-8,outputs,True,REJECT,expected two ordered cuts
+fork-00-8,commute,False,ACCEPT,
+fork-00-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+shift-00-8,shift,True,REJECT,REJECT: node 2: slot 0: misaligned route
+shift-00-8,mask,True,REJECT,shared cut lacks unique origins
+shift-00-8,bypass,True,REJECT,no proper shared cut
+shift-00-8,outputs,True,REJECT,expected two ordered cuts
+shift-00-8,commute,False,ACCEPT,
+shift-00-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-00-9,shift,True,REJECT,shared cut lacks unique origins
+fork-00-9,mask,True,REJECT,shared cut lacks unique origins
+fork-00-9,bypass,True,REJECT,no proper shared cut
+fork-00-9,outputs,True,REJECT,expected two ordered cuts
+fork-00-9,commute,False,ACCEPT,
+fork-00-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+shift-00-9,shift,True,REJECT,REJECT: node 2: slot 0: misaligned route
+shift-00-9,mask,True,REJECT,shared cut lacks unique origins
+shift-00-9,bypass,True,REJECT,no proper shared cut
+shift-00-9,outputs,True,REJECT,expected two ordered cuts
+shift-00-9,commute,False,ACCEPT,
+shift-00-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-01-0,shift,True,REJECT,shared cut lacks unique origins
+fork-01-0,mask,True,REJECT,shared cut lacks unique origins
+fork-01-0,bypass,True,REJECT,no proper shared cut
+fork-01-0,outputs,True,REJECT,expected two ordered cuts
+fork-01-0,commute,False,ACCEPT,
+fork-01-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-01-1,shift,True,REJECT,shared cut lacks unique origins
+fork-01-1,mask,True,REJECT,shared cut lacks unique origins
+fork-01-1,bypass,True,REJECT,no proper shared cut
+fork-01-1,outputs,True,REJECT,expected two ordered cuts
+fork-01-1,commute,False,ACCEPT,
+fork-01-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-01-2,shift,True,REJECT,shared cut lacks unique origins
+fork-01-2,mask,True,REJECT,shared cut lacks unique origins
+fork-01-2,bypass,True,REJECT,no proper shared cut
+fork-01-2,outputs,True,REJECT,expected two ordered cuts
+fork-01-2,commute,False,ACCEPT,
+fork-01-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-01-3,shift,True,REJECT,shared cut lacks unique origins
+fork-01-3,mask,True,REJECT,shared cut lacks unique origins
+fork-01-3,bypass,True,REJECT,no proper shared cut
+fork-01-3,outputs,True,REJECT,expected two ordered cuts
+fork-01-3,commute,False,ACCEPT,
+fork-01-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-01-4,shift,True,REJECT,shared cut lacks unique origins
+fork-01-4,mask,True,REJECT,shared cut lacks unique origins
+fork-01-4,bypass,True,REJECT,no proper shared cut
+fork-01-4,outputs,True,REJECT,expected two ordered cuts
+fork-01-4,commute,False,ACCEPT,
+fork-01-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-01-5,shift,True,REJECT,shared cut lacks unique origins
+fork-01-5,mask,True,REJECT,shared cut lacks unique origins
+fork-01-5,bypass,True,REJECT,no proper shared cut
+fork-01-5,outputs,True,REJECT,expected two ordered cuts
+fork-01-5,commute,False,ACCEPT,
+fork-01-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-01-6,shift,True,REJECT,shared cut lacks unique origins
+fork-01-6,mask,True,REJECT,shared cut lacks unique origins
+fork-01-6,bypass,True,REJECT,no proper shared cut
+fork-01-6,outputs,True,REJECT,expected two ordered cuts
+fork-01-6,commute,False,ACCEPT,
+fork-01-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-01-7,shift,True,REJECT,shared cut lacks unique origins
+fork-01-7,mask,True,REJECT,shared cut lacks unique origins
+fork-01-7,bypass,True,REJECT,no proper shared cut
+fork-01-7,outputs,True,REJECT,expected two ordered cuts
+fork-01-7,commute,False,ACCEPT,
+fork-01-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-01-8,shift,True,REJECT,shared cut lacks unique origins
+fork-01-8,mask,True,REJECT,shared cut lacks unique origins
+fork-01-8,bypass,True,REJECT,no proper shared cut
+fork-01-8,outputs,True,REJECT,expected two ordered cuts
+fork-01-8,commute,False,ACCEPT,
+fork-01-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-01-9,shift,True,REJECT,shared cut lacks unique origins
+fork-01-9,mask,True,REJECT,shared cut lacks unique origins
+fork-01-9,bypass,True,REJECT,no proper shared cut
+fork-01-9,outputs,True,REJECT,expected two ordered cuts
+fork-01-9,commute,False,ACCEPT,
+fork-01-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-02-0,shift,True,REJECT,shared cut lacks unique origins
+fork-02-0,mask,True,REJECT,shared cut lacks unique origins
+fork-02-0,bypass,True,REJECT,no proper shared cut
+fork-02-0,outputs,True,REJECT,expected two ordered cuts
+fork-02-0,commute,False,ACCEPT,
+fork-02-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-02-1,shift,True,REJECT,shared cut lacks unique origins
+fork-02-1,mask,True,REJECT,shared cut lacks unique origins
+fork-02-1,bypass,True,REJECT,no proper shared cut
+fork-02-1,outputs,True,REJECT,expected two ordered cuts
+fork-02-1,commute,False,ACCEPT,
+fork-02-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-02-2,shift,True,REJECT,shared cut lacks unique origins
+fork-02-2,mask,True,REJECT,shared cut lacks unique origins
+fork-02-2,bypass,True,REJECT,no proper shared cut
+fork-02-2,outputs,True,REJECT,expected two ordered cuts
+fork-02-2,commute,False,ACCEPT,
+fork-02-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-02-3,shift,True,REJECT,shared cut lacks unique origins
+fork-02-3,mask,True,REJECT,shared cut lacks unique origins
+fork-02-3,bypass,True,REJECT,no proper shared cut
+fork-02-3,outputs,True,REJECT,expected two ordered cuts
+fork-02-3,commute,False,ACCEPT,
+fork-02-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-02-4,shift,True,REJECT,shared cut lacks unique origins
+fork-02-4,mask,True,REJECT,shared cut lacks unique origins
+fork-02-4,bypass,True,REJECT,no proper shared cut
+fork-02-4,outputs,True,REJECT,expected two ordered cuts
+fork-02-4,commute,False,ACCEPT,
+fork-02-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-02-5,shift,True,REJECT,shared cut lacks unique origins
+fork-02-5,mask,True,REJECT,shared cut lacks unique origins
+fork-02-5,bypass,True,REJECT,no proper shared cut
+fork-02-5,outputs,True,REJECT,expected two ordered cuts
+fork-02-5,commute,False,ACCEPT,
+fork-02-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-02-6,shift,True,REJECT,shared cut lacks unique origins
+fork-02-6,mask,True,REJECT,shared cut lacks unique origins
+fork-02-6,bypass,True,REJECT,no proper shared cut
+fork-02-6,outputs,True,REJECT,expected two ordered cuts
+fork-02-6,commute,False,ACCEPT,
+fork-02-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-02-7,shift,True,REJECT,shared cut lacks unique origins
+fork-02-7,mask,True,REJECT,shared cut lacks unique origins
+fork-02-7,bypass,True,REJECT,no proper shared cut
+fork-02-7,outputs,True,REJECT,expected two ordered cuts
+fork-02-7,commute,False,ACCEPT,
+fork-02-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-02-8,shift,True,REJECT,shared cut lacks unique origins
+fork-02-8,mask,True,REJECT,shared cut lacks unique origins
+fork-02-8,bypass,True,REJECT,no proper shared cut
+fork-02-8,outputs,True,REJECT,expected two ordered cuts
+fork-02-8,commute,False,ACCEPT,
+fork-02-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-02-9,shift,True,REJECT,shared cut lacks unique origins
+fork-02-9,mask,True,REJECT,shared cut lacks unique origins
+fork-02-9,bypass,True,REJECT,no proper shared cut
+fork-02-9,outputs,True,REJECT,expected two ordered cuts
+fork-02-9,commute,False,ACCEPT,
+fork-02-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-03-0,shift,True,REJECT,shared cut lacks unique origins
+fork-03-0,mask,True,REJECT,shared cut lacks unique origins
+fork-03-0,bypass,True,REJECT,no proper shared cut
+fork-03-0,outputs,True,REJECT,expected two ordered cuts
+fork-03-0,commute,False,ACCEPT,
+fork-03-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-03-1,shift,True,REJECT,shared cut lacks unique origins
+fork-03-1,mask,True,REJECT,shared cut lacks unique origins
+fork-03-1,bypass,True,REJECT,no proper shared cut
+fork-03-1,outputs,True,REJECT,expected two ordered cuts
+fork-03-1,commute,False,ACCEPT,
+fork-03-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-03-2,shift,True,REJECT,shared cut lacks unique origins
+fork-03-2,mask,True,REJECT,shared cut lacks unique origins
+fork-03-2,bypass,True,REJECT,no proper shared cut
+fork-03-2,outputs,True,REJECT,expected two ordered cuts
+fork-03-2,commute,False,ACCEPT,
+fork-03-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-03-3,shift,True,REJECT,shared cut lacks unique origins
+fork-03-3,mask,True,REJECT,shared cut lacks unique origins
+fork-03-3,bypass,True,REJECT,no proper shared cut
+fork-03-3,outputs,True,REJECT,expected two ordered cuts
+fork-03-3,commute,False,ACCEPT,
+fork-03-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-03-4,shift,True,REJECT,shared cut lacks unique origins
+fork-03-4,mask,True,REJECT,shared cut lacks unique origins
+fork-03-4,bypass,True,REJECT,no proper shared cut
+fork-03-4,outputs,True,REJECT,expected two ordered cuts
+fork-03-4,commute,False,ACCEPT,
+fork-03-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-03-5,shift,True,REJECT,shared cut lacks unique origins
+fork-03-5,mask,True,REJECT,shared cut lacks unique origins
+fork-03-5,bypass,True,REJECT,no proper shared cut
+fork-03-5,outputs,True,REJECT,expected two ordered cuts
+fork-03-5,commute,False,ACCEPT,
+fork-03-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-03-6,shift,True,REJECT,shared cut lacks unique origins
+fork-03-6,mask,True,REJECT,shared cut lacks unique origins
+fork-03-6,bypass,True,REJECT,no proper shared cut
+fork-03-6,outputs,True,REJECT,expected two ordered cuts
+fork-03-6,commute,False,ACCEPT,
+fork-03-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-03-7,shift,True,REJECT,shared cut lacks unique origins
+fork-03-7,mask,True,REJECT,shared cut lacks unique origins
+fork-03-7,bypass,True,REJECT,no proper shared cut
+fork-03-7,outputs,True,REJECT,expected two ordered cuts
+fork-03-7,commute,False,ACCEPT,
+fork-03-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-03-8,shift,True,REJECT,shared cut lacks unique origins
+fork-03-8,mask,True,REJECT,shared cut lacks unique origins
+fork-03-8,bypass,True,REJECT,no proper shared cut
+fork-03-8,outputs,True,REJECT,expected two ordered cuts
+fork-03-8,commute,False,ACCEPT,
+fork-03-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-03-9,shift,True,REJECT,shared cut lacks unique origins
+fork-03-9,mask,True,REJECT,shared cut lacks unique origins
+fork-03-9,bypass,True,REJECT,no proper shared cut
+fork-03-9,outputs,True,REJECT,expected two ordered cuts
+fork-03-9,commute,False,ACCEPT,
+fork-03-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-04-0,shift,True,REJECT,shared cut lacks unique origins
+fork-04-0,mask,True,REJECT,shared cut lacks unique origins
+fork-04-0,bypass,True,REJECT,no proper shared cut
+fork-04-0,outputs,True,REJECT,expected two ordered cuts
+fork-04-0,commute,False,ACCEPT,
+fork-04-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-04-1,shift,True,REJECT,shared cut lacks unique origins
+fork-04-1,mask,True,REJECT,shared cut lacks unique origins
+fork-04-1,bypass,True,REJECT,no proper shared cut
+fork-04-1,outputs,True,REJECT,expected two ordered cuts
+fork-04-1,commute,False,ACCEPT,
+fork-04-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-04-2,shift,True,REJECT,shared cut lacks unique origins
+fork-04-2,mask,True,REJECT,shared cut lacks unique origins
+fork-04-2,bypass,True,REJECT,no proper shared cut
+fork-04-2,outputs,True,REJECT,expected two ordered cuts
+fork-04-2,commute,False,ACCEPT,
+fork-04-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-04-3,shift,True,REJECT,shared cut lacks unique origins
+fork-04-3,mask,True,REJECT,shared cut lacks unique origins
+fork-04-3,bypass,True,REJECT,no proper shared cut
+fork-04-3,outputs,True,REJECT,expected two ordered cuts
+fork-04-3,commute,False,ACCEPT,
+fork-04-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-04-4,shift,True,REJECT,shared cut lacks unique origins
+fork-04-4,mask,True,REJECT,shared cut lacks unique origins
+fork-04-4,bypass,True,REJECT,no proper shared cut
+fork-04-4,outputs,True,REJECT,expected two ordered cuts
+fork-04-4,commute,False,ACCEPT,
+fork-04-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-04-5,shift,True,REJECT,shared cut lacks unique origins
+fork-04-5,mask,True,REJECT,shared cut lacks unique origins
+fork-04-5,bypass,True,REJECT,no proper shared cut
+fork-04-5,outputs,True,REJECT,expected two ordered cuts
+fork-04-5,commute,False,ACCEPT,
+fork-04-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-04-6,shift,True,REJECT,shared cut lacks unique origins
+fork-04-6,mask,True,REJECT,shared cut lacks unique origins
+fork-04-6,bypass,True,REJECT,no proper shared cut
+fork-04-6,outputs,True,REJECT,expected two ordered cuts
+fork-04-6,commute,False,ACCEPT,
+fork-04-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-04-7,shift,True,REJECT,shared cut lacks unique origins
+fork-04-7,mask,True,REJECT,shared cut lacks unique origins
+fork-04-7,bypass,True,REJECT,no proper shared cut
+fork-04-7,outputs,True,REJECT,expected two ordered cuts
+fork-04-7,commute,False,ACCEPT,
+fork-04-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-04-8,shift,True,REJECT,shared cut lacks unique origins
+fork-04-8,mask,True,REJECT,shared cut lacks unique origins
+fork-04-8,bypass,True,REJECT,no proper shared cut
+fork-04-8,outputs,True,REJECT,expected two ordered cuts
+fork-04-8,commute,False,ACCEPT,
+fork-04-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-04-9,shift,True,REJECT,shared cut lacks unique origins
+fork-04-9,mask,True,REJECT,shared cut lacks unique origins
+fork-04-9,bypass,True,REJECT,no proper shared cut
+fork-04-9,outputs,True,REJECT,expected two ordered cuts
+fork-04-9,commute,False,ACCEPT,
+fork-04-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-05-0,shift,True,REJECT,shared cut lacks unique origins
+fork-05-0,mask,True,REJECT,shared cut lacks unique origins
+fork-05-0,bypass,True,REJECT,no proper shared cut
+fork-05-0,outputs,True,REJECT,expected two ordered cuts
+fork-05-0,commute,False,ACCEPT,
+fork-05-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-05-1,shift,True,REJECT,shared cut lacks unique origins
+fork-05-1,mask,True,REJECT,shared cut lacks unique origins
+fork-05-1,bypass,True,REJECT,no proper shared cut
+fork-05-1,outputs,True,REJECT,expected two ordered cuts
+fork-05-1,commute,False,ACCEPT,
+fork-05-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-05-2,shift,True,REJECT,shared cut lacks unique origins
+fork-05-2,mask,True,REJECT,shared cut lacks unique origins
+fork-05-2,bypass,True,REJECT,no proper shared cut
+fork-05-2,outputs,True,REJECT,expected two ordered cuts
+fork-05-2,commute,False,ACCEPT,
+fork-05-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-05-3,shift,True,REJECT,shared cut lacks unique origins
+fork-05-3,mask,True,REJECT,shared cut lacks unique origins
+fork-05-3,bypass,True,REJECT,no proper shared cut
+fork-05-3,outputs,True,REJECT,expected two ordered cuts
+fork-05-3,commute,False,ACCEPT,
+fork-05-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-05-4,shift,True,REJECT,shared cut lacks unique origins
+fork-05-4,mask,True,REJECT,shared cut lacks unique origins
+fork-05-4,bypass,True,REJECT,no proper shared cut
+fork-05-4,outputs,True,REJECT,expected two ordered cuts
+fork-05-4,commute,False,ACCEPT,
+fork-05-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-05-5,shift,True,REJECT,shared cut lacks unique origins
+fork-05-5,mask,True,REJECT,shared cut lacks unique origins
+fork-05-5,bypass,True,REJECT,no proper shared cut
+fork-05-5,outputs,True,REJECT,expected two ordered cuts
+fork-05-5,commute,False,ACCEPT,
+fork-05-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-05-6,shift,True,REJECT,shared cut lacks unique origins
+fork-05-6,mask,True,REJECT,shared cut lacks unique origins
+fork-05-6,bypass,True,REJECT,no proper shared cut
+fork-05-6,outputs,True,REJECT,expected two ordered cuts
+fork-05-6,commute,False,ACCEPT,
+fork-05-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-05-7,shift,True,REJECT,shared cut lacks unique origins
+fork-05-7,mask,True,REJECT,shared cut lacks unique origins
+fork-05-7,bypass,True,REJECT,no proper shared cut
+fork-05-7,outputs,True,REJECT,expected two ordered cuts
+fork-05-7,commute,False,ACCEPT,
+fork-05-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-05-8,shift,True,REJECT,shared cut lacks unique origins
+fork-05-8,mask,True,REJECT,shared cut lacks unique origins
+fork-05-8,bypass,True,REJECT,no proper shared cut
+fork-05-8,outputs,True,REJECT,expected two ordered cuts
+fork-05-8,commute,False,ACCEPT,
+fork-05-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-05-9,shift,True,REJECT,shared cut lacks unique origins
+fork-05-9,mask,True,REJECT,shared cut lacks unique origins
+fork-05-9,bypass,True,REJECT,no proper shared cut
+fork-05-9,outputs,True,REJECT,expected two ordered cuts
+fork-05-9,commute,False,ACCEPT,
+fork-05-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-06-0,shift,True,REJECT,shared cut lacks unique origins
+fork-06-0,mask,True,REJECT,shared cut lacks unique origins
+fork-06-0,bypass,True,REJECT,no proper shared cut
+fork-06-0,outputs,True,REJECT,expected two ordered cuts
+fork-06-0,commute,False,ACCEPT,
+fork-06-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-06-1,shift,True,REJECT,shared cut lacks unique origins
+fork-06-1,mask,True,REJECT,shared cut lacks unique origins
+fork-06-1,bypass,True,REJECT,no proper shared cut
+fork-06-1,outputs,True,REJECT,expected two ordered cuts
+fork-06-1,commute,False,ACCEPT,
+fork-06-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-06-2,shift,True,REJECT,shared cut lacks unique origins
+fork-06-2,mask,True,REJECT,shared cut lacks unique origins
+fork-06-2,bypass,True,REJECT,no proper shared cut
+fork-06-2,outputs,True,REJECT,expected two ordered cuts
+fork-06-2,commute,False,ACCEPT,
+fork-06-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-06-3,shift,True,REJECT,shared cut lacks unique origins
+fork-06-3,mask,True,REJECT,shared cut lacks unique origins
+fork-06-3,bypass,True,REJECT,no proper shared cut
+fork-06-3,outputs,True,REJECT,expected two ordered cuts
+fork-06-3,commute,False,ACCEPT,
+fork-06-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-06-4,shift,True,REJECT,shared cut lacks unique origins
+fork-06-4,mask,True,REJECT,shared cut lacks unique origins
+fork-06-4,bypass,True,REJECT,no proper shared cut
+fork-06-4,outputs,True,REJECT,expected two ordered cuts
+fork-06-4,commute,False,ACCEPT,
+fork-06-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-06-5,shift,True,REJECT,shared cut lacks unique origins
+fork-06-5,mask,True,REJECT,shared cut lacks unique origins
+fork-06-5,bypass,True,REJECT,no proper shared cut
+fork-06-5,outputs,True,REJECT,expected two ordered cuts
+fork-06-5,commute,False,ACCEPT,
+fork-06-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-06-6,shift,True,REJECT,shared cut lacks unique origins
+fork-06-6,mask,True,REJECT,shared cut lacks unique origins
+fork-06-6,bypass,True,REJECT,no proper shared cut
+fork-06-6,outputs,True,REJECT,expected two ordered cuts
+fork-06-6,commute,False,ACCEPT,
+fork-06-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-06-7,shift,True,REJECT,shared cut lacks unique origins
+fork-06-7,mask,True,REJECT,shared cut lacks unique origins
+fork-06-7,bypass,True,REJECT,no proper shared cut
+fork-06-7,outputs,True,REJECT,expected two ordered cuts
+fork-06-7,commute,False,ACCEPT,
+fork-06-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-06-8,shift,True,REJECT,shared cut lacks unique origins
+fork-06-8,mask,True,REJECT,shared cut lacks unique origins
+fork-06-8,bypass,True,REJECT,no proper shared cut
+fork-06-8,outputs,True,REJECT,expected two ordered cuts
+fork-06-8,commute,False,ACCEPT,
+fork-06-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-06-9,shift,True,REJECT,shared cut lacks unique origins
+fork-06-9,mask,True,REJECT,shared cut lacks unique origins
+fork-06-9,bypass,True,REJECT,no proper shared cut
+fork-06-9,outputs,True,REJECT,expected two ordered cuts
+fork-06-9,commute,False,ACCEPT,
+fork-06-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-07-0,shift,True,REJECT,shared cut lacks unique origins
+fork-07-0,mask,True,REJECT,shared cut lacks unique origins
+fork-07-0,bypass,True,REJECT,no proper shared cut
+fork-07-0,outputs,True,REJECT,expected two ordered cuts
+fork-07-0,commute,False,ACCEPT,
+fork-07-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-07-1,shift,True,REJECT,shared cut lacks unique origins
+fork-07-1,mask,True,REJECT,shared cut lacks unique origins
+fork-07-1,bypass,True,REJECT,no proper shared cut
+fork-07-1,outputs,True,REJECT,expected two ordered cuts
+fork-07-1,commute,False,ACCEPT,
+fork-07-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-07-2,shift,True,REJECT,shared cut lacks unique origins
+fork-07-2,mask,True,REJECT,shared cut lacks unique origins
+fork-07-2,bypass,True,REJECT,no proper shared cut
+fork-07-2,outputs,True,REJECT,expected two ordered cuts
+fork-07-2,commute,False,ACCEPT,
+fork-07-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-07-3,shift,True,REJECT,shared cut lacks unique origins
+fork-07-3,mask,True,REJECT,shared cut lacks unique origins
+fork-07-3,bypass,True,REJECT,no proper shared cut
+fork-07-3,outputs,True,REJECT,expected two ordered cuts
+fork-07-3,commute,False,ACCEPT,
+fork-07-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-07-4,shift,True,REJECT,shared cut lacks unique origins
+fork-07-4,mask,True,REJECT,shared cut lacks unique origins
+fork-07-4,bypass,True,REJECT,no proper shared cut
+fork-07-4,outputs,True,REJECT,expected two ordered cuts
+fork-07-4,commute,False,ACCEPT,
+fork-07-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-07-5,shift,True,REJECT,shared cut lacks unique origins
+fork-07-5,mask,True,REJECT,shared cut lacks unique origins
+fork-07-5,bypass,True,REJECT,no proper shared cut
+fork-07-5,outputs,True,REJECT,expected two ordered cuts
+fork-07-5,commute,False,ACCEPT,
+fork-07-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-07-6,shift,True,REJECT,shared cut lacks unique origins
+fork-07-6,mask,True,REJECT,shared cut lacks unique origins
+fork-07-6,bypass,True,REJECT,no proper shared cut
+fork-07-6,outputs,True,REJECT,expected two ordered cuts
+fork-07-6,commute,False,ACCEPT,
+fork-07-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-07-7,shift,True,REJECT,shared cut lacks unique origins
+fork-07-7,mask,True,REJECT,shared cut lacks unique origins
+fork-07-7,bypass,True,REJECT,no proper shared cut
+fork-07-7,outputs,True,REJECT,expected two ordered cuts
+fork-07-7,commute,False,ACCEPT,
+fork-07-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-07-8,shift,True,REJECT,shared cut lacks unique origins
+fork-07-8,mask,True,REJECT,shared cut lacks unique origins
+fork-07-8,bypass,True,REJECT,no proper shared cut
+fork-07-8,outputs,True,REJECT,expected two ordered cuts
+fork-07-8,commute,False,ACCEPT,
+fork-07-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-07-9,shift,True,REJECT,shared cut lacks unique origins
+fork-07-9,mask,True,REJECT,shared cut lacks unique origins
+fork-07-9,bypass,True,REJECT,no proper shared cut
+fork-07-9,outputs,True,REJECT,expected two ordered cuts
+fork-07-9,commute,False,ACCEPT,
+fork-07-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-08-0,shift,True,REJECT,shared cut lacks unique origins
+fork-08-0,mask,True,REJECT,shared cut lacks unique origins
+fork-08-0,bypass,True,REJECT,no proper shared cut
+fork-08-0,outputs,True,REJECT,expected two ordered cuts
+fork-08-0,commute,False,ACCEPT,
+fork-08-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-08-1,shift,True,REJECT,shared cut lacks unique origins
+fork-08-1,mask,True,REJECT,shared cut lacks unique origins
+fork-08-1,bypass,True,REJECT,no proper shared cut
+fork-08-1,outputs,True,REJECT,expected two ordered cuts
+fork-08-1,commute,False,ACCEPT,
+fork-08-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-08-2,shift,True,REJECT,shared cut lacks unique origins
+fork-08-2,mask,True,REJECT,shared cut lacks unique origins
+fork-08-2,bypass,True,REJECT,no proper shared cut
+fork-08-2,outputs,True,REJECT,expected two ordered cuts
+fork-08-2,commute,False,ACCEPT,
+fork-08-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-08-3,shift,True,REJECT,shared cut lacks unique origins
+fork-08-3,mask,True,REJECT,shared cut lacks unique origins
+fork-08-3,bypass,True,REJECT,no proper shared cut
+fork-08-3,outputs,True,REJECT,expected two ordered cuts
+fork-08-3,commute,False,ACCEPT,
+fork-08-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-08-4,shift,True,REJECT,shared cut lacks unique origins
+fork-08-4,mask,True,REJECT,shared cut lacks unique origins
+fork-08-4,bypass,True,REJECT,no proper shared cut
+fork-08-4,outputs,True,REJECT,expected two ordered cuts
+fork-08-4,commute,False,ACCEPT,
+fork-08-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-08-5,shift,True,REJECT,shared cut lacks unique origins
+fork-08-5,mask,True,REJECT,shared cut lacks unique origins
+fork-08-5,bypass,True,REJECT,no proper shared cut
+fork-08-5,outputs,True,REJECT,expected two ordered cuts
+fork-08-5,commute,False,ACCEPT,
+fork-08-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-08-6,shift,True,REJECT,shared cut lacks unique origins
+fork-08-6,mask,True,REJECT,shared cut lacks unique origins
+fork-08-6,bypass,True,REJECT,no proper shared cut
+fork-08-6,outputs,True,REJECT,expected two ordered cuts
+fork-08-6,commute,False,ACCEPT,
+fork-08-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-08-7,shift,True,REJECT,shared cut lacks unique origins
+fork-08-7,mask,True,REJECT,shared cut lacks unique origins
+fork-08-7,bypass,True,REJECT,no proper shared cut
+fork-08-7,outputs,True,REJECT,expected two ordered cuts
+fork-08-7,commute,False,ACCEPT,
+fork-08-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-08-8,shift,True,REJECT,shared cut lacks unique origins
+fork-08-8,mask,True,REJECT,shared cut lacks unique origins
+fork-08-8,bypass,True,REJECT,no proper shared cut
+fork-08-8,outputs,True,REJECT,expected two ordered cuts
+fork-08-8,commute,False,ACCEPT,
+fork-08-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-08-9,shift,True,REJECT,shared cut lacks unique origins
+fork-08-9,mask,True,REJECT,shared cut lacks unique origins
+fork-08-9,bypass,True,REJECT,no proper shared cut
+fork-08-9,outputs,True,REJECT,expected two ordered cuts
+fork-08-9,commute,False,ACCEPT,
+fork-08-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-09-0,shift,True,REJECT,shared cut lacks unique origins
+fork-09-0,mask,True,REJECT,shared cut lacks unique origins
+fork-09-0,bypass,True,REJECT,no proper shared cut
+fork-09-0,outputs,True,REJECT,expected two ordered cuts
+fork-09-0,commute,False,ACCEPT,
+fork-09-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-09-1,shift,True,REJECT,shared cut lacks unique origins
+fork-09-1,mask,True,REJECT,shared cut lacks unique origins
+fork-09-1,bypass,True,REJECT,no proper shared cut
+fork-09-1,outputs,True,REJECT,expected two ordered cuts
+fork-09-1,commute,False,ACCEPT,
+fork-09-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-09-2,shift,True,REJECT,shared cut lacks unique origins
+fork-09-2,mask,True,REJECT,shared cut lacks unique origins
+fork-09-2,bypass,True,REJECT,no proper shared cut
+fork-09-2,outputs,True,REJECT,expected two ordered cuts
+fork-09-2,commute,False,ACCEPT,
+fork-09-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-09-3,shift,True,REJECT,shared cut lacks unique origins
+fork-09-3,mask,True,REJECT,shared cut lacks unique origins
+fork-09-3,bypass,True,REJECT,no proper shared cut
+fork-09-3,outputs,True,REJECT,expected two ordered cuts
+fork-09-3,commute,False,ACCEPT,
+fork-09-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-09-4,shift,True,REJECT,shared cut lacks unique origins
+fork-09-4,mask,True,REJECT,shared cut lacks unique origins
+fork-09-4,bypass,True,REJECT,no proper shared cut
+fork-09-4,outputs,True,REJECT,expected two ordered cuts
+fork-09-4,commute,False,ACCEPT,
+fork-09-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-09-5,shift,True,REJECT,shared cut lacks unique origins
+fork-09-5,mask,True,REJECT,shared cut lacks unique origins
+fork-09-5,bypass,True,REJECT,no proper shared cut
+fork-09-5,outputs,True,REJECT,expected two ordered cuts
+fork-09-5,commute,False,ACCEPT,
+fork-09-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-09-6,shift,True,REJECT,shared cut lacks unique origins
+fork-09-6,mask,True,REJECT,shared cut lacks unique origins
+fork-09-6,bypass,True,REJECT,no proper shared cut
+fork-09-6,outputs,True,REJECT,expected two ordered cuts
+fork-09-6,commute,False,ACCEPT,
+fork-09-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-09-7,shift,True,REJECT,shared cut lacks unique origins
+fork-09-7,mask,True,REJECT,shared cut lacks unique origins
+fork-09-7,bypass,True,REJECT,no proper shared cut
+fork-09-7,outputs,True,REJECT,expected two ordered cuts
+fork-09-7,commute,False,ACCEPT,
+fork-09-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-09-8,shift,True,REJECT,shared cut lacks unique origins
+fork-09-8,mask,True,REJECT,shared cut lacks unique origins
+fork-09-8,bypass,True,REJECT,no proper shared cut
+fork-09-8,outputs,True,REJECT,expected two ordered cuts
+fork-09-8,commute,False,ACCEPT,
+fork-09-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-09-9,shift,True,REJECT,shared cut lacks unique origins
+fork-09-9,mask,True,REJECT,shared cut lacks unique origins
+fork-09-9,bypass,True,REJECT,no proper shared cut
+fork-09-9,outputs,True,REJECT,expected two ordered cuts
+fork-09-9,commute,False,ACCEPT,
+fork-09-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-10-0,shift,True,REJECT,shared cut lacks unique origins
+fork-10-0,mask,True,REJECT,shared cut lacks unique origins
+fork-10-0,bypass,True,REJECT,no proper shared cut
+fork-10-0,outputs,True,REJECT,expected two ordered cuts
+fork-10-0,commute,False,ACCEPT,
+fork-10-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-10-1,shift,True,REJECT,shared cut lacks unique origins
+fork-10-1,mask,True,REJECT,shared cut lacks unique origins
+fork-10-1,bypass,True,REJECT,no proper shared cut
+fork-10-1,outputs,True,REJECT,expected two ordered cuts
+fork-10-1,commute,False,ACCEPT,
+fork-10-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-10-2,shift,True,REJECT,shared cut lacks unique origins
+fork-10-2,mask,True,REJECT,shared cut lacks unique origins
+fork-10-2,bypass,True,REJECT,no proper shared cut
+fork-10-2,outputs,True,REJECT,expected two ordered cuts
+fork-10-2,commute,False,ACCEPT,
+fork-10-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-10-3,shift,True,REJECT,shared cut lacks unique origins
+fork-10-3,mask,True,REJECT,shared cut lacks unique origins
+fork-10-3,bypass,True,REJECT,no proper shared cut
+fork-10-3,outputs,True,REJECT,expected two ordered cuts
+fork-10-3,commute,False,ACCEPT,
+fork-10-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-10-4,shift,True,REJECT,shared cut lacks unique origins
+fork-10-4,mask,True,REJECT,shared cut lacks unique origins
+fork-10-4,bypass,True,REJECT,no proper shared cut
+fork-10-4,outputs,True,REJECT,expected two ordered cuts
+fork-10-4,commute,False,ACCEPT,
+fork-10-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-10-5,shift,True,REJECT,shared cut lacks unique origins
+fork-10-5,mask,True,REJECT,shared cut lacks unique origins
+fork-10-5,bypass,True,REJECT,no proper shared cut
+fork-10-5,outputs,True,REJECT,expected two ordered cuts
+fork-10-5,commute,False,ACCEPT,
+fork-10-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-10-6,shift,True,REJECT,shared cut lacks unique origins
+fork-10-6,mask,True,REJECT,shared cut lacks unique origins
+fork-10-6,bypass,True,REJECT,no proper shared cut
+fork-10-6,outputs,True,REJECT,expected two ordered cuts
+fork-10-6,commute,False,ACCEPT,
+fork-10-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-10-7,shift,True,REJECT,shared cut lacks unique origins
+fork-10-7,mask,True,REJECT,shared cut lacks unique origins
+fork-10-7,bypass,True,REJECT,no proper shared cut
+fork-10-7,outputs,True,REJECT,expected two ordered cuts
+fork-10-7,commute,False,ACCEPT,
+fork-10-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-10-8,shift,True,REJECT,shared cut lacks unique origins
+fork-10-8,mask,True,REJECT,shared cut lacks unique origins
+fork-10-8,bypass,True,REJECT,no proper shared cut
+fork-10-8,outputs,True,REJECT,expected two ordered cuts
+fork-10-8,commute,False,ACCEPT,
+fork-10-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-10-9,shift,True,REJECT,shared cut lacks unique origins
+fork-10-9,mask,True,REJECT,shared cut lacks unique origins
+fork-10-9,bypass,True,REJECT,no proper shared cut
+fork-10-9,outputs,True,REJECT,expected two ordered cuts
+fork-10-9,commute,False,ACCEPT,
+fork-10-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-11-0,shift,True,REJECT,shared cut lacks unique origins
+fork-11-0,mask,True,REJECT,shared cut lacks unique origins
+fork-11-0,bypass,True,REJECT,no proper shared cut
+fork-11-0,outputs,True,REJECT,expected two ordered cuts
+fork-11-0,commute,False,ACCEPT,
+fork-11-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-11-1,shift,True,REJECT,shared cut lacks unique origins
+fork-11-1,mask,True,REJECT,shared cut lacks unique origins
+fork-11-1,bypass,True,REJECT,no proper shared cut
+fork-11-1,outputs,True,REJECT,expected two ordered cuts
+fork-11-1,commute,False,ACCEPT,
+fork-11-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-11-2,shift,True,REJECT,shared cut lacks unique origins
+fork-11-2,mask,True,REJECT,shared cut lacks unique origins
+fork-11-2,bypass,True,REJECT,no proper shared cut
+fork-11-2,outputs,True,REJECT,expected two ordered cuts
+fork-11-2,commute,False,ACCEPT,
+fork-11-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-11-3,shift,True,REJECT,shared cut lacks unique origins
+fork-11-3,mask,True,REJECT,shared cut lacks unique origins
+fork-11-3,bypass,True,REJECT,no proper shared cut
+fork-11-3,outputs,True,REJECT,expected two ordered cuts
+fork-11-3,commute,False,ACCEPT,
+fork-11-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-11-4,shift,True,REJECT,shared cut lacks unique origins
+fork-11-4,mask,True,REJECT,shared cut lacks unique origins
+fork-11-4,bypass,True,REJECT,no proper shared cut
+fork-11-4,outputs,True,REJECT,expected two ordered cuts
+fork-11-4,commute,False,ACCEPT,
+fork-11-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-11-5,shift,True,REJECT,shared cut lacks unique origins
+fork-11-5,mask,True,REJECT,shared cut lacks unique origins
+fork-11-5,bypass,True,REJECT,no proper shared cut
+fork-11-5,outputs,True,REJECT,expected two ordered cuts
+fork-11-5,commute,False,ACCEPT,
+fork-11-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-11-6,shift,True,REJECT,shared cut lacks unique origins
+fork-11-6,mask,True,REJECT,shared cut lacks unique origins
+fork-11-6,bypass,True,REJECT,no proper shared cut
+fork-11-6,outputs,True,REJECT,expected two ordered cuts
+fork-11-6,commute,False,ACCEPT,
+fork-11-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-11-7,shift,True,REJECT,shared cut lacks unique origins
+fork-11-7,mask,True,REJECT,shared cut lacks unique origins
+fork-11-7,bypass,True,REJECT,no proper shared cut
+fork-11-7,outputs,True,REJECT,expected two ordered cuts
+fork-11-7,commute,False,ACCEPT,
+fork-11-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-11-8,shift,True,REJECT,shared cut lacks unique origins
+fork-11-8,mask,True,REJECT,shared cut lacks unique origins
+fork-11-8,bypass,True,REJECT,no proper shared cut
+fork-11-8,outputs,True,REJECT,expected two ordered cuts
+fork-11-8,commute,False,ACCEPT,
+fork-11-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-11-9,shift,True,REJECT,shared cut lacks unique origins
+fork-11-9,mask,True,REJECT,shared cut lacks unique origins
+fork-11-9,bypass,True,REJECT,no proper shared cut
+fork-11-9,outputs,True,REJECT,expected two ordered cuts
+fork-11-9,commute,False,ACCEPT,
+fork-11-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-12-0,shift,True,REJECT,shared cut lacks unique origins
+fork-12-0,mask,True,REJECT,shared cut lacks unique origins
+fork-12-0,bypass,True,REJECT,no proper shared cut
+fork-12-0,outputs,True,REJECT,expected two ordered cuts
+fork-12-0,commute,False,ACCEPT,
+fork-12-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-12-1,shift,True,REJECT,shared cut lacks unique origins
+fork-12-1,mask,True,REJECT,shared cut lacks unique origins
+fork-12-1,bypass,True,REJECT,no proper shared cut
+fork-12-1,outputs,True,REJECT,expected two ordered cuts
+fork-12-1,commute,False,ACCEPT,
+fork-12-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-12-2,shift,True,REJECT,shared cut lacks unique origins
+fork-12-2,mask,True,REJECT,shared cut lacks unique origins
+fork-12-2,bypass,True,REJECT,no proper shared cut
+fork-12-2,outputs,True,REJECT,expected two ordered cuts
+fork-12-2,commute,False,ACCEPT,
+fork-12-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-12-3,shift,True,REJECT,shared cut lacks unique origins
+fork-12-3,mask,True,REJECT,shared cut lacks unique origins
+fork-12-3,bypass,True,REJECT,no proper shared cut
+fork-12-3,outputs,True,REJECT,expected two ordered cuts
+fork-12-3,commute,False,ACCEPT,
+fork-12-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-12-4,shift,True,REJECT,shared cut lacks unique origins
+fork-12-4,mask,True,REJECT,shared cut lacks unique origins
+fork-12-4,bypass,True,REJECT,no proper shared cut
+fork-12-4,outputs,True,REJECT,expected two ordered cuts
+fork-12-4,commute,False,ACCEPT,
+fork-12-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-12-5,shift,True,REJECT,shared cut lacks unique origins
+fork-12-5,mask,True,REJECT,shared cut lacks unique origins
+fork-12-5,bypass,True,REJECT,no proper shared cut
+fork-12-5,outputs,True,REJECT,expected two ordered cuts
+fork-12-5,commute,False,ACCEPT,
+fork-12-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-12-6,shift,True,REJECT,shared cut lacks unique origins
+fork-12-6,mask,True,REJECT,shared cut lacks unique origins
+fork-12-6,bypass,True,REJECT,no proper shared cut
+fork-12-6,outputs,True,REJECT,expected two ordered cuts
+fork-12-6,commute,False,ACCEPT,
+fork-12-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-12-7,shift,True,REJECT,shared cut lacks unique origins
+fork-12-7,mask,True,REJECT,shared cut lacks unique origins
+fork-12-7,bypass,True,REJECT,no proper shared cut
+fork-12-7,outputs,True,REJECT,expected two ordered cuts
+fork-12-7,commute,False,ACCEPT,
+fork-12-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-12-8,shift,True,REJECT,shared cut lacks unique origins
+fork-12-8,mask,True,REJECT,shared cut lacks unique origins
+fork-12-8,bypass,True,REJECT,no proper shared cut
+fork-12-8,outputs,True,REJECT,expected two ordered cuts
+fork-12-8,commute,False,ACCEPT,
+fork-12-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-12-9,shift,True,REJECT,shared cut lacks unique origins
+fork-12-9,mask,True,REJECT,shared cut lacks unique origins
+fork-12-9,bypass,True,REJECT,no proper shared cut
+fork-12-9,outputs,True,REJECT,expected two ordered cuts
+fork-12-9,commute,False,ACCEPT,
+fork-12-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-13-0,shift,True,REJECT,shared cut lacks unique origins
+fork-13-0,mask,True,REJECT,shared cut lacks unique origins
+fork-13-0,bypass,True,REJECT,no proper shared cut
+fork-13-0,outputs,True,REJECT,expected two ordered cuts
+fork-13-0,commute,False,ACCEPT,
+fork-13-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-13-1,shift,True,REJECT,shared cut lacks unique origins
+fork-13-1,mask,True,REJECT,shared cut lacks unique origins
+fork-13-1,bypass,True,REJECT,no proper shared cut
+fork-13-1,outputs,True,REJECT,expected two ordered cuts
+fork-13-1,commute,False,ACCEPT,
+fork-13-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-13-2,shift,True,REJECT,shared cut lacks unique origins
+fork-13-2,mask,True,REJECT,shared cut lacks unique origins
+fork-13-2,bypass,True,REJECT,no proper shared cut
+fork-13-2,outputs,True,REJECT,expected two ordered cuts
+fork-13-2,commute,False,ACCEPT,
+fork-13-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-13-3,shift,True,REJECT,shared cut lacks unique origins
+fork-13-3,mask,True,REJECT,shared cut lacks unique origins
+fork-13-3,bypass,True,REJECT,no proper shared cut
+fork-13-3,outputs,True,REJECT,expected two ordered cuts
+fork-13-3,commute,False,ACCEPT,
+fork-13-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-13-4,shift,True,REJECT,shared cut lacks unique origins
+fork-13-4,mask,True,REJECT,shared cut lacks unique origins
+fork-13-4,bypass,True,REJECT,no proper shared cut
+fork-13-4,outputs,True,REJECT,expected two ordered cuts
+fork-13-4,commute,False,ACCEPT,
+fork-13-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-13-5,shift,True,REJECT,shared cut lacks unique origins
+fork-13-5,mask,True,REJECT,shared cut lacks unique origins
+fork-13-5,bypass,True,REJECT,no proper shared cut
+fork-13-5,outputs,True,REJECT,expected two ordered cuts
+fork-13-5,commute,False,ACCEPT,
+fork-13-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-13-6,shift,True,REJECT,shared cut lacks unique origins
+fork-13-6,mask,True,REJECT,shared cut lacks unique origins
+fork-13-6,bypass,True,REJECT,no proper shared cut
+fork-13-6,outputs,True,REJECT,expected two ordered cuts
+fork-13-6,commute,False,ACCEPT,
+fork-13-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-13-7,shift,True,REJECT,shared cut lacks unique origins
+fork-13-7,mask,True,REJECT,shared cut lacks unique origins
+fork-13-7,bypass,True,REJECT,no proper shared cut
+fork-13-7,outputs,True,REJECT,expected two ordered cuts
+fork-13-7,commute,False,ACCEPT,
+fork-13-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-13-8,shift,True,REJECT,shared cut lacks unique origins
+fork-13-8,mask,True,REJECT,shared cut lacks unique origins
+fork-13-8,bypass,True,REJECT,no proper shared cut
+fork-13-8,outputs,True,REJECT,expected two ordered cuts
+fork-13-8,commute,False,ACCEPT,
+fork-13-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-13-9,shift,True,REJECT,shared cut lacks unique origins
+fork-13-9,mask,True,REJECT,shared cut lacks unique origins
+fork-13-9,bypass,True,REJECT,no proper shared cut
+fork-13-9,outputs,True,REJECT,expected two ordered cuts
+fork-13-9,commute,False,ACCEPT,
+fork-13-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-14-0,shift,True,REJECT,shared cut lacks unique origins
+fork-14-0,mask,True,REJECT,shared cut lacks unique origins
+fork-14-0,bypass,True,REJECT,no proper shared cut
+fork-14-0,outputs,True,REJECT,expected two ordered cuts
+fork-14-0,commute,False,ACCEPT,
+fork-14-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-14-1,shift,True,REJECT,shared cut lacks unique origins
+fork-14-1,mask,True,REJECT,shared cut lacks unique origins
+fork-14-1,bypass,True,REJECT,no proper shared cut
+fork-14-1,outputs,True,REJECT,expected two ordered cuts
+fork-14-1,commute,False,ACCEPT,
+fork-14-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-14-2,shift,True,REJECT,shared cut lacks unique origins
+fork-14-2,mask,True,REJECT,shared cut lacks unique origins
+fork-14-2,bypass,True,REJECT,no proper shared cut
+fork-14-2,outputs,True,REJECT,expected two ordered cuts
+fork-14-2,commute,False,ACCEPT,
+fork-14-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-14-3,shift,True,REJECT,shared cut lacks unique origins
+fork-14-3,mask,True,REJECT,shared cut lacks unique origins
+fork-14-3,bypass,True,REJECT,no proper shared cut
+fork-14-3,outputs,True,REJECT,expected two ordered cuts
+fork-14-3,commute,False,ACCEPT,
+fork-14-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-14-4,shift,True,REJECT,shared cut lacks unique origins
+fork-14-4,mask,True,REJECT,shared cut lacks unique origins
+fork-14-4,bypass,True,REJECT,no proper shared cut
+fork-14-4,outputs,True,REJECT,expected two ordered cuts
+fork-14-4,commute,False,ACCEPT,
+fork-14-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-14-5,shift,True,REJECT,shared cut lacks unique origins
+fork-14-5,mask,True,REJECT,shared cut lacks unique origins
+fork-14-5,bypass,True,REJECT,no proper shared cut
+fork-14-5,outputs,True,REJECT,expected two ordered cuts
+fork-14-5,commute,False,ACCEPT,
+fork-14-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-14-6,shift,True,REJECT,shared cut lacks unique origins
+fork-14-6,mask,True,REJECT,shared cut lacks unique origins
+fork-14-6,bypass,True,REJECT,no proper shared cut
+fork-14-6,outputs,True,REJECT,expected two ordered cuts
+fork-14-6,commute,False,ACCEPT,
+fork-14-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-14-7,shift,True,REJECT,shared cut lacks unique origins
+fork-14-7,mask,True,REJECT,shared cut lacks unique origins
+fork-14-7,bypass,True,REJECT,no proper shared cut
+fork-14-7,outputs,True,REJECT,expected two ordered cuts
+fork-14-7,commute,False,ACCEPT,
+fork-14-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-14-8,shift,True,REJECT,shared cut lacks unique origins
+fork-14-8,mask,True,REJECT,shared cut lacks unique origins
+fork-14-8,bypass,True,REJECT,no proper shared cut
+fork-14-8,outputs,True,REJECT,expected two ordered cuts
+fork-14-8,commute,False,ACCEPT,
+fork-14-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-14-9,shift,True,REJECT,shared cut lacks unique origins
+fork-14-9,mask,True,REJECT,shared cut lacks unique origins
+fork-14-9,bypass,True,REJECT,no proper shared cut
+fork-14-9,outputs,True,REJECT,expected two ordered cuts
+fork-14-9,commute,False,ACCEPT,
+fork-14-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-15-0,shift,True,REJECT,shared cut lacks unique origins
+fork-15-0,mask,True,REJECT,shared cut lacks unique origins
+fork-15-0,bypass,True,REJECT,no proper shared cut
+fork-15-0,outputs,True,REJECT,expected two ordered cuts
+fork-15-0,commute,False,ACCEPT,
+fork-15-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-15-1,shift,True,REJECT,shared cut lacks unique origins
+fork-15-1,mask,True,REJECT,shared cut lacks unique origins
+fork-15-1,bypass,True,REJECT,no proper shared cut
+fork-15-1,outputs,True,REJECT,expected two ordered cuts
+fork-15-1,commute,False,ACCEPT,
+fork-15-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-15-2,shift,True,REJECT,shared cut lacks unique origins
+fork-15-2,mask,True,REJECT,shared cut lacks unique origins
+fork-15-2,bypass,True,REJECT,no proper shared cut
+fork-15-2,outputs,True,REJECT,expected two ordered cuts
+fork-15-2,commute,False,ACCEPT,
+fork-15-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-15-3,shift,True,REJECT,shared cut lacks unique origins
+fork-15-3,mask,True,REJECT,shared cut lacks unique origins
+fork-15-3,bypass,True,REJECT,no proper shared cut
+fork-15-3,outputs,True,REJECT,expected two ordered cuts
+fork-15-3,commute,False,ACCEPT,
+fork-15-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-15-4,shift,True,REJECT,shared cut lacks unique origins
+fork-15-4,mask,True,REJECT,shared cut lacks unique origins
+fork-15-4,bypass,True,REJECT,no proper shared cut
+fork-15-4,outputs,True,REJECT,expected two ordered cuts
+fork-15-4,commute,False,ACCEPT,
+fork-15-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-15-5,shift,True,REJECT,shared cut lacks unique origins
+fork-15-5,mask,True,REJECT,shared cut lacks unique origins
+fork-15-5,bypass,True,REJECT,no proper shared cut
+fork-15-5,outputs,True,REJECT,expected two ordered cuts
+fork-15-5,commute,False,ACCEPT,
+fork-15-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-15-6,shift,True,REJECT,shared cut lacks unique origins
+fork-15-6,mask,True,REJECT,shared cut lacks unique origins
+fork-15-6,bypass,True,REJECT,no proper shared cut
+fork-15-6,outputs,True,REJECT,expected two ordered cuts
+fork-15-6,commute,False,ACCEPT,
+fork-15-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-15-7,shift,True,REJECT,shared cut lacks unique origins
+fork-15-7,mask,True,REJECT,shared cut lacks unique origins
+fork-15-7,bypass,True,REJECT,no proper shared cut
+fork-15-7,outputs,True,REJECT,expected two ordered cuts
+fork-15-7,commute,False,ACCEPT,
+fork-15-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-15-8,shift,True,REJECT,shared cut lacks unique origins
+fork-15-8,mask,True,REJECT,shared cut lacks unique origins
+fork-15-8,bypass,True,REJECT,no proper shared cut
+fork-15-8,outputs,True,REJECT,expected two ordered cuts
+fork-15-8,commute,False,ACCEPT,
+fork-15-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-15-9,shift,True,REJECT,shared cut lacks unique origins
+fork-15-9,mask,True,REJECT,shared cut lacks unique origins
+fork-15-9,bypass,True,REJECT,no proper shared cut
+fork-15-9,outputs,True,REJECT,expected two ordered cuts
+fork-15-9,commute,False,ACCEPT,
+fork-15-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-16-0,shift,True,REJECT,shared cut lacks unique origins
+fork-16-0,mask,True,REJECT,shared cut lacks unique origins
+fork-16-0,bypass,True,REJECT,no proper shared cut
+fork-16-0,outputs,True,REJECT,expected two ordered cuts
+fork-16-0,commute,False,ACCEPT,
+fork-16-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-16-1,shift,True,REJECT,shared cut lacks unique origins
+fork-16-1,mask,True,REJECT,shared cut lacks unique origins
+fork-16-1,bypass,True,REJECT,no proper shared cut
+fork-16-1,outputs,True,REJECT,expected two ordered cuts
+fork-16-1,commute,False,ACCEPT,
+fork-16-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-16-2,shift,True,REJECT,shared cut lacks unique origins
+fork-16-2,mask,True,REJECT,shared cut lacks unique origins
+fork-16-2,bypass,True,REJECT,no proper shared cut
+fork-16-2,outputs,True,REJECT,expected two ordered cuts
+fork-16-2,commute,False,ACCEPT,
+fork-16-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-16-3,shift,True,REJECT,shared cut lacks unique origins
+fork-16-3,mask,True,REJECT,shared cut lacks unique origins
+fork-16-3,bypass,True,REJECT,no proper shared cut
+fork-16-3,outputs,True,REJECT,expected two ordered cuts
+fork-16-3,commute,False,ACCEPT,
+fork-16-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-16-4,shift,True,REJECT,shared cut lacks unique origins
+fork-16-4,mask,True,REJECT,shared cut lacks unique origins
+fork-16-4,bypass,True,REJECT,no proper shared cut
+fork-16-4,outputs,True,REJECT,expected two ordered cuts
+fork-16-4,commute,False,ACCEPT,
+fork-16-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-16-5,shift,True,REJECT,shared cut lacks unique origins
+fork-16-5,mask,True,REJECT,shared cut lacks unique origins
+fork-16-5,bypass,True,REJECT,no proper shared cut
+fork-16-5,outputs,True,REJECT,expected two ordered cuts
+fork-16-5,commute,False,ACCEPT,
+fork-16-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-16-6,shift,True,REJECT,shared cut lacks unique origins
+fork-16-6,mask,True,REJECT,shared cut lacks unique origins
+fork-16-6,bypass,True,REJECT,no proper shared cut
+fork-16-6,outputs,True,REJECT,expected two ordered cuts
+fork-16-6,commute,False,ACCEPT,
+fork-16-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-16-7,shift,True,REJECT,shared cut lacks unique origins
+fork-16-7,mask,True,REJECT,shared cut lacks unique origins
+fork-16-7,bypass,True,REJECT,no proper shared cut
+fork-16-7,outputs,True,REJECT,expected two ordered cuts
+fork-16-7,commute,False,ACCEPT,
+fork-16-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-16-8,shift,True,REJECT,shared cut lacks unique origins
+fork-16-8,mask,True,REJECT,shared cut lacks unique origins
+fork-16-8,bypass,True,REJECT,no proper shared cut
+fork-16-8,outputs,True,REJECT,expected two ordered cuts
+fork-16-8,commute,False,ACCEPT,
+fork-16-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-16-9,shift,True,REJECT,shared cut lacks unique origins
+fork-16-9,mask,True,REJECT,shared cut lacks unique origins
+fork-16-9,bypass,True,REJECT,no proper shared cut
+fork-16-9,outputs,True,REJECT,expected two ordered cuts
+fork-16-9,commute,False,ACCEPT,
+fork-16-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-17-0,shift,True,REJECT,shared cut lacks unique origins
+fork-17-0,mask,True,REJECT,shared cut lacks unique origins
+fork-17-0,bypass,True,REJECT,no proper shared cut
+fork-17-0,outputs,True,REJECT,expected two ordered cuts
+fork-17-0,commute,False,ACCEPT,
+fork-17-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-17-1,shift,True,REJECT,shared cut lacks unique origins
+fork-17-1,mask,True,REJECT,shared cut lacks unique origins
+fork-17-1,bypass,True,REJECT,no proper shared cut
+fork-17-1,outputs,True,REJECT,expected two ordered cuts
+fork-17-1,commute,False,ACCEPT,
+fork-17-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-17-2,shift,True,REJECT,shared cut lacks unique origins
+fork-17-2,mask,True,REJECT,shared cut lacks unique origins
+fork-17-2,bypass,True,REJECT,no proper shared cut
+fork-17-2,outputs,True,REJECT,expected two ordered cuts
+fork-17-2,commute,False,ACCEPT,
+fork-17-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-17-3,shift,True,REJECT,shared cut lacks unique origins
+fork-17-3,mask,True,REJECT,shared cut lacks unique origins
+fork-17-3,bypass,True,REJECT,no proper shared cut
+fork-17-3,outputs,True,REJECT,expected two ordered cuts
+fork-17-3,commute,False,ACCEPT,
+fork-17-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-17-4,shift,True,REJECT,shared cut lacks unique origins
+fork-17-4,mask,True,REJECT,shared cut lacks unique origins
+fork-17-4,bypass,True,REJECT,no proper shared cut
+fork-17-4,outputs,True,REJECT,expected two ordered cuts
+fork-17-4,commute,False,ACCEPT,
+fork-17-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-17-5,shift,True,REJECT,shared cut lacks unique origins
+fork-17-5,mask,True,REJECT,shared cut lacks unique origins
+fork-17-5,bypass,True,REJECT,no proper shared cut
+fork-17-5,outputs,True,REJECT,expected two ordered cuts
+fork-17-5,commute,False,ACCEPT,
+fork-17-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-17-6,shift,True,REJECT,shared cut lacks unique origins
+fork-17-6,mask,True,REJECT,shared cut lacks unique origins
+fork-17-6,bypass,True,REJECT,no proper shared cut
+fork-17-6,outputs,True,REJECT,expected two ordered cuts
+fork-17-6,commute,False,ACCEPT,
+fork-17-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-17-7,shift,True,REJECT,shared cut lacks unique origins
+fork-17-7,mask,True,REJECT,shared cut lacks unique origins
+fork-17-7,bypass,True,REJECT,no proper shared cut
+fork-17-7,outputs,True,REJECT,expected two ordered cuts
+fork-17-7,commute,False,ACCEPT,
+fork-17-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-17-8,shift,True,REJECT,shared cut lacks unique origins
+fork-17-8,mask,True,REJECT,shared cut lacks unique origins
+fork-17-8,bypass,True,REJECT,no proper shared cut
+fork-17-8,outputs,True,REJECT,expected two ordered cuts
+fork-17-8,commute,False,ACCEPT,
+fork-17-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-17-9,shift,True,REJECT,shared cut lacks unique origins
+fork-17-9,mask,True,REJECT,shared cut lacks unique origins
+fork-17-9,bypass,True,REJECT,no proper shared cut
+fork-17-9,outputs,True,REJECT,expected two ordered cuts
+fork-17-9,commute,False,ACCEPT,
+fork-17-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-18-0,shift,True,REJECT,shared cut lacks unique origins
+fork-18-0,mask,True,REJECT,shared cut lacks unique origins
+fork-18-0,bypass,True,REJECT,no proper shared cut
+fork-18-0,outputs,True,REJECT,expected two ordered cuts
+fork-18-0,commute,False,ACCEPT,
+fork-18-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-18-1,shift,True,REJECT,shared cut lacks unique origins
+fork-18-1,mask,True,REJECT,shared cut lacks unique origins
+fork-18-1,bypass,True,REJECT,no proper shared cut
+fork-18-1,outputs,True,REJECT,expected two ordered cuts
+fork-18-1,commute,False,ACCEPT,
+fork-18-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-18-2,shift,True,REJECT,shared cut lacks unique origins
+fork-18-2,mask,True,REJECT,shared cut lacks unique origins
+fork-18-2,bypass,True,REJECT,no proper shared cut
+fork-18-2,outputs,True,REJECT,expected two ordered cuts
+fork-18-2,commute,False,ACCEPT,
+fork-18-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-18-3,shift,True,REJECT,shared cut lacks unique origins
+fork-18-3,mask,True,REJECT,shared cut lacks unique origins
+fork-18-3,bypass,True,REJECT,no proper shared cut
+fork-18-3,outputs,True,REJECT,expected two ordered cuts
+fork-18-3,commute,False,ACCEPT,
+fork-18-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-18-4,shift,True,REJECT,shared cut lacks unique origins
+fork-18-4,mask,True,REJECT,shared cut lacks unique origins
+fork-18-4,bypass,True,REJECT,no proper shared cut
+fork-18-4,outputs,True,REJECT,expected two ordered cuts
+fork-18-4,commute,False,ACCEPT,
+fork-18-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-18-5,shift,True,REJECT,shared cut lacks unique origins
+fork-18-5,mask,True,REJECT,shared cut lacks unique origins
+fork-18-5,bypass,True,REJECT,no proper shared cut
+fork-18-5,outputs,True,REJECT,expected two ordered cuts
+fork-18-5,commute,False,ACCEPT,
+fork-18-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-18-6,shift,True,REJECT,shared cut lacks unique origins
+fork-18-6,mask,True,REJECT,shared cut lacks unique origins
+fork-18-6,bypass,True,REJECT,no proper shared cut
+fork-18-6,outputs,True,REJECT,expected two ordered cuts
+fork-18-6,commute,False,ACCEPT,
+fork-18-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-18-7,shift,True,REJECT,shared cut lacks unique origins
+fork-18-7,mask,True,REJECT,shared cut lacks unique origins
+fork-18-7,bypass,True,REJECT,no proper shared cut
+fork-18-7,outputs,True,REJECT,expected two ordered cuts
+fork-18-7,commute,False,ACCEPT,
+fork-18-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-18-8,shift,True,REJECT,shared cut lacks unique origins
+fork-18-8,mask,True,REJECT,shared cut lacks unique origins
+fork-18-8,bypass,True,REJECT,no proper shared cut
+fork-18-8,outputs,True,REJECT,expected two ordered cuts
+fork-18-8,commute,False,ACCEPT,
+fork-18-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-18-9,shift,True,REJECT,shared cut lacks unique origins
+fork-18-9,mask,True,REJECT,shared cut lacks unique origins
+fork-18-9,bypass,True,REJECT,no proper shared cut
+fork-18-9,outputs,True,REJECT,expected two ordered cuts
+fork-18-9,commute,False,ACCEPT,
+fork-18-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-19-0,shift,True,REJECT,shared cut lacks unique origins
+fork-19-0,mask,True,REJECT,shared cut lacks unique origins
+fork-19-0,bypass,True,REJECT,no proper shared cut
+fork-19-0,outputs,True,REJECT,expected two ordered cuts
+fork-19-0,commute,False,ACCEPT,
+fork-19-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-19-1,shift,True,REJECT,shared cut lacks unique origins
+fork-19-1,mask,True,REJECT,shared cut lacks unique origins
+fork-19-1,bypass,True,REJECT,no proper shared cut
+fork-19-1,outputs,True,REJECT,expected two ordered cuts
+fork-19-1,commute,False,ACCEPT,
+fork-19-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-19-2,shift,True,REJECT,shared cut lacks unique origins
+fork-19-2,mask,True,REJECT,shared cut lacks unique origins
+fork-19-2,bypass,True,REJECT,no proper shared cut
+fork-19-2,outputs,True,REJECT,expected two ordered cuts
+fork-19-2,commute,False,ACCEPT,
+fork-19-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-19-3,shift,True,REJECT,shared cut lacks unique origins
+fork-19-3,mask,True,REJECT,shared cut lacks unique origins
+fork-19-3,bypass,True,REJECT,no proper shared cut
+fork-19-3,outputs,True,REJECT,expected two ordered cuts
+fork-19-3,commute,False,ACCEPT,
+fork-19-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-19-4,shift,True,REJECT,shared cut lacks unique origins
+fork-19-4,mask,True,REJECT,shared cut lacks unique origins
+fork-19-4,bypass,True,REJECT,no proper shared cut
+fork-19-4,outputs,True,REJECT,expected two ordered cuts
+fork-19-4,commute,False,ACCEPT,
+fork-19-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-19-5,shift,True,REJECT,shared cut lacks unique origins
+fork-19-5,mask,True,REJECT,shared cut lacks unique origins
+fork-19-5,bypass,True,REJECT,no proper shared cut
+fork-19-5,outputs,True,REJECT,expected two ordered cuts
+fork-19-5,commute,False,ACCEPT,
+fork-19-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-19-6,shift,True,REJECT,shared cut lacks unique origins
+fork-19-6,mask,True,REJECT,shared cut lacks unique origins
+fork-19-6,bypass,True,REJECT,no proper shared cut
+fork-19-6,outputs,True,REJECT,expected two ordered cuts
+fork-19-6,commute,False,ACCEPT,
+fork-19-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-19-7,shift,True,REJECT,shared cut lacks unique origins
+fork-19-7,mask,True,REJECT,shared cut lacks unique origins
+fork-19-7,bypass,True,REJECT,no proper shared cut
+fork-19-7,outputs,True,REJECT,expected two ordered cuts
+fork-19-7,commute,False,ACCEPT,
+fork-19-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-19-8,shift,True,REJECT,shared cut lacks unique origins
+fork-19-8,mask,True,REJECT,shared cut lacks unique origins
+fork-19-8,bypass,True,REJECT,no proper shared cut
+fork-19-8,outputs,True,REJECT,expected two ordered cuts
+fork-19-8,commute,False,ACCEPT,
+fork-19-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-19-9,shift,True,REJECT,shared cut lacks unique origins
+fork-19-9,mask,True,REJECT,shared cut lacks unique origins
+fork-19-9,bypass,True,REJECT,no proper shared cut
+fork-19-9,outputs,True,REJECT,expected two ordered cuts
+fork-19-9,commute,False,ACCEPT,
+fork-19-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-20-0,shift,True,REJECT,shared cut lacks unique origins
+fork-20-0,mask,True,REJECT,shared cut lacks unique origins
+fork-20-0,bypass,True,REJECT,no proper shared cut
+fork-20-0,outputs,True,REJECT,expected two ordered cuts
+fork-20-0,commute,False,ACCEPT,
+fork-20-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-20-1,shift,True,REJECT,shared cut lacks unique origins
+fork-20-1,mask,True,REJECT,shared cut lacks unique origins
+fork-20-1,bypass,True,REJECT,no proper shared cut
+fork-20-1,outputs,True,REJECT,expected two ordered cuts
+fork-20-1,commute,False,ACCEPT,
+fork-20-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-20-2,shift,True,REJECT,shared cut lacks unique origins
+fork-20-2,mask,True,REJECT,shared cut lacks unique origins
+fork-20-2,bypass,True,REJECT,no proper shared cut
+fork-20-2,outputs,True,REJECT,expected two ordered cuts
+fork-20-2,commute,False,ACCEPT,
+fork-20-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-20-3,shift,True,REJECT,shared cut lacks unique origins
+fork-20-3,mask,True,REJECT,shared cut lacks unique origins
+fork-20-3,bypass,True,REJECT,no proper shared cut
+fork-20-3,outputs,True,REJECT,expected two ordered cuts
+fork-20-3,commute,False,ACCEPT,
+fork-20-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-20-4,shift,True,REJECT,shared cut lacks unique origins
+fork-20-4,mask,True,REJECT,shared cut lacks unique origins
+fork-20-4,bypass,True,REJECT,no proper shared cut
+fork-20-4,outputs,True,REJECT,expected two ordered cuts
+fork-20-4,commute,False,ACCEPT,
+fork-20-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-20-5,shift,True,REJECT,shared cut lacks unique origins
+fork-20-5,mask,True,REJECT,shared cut lacks unique origins
+fork-20-5,bypass,True,REJECT,no proper shared cut
+fork-20-5,outputs,True,REJECT,expected two ordered cuts
+fork-20-5,commute,False,ACCEPT,
+fork-20-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-20-6,shift,True,REJECT,shared cut lacks unique origins
+fork-20-6,mask,True,REJECT,shared cut lacks unique origins
+fork-20-6,bypass,True,REJECT,no proper shared cut
+fork-20-6,outputs,True,REJECT,expected two ordered cuts
+fork-20-6,commute,False,ACCEPT,
+fork-20-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-20-7,shift,True,REJECT,shared cut lacks unique origins
+fork-20-7,mask,True,REJECT,shared cut lacks unique origins
+fork-20-7,bypass,True,REJECT,no proper shared cut
+fork-20-7,outputs,True,REJECT,expected two ordered cuts
+fork-20-7,commute,False,ACCEPT,
+fork-20-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-20-8,shift,True,REJECT,shared cut lacks unique origins
+fork-20-8,mask,True,REJECT,shared cut lacks unique origins
+fork-20-8,bypass,True,REJECT,no proper shared cut
+fork-20-8,outputs,True,REJECT,expected two ordered cuts
+fork-20-8,commute,False,ACCEPT,
+fork-20-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-20-9,shift,True,REJECT,shared cut lacks unique origins
+fork-20-9,mask,True,REJECT,shared cut lacks unique origins
+fork-20-9,bypass,True,REJECT,no proper shared cut
+fork-20-9,outputs,True,REJECT,expected two ordered cuts
+fork-20-9,commute,False,ACCEPT,
+fork-20-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-21-0,shift,True,REJECT,shared cut lacks unique origins
+fork-21-0,mask,True,REJECT,shared cut lacks unique origins
+fork-21-0,bypass,True,REJECT,no proper shared cut
+fork-21-0,outputs,True,REJECT,expected two ordered cuts
+fork-21-0,commute,False,ACCEPT,
+fork-21-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-21-1,shift,True,REJECT,shared cut lacks unique origins
+fork-21-1,mask,True,REJECT,shared cut lacks unique origins
+fork-21-1,bypass,True,REJECT,no proper shared cut
+fork-21-1,outputs,True,REJECT,expected two ordered cuts
+fork-21-1,commute,False,ACCEPT,
+fork-21-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-21-2,shift,True,REJECT,shared cut lacks unique origins
+fork-21-2,mask,True,REJECT,shared cut lacks unique origins
+fork-21-2,bypass,True,REJECT,no proper shared cut
+fork-21-2,outputs,True,REJECT,expected two ordered cuts
+fork-21-2,commute,False,ACCEPT,
+fork-21-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-21-3,shift,True,REJECT,shared cut lacks unique origins
+fork-21-3,mask,True,REJECT,shared cut lacks unique origins
+fork-21-3,bypass,True,REJECT,no proper shared cut
+fork-21-3,outputs,True,REJECT,expected two ordered cuts
+fork-21-3,commute,False,ACCEPT,
+fork-21-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-21-4,shift,True,REJECT,shared cut lacks unique origins
+fork-21-4,mask,True,REJECT,shared cut lacks unique origins
+fork-21-4,bypass,True,REJECT,no proper shared cut
+fork-21-4,outputs,True,REJECT,expected two ordered cuts
+fork-21-4,commute,False,ACCEPT,
+fork-21-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-21-5,shift,True,REJECT,shared cut lacks unique origins
+fork-21-5,mask,True,REJECT,shared cut lacks unique origins
+fork-21-5,bypass,True,REJECT,no proper shared cut
+fork-21-5,outputs,True,REJECT,expected two ordered cuts
+fork-21-5,commute,False,ACCEPT,
+fork-21-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-21-6,shift,True,REJECT,shared cut lacks unique origins
+fork-21-6,mask,True,REJECT,shared cut lacks unique origins
+fork-21-6,bypass,True,REJECT,no proper shared cut
+fork-21-6,outputs,True,REJECT,expected two ordered cuts
+fork-21-6,commute,False,ACCEPT,
+fork-21-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-21-7,shift,True,REJECT,shared cut lacks unique origins
+fork-21-7,mask,True,REJECT,shared cut lacks unique origins
+fork-21-7,bypass,True,REJECT,no proper shared cut
+fork-21-7,outputs,True,REJECT,expected two ordered cuts
+fork-21-7,commute,False,ACCEPT,
+fork-21-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-21-8,shift,True,REJECT,shared cut lacks unique origins
+fork-21-8,mask,True,REJECT,shared cut lacks unique origins
+fork-21-8,bypass,True,REJECT,no proper shared cut
+fork-21-8,outputs,True,REJECT,expected two ordered cuts
+fork-21-8,commute,False,ACCEPT,
+fork-21-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-21-9,shift,True,REJECT,shared cut lacks unique origins
+fork-21-9,mask,True,REJECT,shared cut lacks unique origins
+fork-21-9,bypass,True,REJECT,no proper shared cut
+fork-21-9,outputs,True,REJECT,expected two ordered cuts
+fork-21-9,commute,False,ACCEPT,
+fork-21-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-22-0,shift,True,REJECT,shared cut lacks unique origins
+fork-22-0,mask,True,REJECT,shared cut lacks unique origins
+fork-22-0,bypass,True,REJECT,no proper shared cut
+fork-22-0,outputs,True,REJECT,expected two ordered cuts
+fork-22-0,commute,False,ACCEPT,
+fork-22-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-22-1,shift,True,REJECT,shared cut lacks unique origins
+fork-22-1,mask,True,REJECT,shared cut lacks unique origins
+fork-22-1,bypass,True,REJECT,no proper shared cut
+fork-22-1,outputs,True,REJECT,expected two ordered cuts
+fork-22-1,commute,False,ACCEPT,
+fork-22-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-22-2,shift,True,REJECT,shared cut lacks unique origins
+fork-22-2,mask,True,REJECT,shared cut lacks unique origins
+fork-22-2,bypass,True,REJECT,no proper shared cut
+fork-22-2,outputs,True,REJECT,expected two ordered cuts
+fork-22-2,commute,False,ACCEPT,
+fork-22-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-22-3,shift,True,REJECT,shared cut lacks unique origins
+fork-22-3,mask,True,REJECT,shared cut lacks unique origins
+fork-22-3,bypass,True,REJECT,no proper shared cut
+fork-22-3,outputs,True,REJECT,expected two ordered cuts
+fork-22-3,commute,False,ACCEPT,
+fork-22-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-22-4,shift,True,REJECT,shared cut lacks unique origins
+fork-22-4,mask,True,REJECT,shared cut lacks unique origins
+fork-22-4,bypass,True,REJECT,no proper shared cut
+fork-22-4,outputs,True,REJECT,expected two ordered cuts
+fork-22-4,commute,False,ACCEPT,
+fork-22-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-22-5,shift,True,REJECT,shared cut lacks unique origins
+fork-22-5,mask,True,REJECT,shared cut lacks unique origins
+fork-22-5,bypass,True,REJECT,no proper shared cut
+fork-22-5,outputs,True,REJECT,expected two ordered cuts
+fork-22-5,commute,False,ACCEPT,
+fork-22-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-22-6,shift,True,REJECT,shared cut lacks unique origins
+fork-22-6,mask,True,REJECT,shared cut lacks unique origins
+fork-22-6,bypass,True,REJECT,no proper shared cut
+fork-22-6,outputs,True,REJECT,expected two ordered cuts
+fork-22-6,commute,False,ACCEPT,
+fork-22-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-22-7,shift,True,REJECT,shared cut lacks unique origins
+fork-22-7,mask,True,REJECT,shared cut lacks unique origins
+fork-22-7,bypass,True,REJECT,no proper shared cut
+fork-22-7,outputs,True,REJECT,expected two ordered cuts
+fork-22-7,commute,False,ACCEPT,
+fork-22-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-22-8,shift,True,REJECT,shared cut lacks unique origins
+fork-22-8,mask,True,REJECT,shared cut lacks unique origins
+fork-22-8,bypass,True,REJECT,no proper shared cut
+fork-22-8,outputs,True,REJECT,expected two ordered cuts
+fork-22-8,commute,False,ACCEPT,
+fork-22-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-22-9,shift,True,REJECT,shared cut lacks unique origins
+fork-22-9,mask,True,REJECT,shared cut lacks unique origins
+fork-22-9,bypass,True,REJECT,no proper shared cut
+fork-22-9,outputs,True,REJECT,expected two ordered cuts
+fork-22-9,commute,False,ACCEPT,
+fork-22-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-23-0,shift,True,REJECT,shared cut lacks unique origins
+fork-23-0,mask,True,REJECT,shared cut lacks unique origins
+fork-23-0,bypass,True,REJECT,no proper shared cut
+fork-23-0,outputs,True,REJECT,expected two ordered cuts
+fork-23-0,commute,False,ACCEPT,
+fork-23-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-23-1,shift,True,REJECT,shared cut lacks unique origins
+fork-23-1,mask,True,REJECT,shared cut lacks unique origins
+fork-23-1,bypass,True,REJECT,no proper shared cut
+fork-23-1,outputs,True,REJECT,expected two ordered cuts
+fork-23-1,commute,False,ACCEPT,
+fork-23-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-23-2,shift,True,REJECT,shared cut lacks unique origins
+fork-23-2,mask,True,REJECT,shared cut lacks unique origins
+fork-23-2,bypass,True,REJECT,no proper shared cut
+fork-23-2,outputs,True,REJECT,expected two ordered cuts
+fork-23-2,commute,False,ACCEPT,
+fork-23-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-23-3,shift,True,REJECT,shared cut lacks unique origins
+fork-23-3,mask,True,REJECT,shared cut lacks unique origins
+fork-23-3,bypass,True,REJECT,no proper shared cut
+fork-23-3,outputs,True,REJECT,expected two ordered cuts
+fork-23-3,commute,False,ACCEPT,
+fork-23-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-23-4,shift,True,REJECT,shared cut lacks unique origins
+fork-23-4,mask,True,REJECT,shared cut lacks unique origins
+fork-23-4,bypass,True,REJECT,no proper shared cut
+fork-23-4,outputs,True,REJECT,expected two ordered cuts
+fork-23-4,commute,False,ACCEPT,
+fork-23-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-23-5,shift,True,REJECT,shared cut lacks unique origins
+fork-23-5,mask,True,REJECT,shared cut lacks unique origins
+fork-23-5,bypass,True,REJECT,no proper shared cut
+fork-23-5,outputs,True,REJECT,expected two ordered cuts
+fork-23-5,commute,False,ACCEPT,
+fork-23-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-23-6,shift,True,REJECT,shared cut lacks unique origins
+fork-23-6,mask,True,REJECT,shared cut lacks unique origins
+fork-23-6,bypass,True,REJECT,no proper shared cut
+fork-23-6,outputs,True,REJECT,expected two ordered cuts
+fork-23-6,commute,False,ACCEPT,
+fork-23-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-23-7,shift,True,REJECT,shared cut lacks unique origins
+fork-23-7,mask,True,REJECT,shared cut lacks unique origins
+fork-23-7,bypass,True,REJECT,no proper shared cut
+fork-23-7,outputs,True,REJECT,expected two ordered cuts
+fork-23-7,commute,False,ACCEPT,
+fork-23-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-23-8,shift,True,REJECT,shared cut lacks unique origins
+fork-23-8,mask,True,REJECT,shared cut lacks unique origins
+fork-23-8,bypass,True,REJECT,no proper shared cut
+fork-23-8,outputs,True,REJECT,expected two ordered cuts
+fork-23-8,commute,False,ACCEPT,
+fork-23-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-23-9,shift,True,REJECT,shared cut lacks unique origins
+fork-23-9,mask,True,REJECT,shared cut lacks unique origins
+fork-23-9,bypass,True,REJECT,no proper shared cut
+fork-23-9,outputs,True,REJECT,expected two ordered cuts
+fork-23-9,commute,False,ACCEPT,
+fork-23-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-24-0,shift,True,REJECT,shared cut lacks unique origins
+fork-24-0,mask,True,REJECT,shared cut lacks unique origins
+fork-24-0,bypass,True,REJECT,no proper shared cut
+fork-24-0,outputs,True,REJECT,expected two ordered cuts
+fork-24-0,commute,False,ACCEPT,
+fork-24-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-24-1,shift,True,REJECT,shared cut lacks unique origins
+fork-24-1,mask,True,REJECT,shared cut lacks unique origins
+fork-24-1,bypass,True,REJECT,no proper shared cut
+fork-24-1,outputs,True,REJECT,expected two ordered cuts
+fork-24-1,commute,False,ACCEPT,
+fork-24-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-24-2,shift,True,REJECT,shared cut lacks unique origins
+fork-24-2,mask,True,REJECT,shared cut lacks unique origins
+fork-24-2,bypass,True,REJECT,no proper shared cut
+fork-24-2,outputs,True,REJECT,expected two ordered cuts
+fork-24-2,commute,False,ACCEPT,
+fork-24-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-24-3,shift,True,REJECT,shared cut lacks unique origins
+fork-24-3,mask,True,REJECT,shared cut lacks unique origins
+fork-24-3,bypass,True,REJECT,no proper shared cut
+fork-24-3,outputs,True,REJECT,expected two ordered cuts
+fork-24-3,commute,False,ACCEPT,
+fork-24-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-24-4,shift,True,REJECT,shared cut lacks unique origins
+fork-24-4,mask,True,REJECT,shared cut lacks unique origins
+fork-24-4,bypass,True,REJECT,no proper shared cut
+fork-24-4,outputs,True,REJECT,expected two ordered cuts
+fork-24-4,commute,False,ACCEPT,
+fork-24-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-24-5,shift,True,REJECT,shared cut lacks unique origins
+fork-24-5,mask,True,REJECT,shared cut lacks unique origins
+fork-24-5,bypass,True,REJECT,no proper shared cut
+fork-24-5,outputs,True,REJECT,expected two ordered cuts
+fork-24-5,commute,False,ACCEPT,
+fork-24-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-24-6,shift,True,REJECT,shared cut lacks unique origins
+fork-24-6,mask,True,REJECT,shared cut lacks unique origins
+fork-24-6,bypass,True,REJECT,no proper shared cut
+fork-24-6,outputs,True,REJECT,expected two ordered cuts
+fork-24-6,commute,False,ACCEPT,
+fork-24-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-24-7,shift,True,REJECT,shared cut lacks unique origins
+fork-24-7,mask,True,REJECT,shared cut lacks unique origins
+fork-24-7,bypass,True,REJECT,no proper shared cut
+fork-24-7,outputs,True,REJECT,expected two ordered cuts
+fork-24-7,commute,False,ACCEPT,
+fork-24-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-24-8,shift,True,REJECT,shared cut lacks unique origins
+fork-24-8,mask,True,REJECT,shared cut lacks unique origins
+fork-24-8,bypass,True,REJECT,no proper shared cut
+fork-24-8,outputs,True,REJECT,expected two ordered cuts
+fork-24-8,commute,False,ACCEPT,
+fork-24-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-24-9,shift,True,REJECT,shared cut lacks unique origins
+fork-24-9,mask,True,REJECT,shared cut lacks unique origins
+fork-24-9,bypass,True,REJECT,no proper shared cut
+fork-24-9,outputs,True,REJECT,expected two ordered cuts
+fork-24-9,commute,False,ACCEPT,
+fork-24-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-25-0,shift,True,REJECT,shared cut lacks unique origins
+fork-25-0,mask,True,REJECT,shared cut lacks unique origins
+fork-25-0,bypass,True,REJECT,no proper shared cut
+fork-25-0,outputs,True,REJECT,expected two ordered cuts
+fork-25-0,commute,False,ACCEPT,
+fork-25-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-25-1,shift,True,REJECT,shared cut lacks unique origins
+fork-25-1,mask,True,REJECT,shared cut lacks unique origins
+fork-25-1,bypass,True,REJECT,no proper shared cut
+fork-25-1,outputs,True,REJECT,expected two ordered cuts
+fork-25-1,commute,False,ACCEPT,
+fork-25-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-25-2,shift,True,REJECT,shared cut lacks unique origins
+fork-25-2,mask,True,REJECT,shared cut lacks unique origins
+fork-25-2,bypass,True,REJECT,no proper shared cut
+fork-25-2,outputs,True,REJECT,expected two ordered cuts
+fork-25-2,commute,False,ACCEPT,
+fork-25-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-25-3,shift,True,REJECT,shared cut lacks unique origins
+fork-25-3,mask,True,REJECT,shared cut lacks unique origins
+fork-25-3,bypass,True,REJECT,no proper shared cut
+fork-25-3,outputs,True,REJECT,expected two ordered cuts
+fork-25-3,commute,False,ACCEPT,
+fork-25-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-25-4,shift,True,REJECT,shared cut lacks unique origins
+fork-25-4,mask,True,REJECT,shared cut lacks unique origins
+fork-25-4,bypass,True,REJECT,no proper shared cut
+fork-25-4,outputs,True,REJECT,expected two ordered cuts
+fork-25-4,commute,False,ACCEPT,
+fork-25-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-25-5,shift,True,REJECT,shared cut lacks unique origins
+fork-25-5,mask,True,REJECT,shared cut lacks unique origins
+fork-25-5,bypass,True,REJECT,no proper shared cut
+fork-25-5,outputs,True,REJECT,expected two ordered cuts
+fork-25-5,commute,False,ACCEPT,
+fork-25-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-25-6,shift,True,REJECT,shared cut lacks unique origins
+fork-25-6,mask,True,REJECT,shared cut lacks unique origins
+fork-25-6,bypass,True,REJECT,no proper shared cut
+fork-25-6,outputs,True,REJECT,expected two ordered cuts
+fork-25-6,commute,False,ACCEPT,
+fork-25-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-25-7,shift,True,REJECT,shared cut lacks unique origins
+fork-25-7,mask,True,REJECT,shared cut lacks unique origins
+fork-25-7,bypass,True,REJECT,no proper shared cut
+fork-25-7,outputs,True,REJECT,expected two ordered cuts
+fork-25-7,commute,False,ACCEPT,
+fork-25-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-25-8,shift,True,REJECT,shared cut lacks unique origins
+fork-25-8,mask,True,REJECT,shared cut lacks unique origins
+fork-25-8,bypass,True,REJECT,no proper shared cut
+fork-25-8,outputs,True,REJECT,expected two ordered cuts
+fork-25-8,commute,False,ACCEPT,
+fork-25-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-25-9,shift,True,REJECT,shared cut lacks unique origins
+fork-25-9,mask,True,REJECT,shared cut lacks unique origins
+fork-25-9,bypass,True,REJECT,no proper shared cut
+fork-25-9,outputs,True,REJECT,expected two ordered cuts
+fork-25-9,commute,False,ACCEPT,
+fork-25-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-26-0,shift,True,REJECT,shared cut lacks unique origins
+fork-26-0,mask,True,REJECT,shared cut lacks unique origins
+fork-26-0,bypass,True,REJECT,no proper shared cut
+fork-26-0,outputs,True,REJECT,expected two ordered cuts
+fork-26-0,commute,False,ACCEPT,
+fork-26-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-26-1,shift,True,REJECT,shared cut lacks unique origins
+fork-26-1,mask,True,REJECT,shared cut lacks unique origins
+fork-26-1,bypass,True,REJECT,no proper shared cut
+fork-26-1,outputs,True,REJECT,expected two ordered cuts
+fork-26-1,commute,False,ACCEPT,
+fork-26-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-26-2,shift,True,REJECT,shared cut lacks unique origins
+fork-26-2,mask,True,REJECT,shared cut lacks unique origins
+fork-26-2,bypass,True,REJECT,no proper shared cut
+fork-26-2,outputs,True,REJECT,expected two ordered cuts
+fork-26-2,commute,False,ACCEPT,
+fork-26-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-26-3,shift,True,REJECT,shared cut lacks unique origins
+fork-26-3,mask,True,REJECT,shared cut lacks unique origins
+fork-26-3,bypass,True,REJECT,no proper shared cut
+fork-26-3,outputs,True,REJECT,expected two ordered cuts
+fork-26-3,commute,False,ACCEPT,
+fork-26-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-26-4,shift,True,REJECT,shared cut lacks unique origins
+fork-26-4,mask,True,REJECT,shared cut lacks unique origins
+fork-26-4,bypass,True,REJECT,no proper shared cut
+fork-26-4,outputs,True,REJECT,expected two ordered cuts
+fork-26-4,commute,False,ACCEPT,
+fork-26-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-26-5,shift,True,REJECT,shared cut lacks unique origins
+fork-26-5,mask,True,REJECT,shared cut lacks unique origins
+fork-26-5,bypass,True,REJECT,no proper shared cut
+fork-26-5,outputs,True,REJECT,expected two ordered cuts
+fork-26-5,commute,False,ACCEPT,
+fork-26-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-26-6,shift,True,REJECT,shared cut lacks unique origins
+fork-26-6,mask,True,REJECT,shared cut lacks unique origins
+fork-26-6,bypass,True,REJECT,no proper shared cut
+fork-26-6,outputs,True,REJECT,expected two ordered cuts
+fork-26-6,commute,False,ACCEPT,
+fork-26-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-26-7,shift,True,REJECT,shared cut lacks unique origins
+fork-26-7,mask,True,REJECT,shared cut lacks unique origins
+fork-26-7,bypass,True,REJECT,no proper shared cut
+fork-26-7,outputs,True,REJECT,expected two ordered cuts
+fork-26-7,commute,False,ACCEPT,
+fork-26-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-26-8,shift,True,REJECT,shared cut lacks unique origins
+fork-26-8,mask,True,REJECT,shared cut lacks unique origins
+fork-26-8,bypass,True,REJECT,no proper shared cut
+fork-26-8,outputs,True,REJECT,expected two ordered cuts
+fork-26-8,commute,False,ACCEPT,
+fork-26-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-26-9,shift,True,REJECT,shared cut lacks unique origins
+fork-26-9,mask,True,REJECT,shared cut lacks unique origins
+fork-26-9,bypass,True,REJECT,no proper shared cut
+fork-26-9,outputs,True,REJECT,expected two ordered cuts
+fork-26-9,commute,False,ACCEPT,
+fork-26-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-27-0,shift,True,REJECT,shared cut lacks unique origins
+fork-27-0,mask,True,REJECT,shared cut lacks unique origins
+fork-27-0,bypass,True,REJECT,no proper shared cut
+fork-27-0,outputs,True,REJECT,expected two ordered cuts
+fork-27-0,commute,False,ACCEPT,
+fork-27-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-27-1,shift,True,REJECT,shared cut lacks unique origins
+fork-27-1,mask,True,REJECT,shared cut lacks unique origins
+fork-27-1,bypass,True,REJECT,no proper shared cut
+fork-27-1,outputs,True,REJECT,expected two ordered cuts
+fork-27-1,commute,False,ACCEPT,
+fork-27-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-27-2,shift,True,REJECT,shared cut lacks unique origins
+fork-27-2,mask,True,REJECT,shared cut lacks unique origins
+fork-27-2,bypass,True,REJECT,no proper shared cut
+fork-27-2,outputs,True,REJECT,expected two ordered cuts
+fork-27-2,commute,False,ACCEPT,
+fork-27-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-27-3,shift,True,REJECT,shared cut lacks unique origins
+fork-27-3,mask,True,REJECT,shared cut lacks unique origins
+fork-27-3,bypass,True,REJECT,no proper shared cut
+fork-27-3,outputs,True,REJECT,expected two ordered cuts
+fork-27-3,commute,False,ACCEPT,
+fork-27-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-27-4,shift,True,REJECT,shared cut lacks unique origins
+fork-27-4,mask,True,REJECT,shared cut lacks unique origins
+fork-27-4,bypass,True,REJECT,no proper shared cut
+fork-27-4,outputs,True,REJECT,expected two ordered cuts
+fork-27-4,commute,False,ACCEPT,
+fork-27-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-27-5,shift,True,REJECT,shared cut lacks unique origins
+fork-27-5,mask,True,REJECT,shared cut lacks unique origins
+fork-27-5,bypass,True,REJECT,no proper shared cut
+fork-27-5,outputs,True,REJECT,expected two ordered cuts
+fork-27-5,commute,False,ACCEPT,
+fork-27-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-27-6,shift,True,REJECT,shared cut lacks unique origins
+fork-27-6,mask,True,REJECT,shared cut lacks unique origins
+fork-27-6,bypass,True,REJECT,no proper shared cut
+fork-27-6,outputs,True,REJECT,expected two ordered cuts
+fork-27-6,commute,False,ACCEPT,
+fork-27-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-27-7,shift,True,REJECT,shared cut lacks unique origins
+fork-27-7,mask,True,REJECT,shared cut lacks unique origins
+fork-27-7,bypass,True,REJECT,no proper shared cut
+fork-27-7,outputs,True,REJECT,expected two ordered cuts
+fork-27-7,commute,False,ACCEPT,
+fork-27-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-27-8,shift,True,REJECT,shared cut lacks unique origins
+fork-27-8,mask,True,REJECT,shared cut lacks unique origins
+fork-27-8,bypass,True,REJECT,no proper shared cut
+fork-27-8,outputs,True,REJECT,expected two ordered cuts
+fork-27-8,commute,False,ACCEPT,
+fork-27-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-27-9,shift,True,REJECT,shared cut lacks unique origins
+fork-27-9,mask,True,REJECT,shared cut lacks unique origins
+fork-27-9,bypass,True,REJECT,no proper shared cut
+fork-27-9,outputs,True,REJECT,expected two ordered cuts
+fork-27-9,commute,False,ACCEPT,
+fork-27-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-28-0,shift,True,REJECT,shared cut lacks unique origins
+fork-28-0,mask,True,REJECT,shared cut lacks unique origins
+fork-28-0,bypass,True,REJECT,no proper shared cut
+fork-28-0,outputs,True,REJECT,expected two ordered cuts
+fork-28-0,commute,False,ACCEPT,
+fork-28-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-28-1,shift,True,REJECT,shared cut lacks unique origins
+fork-28-1,mask,True,REJECT,shared cut lacks unique origins
+fork-28-1,bypass,True,REJECT,no proper shared cut
+fork-28-1,outputs,True,REJECT,expected two ordered cuts
+fork-28-1,commute,False,ACCEPT,
+fork-28-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-28-2,shift,True,REJECT,shared cut lacks unique origins
+fork-28-2,mask,True,REJECT,shared cut lacks unique origins
+fork-28-2,bypass,True,REJECT,no proper shared cut
+fork-28-2,outputs,True,REJECT,expected two ordered cuts
+fork-28-2,commute,False,ACCEPT,
+fork-28-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-28-3,shift,True,REJECT,shared cut lacks unique origins
+fork-28-3,mask,True,REJECT,shared cut lacks unique origins
+fork-28-3,bypass,True,REJECT,no proper shared cut
+fork-28-3,outputs,True,REJECT,expected two ordered cuts
+fork-28-3,commute,False,ACCEPT,
+fork-28-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-28-4,shift,True,REJECT,shared cut lacks unique origins
+fork-28-4,mask,True,REJECT,shared cut lacks unique origins
+fork-28-4,bypass,True,REJECT,no proper shared cut
+fork-28-4,outputs,True,REJECT,expected two ordered cuts
+fork-28-4,commute,False,ACCEPT,
+fork-28-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-28-5,shift,True,REJECT,shared cut lacks unique origins
+fork-28-5,mask,True,REJECT,shared cut lacks unique origins
+fork-28-5,bypass,True,REJECT,no proper shared cut
+fork-28-5,outputs,True,REJECT,expected two ordered cuts
+fork-28-5,commute,False,ACCEPT,
+fork-28-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-28-6,shift,True,REJECT,shared cut lacks unique origins
+fork-28-6,mask,True,REJECT,shared cut lacks unique origins
+fork-28-6,bypass,True,REJECT,no proper shared cut
+fork-28-6,outputs,True,REJECT,expected two ordered cuts
+fork-28-6,commute,False,ACCEPT,
+fork-28-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-28-7,shift,True,REJECT,shared cut lacks unique origins
+fork-28-7,mask,True,REJECT,shared cut lacks unique origins
+fork-28-7,bypass,True,REJECT,no proper shared cut
+fork-28-7,outputs,True,REJECT,expected two ordered cuts
+fork-28-7,commute,False,ACCEPT,
+fork-28-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-28-8,shift,True,REJECT,shared cut lacks unique origins
+fork-28-8,mask,True,REJECT,shared cut lacks unique origins
+fork-28-8,bypass,True,REJECT,no proper shared cut
+fork-28-8,outputs,True,REJECT,expected two ordered cuts
+fork-28-8,commute,False,ACCEPT,
+fork-28-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-28-9,shift,True,REJECT,shared cut lacks unique origins
+fork-28-9,mask,True,REJECT,shared cut lacks unique origins
+fork-28-9,bypass,True,REJECT,no proper shared cut
+fork-28-9,outputs,True,REJECT,expected two ordered cuts
+fork-28-9,commute,False,ACCEPT,
+fork-28-9,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-29-0,shift,True,REJECT,shared cut lacks unique origins
+fork-29-0,mask,True,REJECT,shared cut lacks unique origins
+fork-29-0,bypass,True,REJECT,no proper shared cut
+fork-29-0,outputs,True,REJECT,expected two ordered cuts
+fork-29-0,commute,False,ACCEPT,
+fork-29-0,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-29-1,shift,True,REJECT,shared cut lacks unique origins
+fork-29-1,mask,True,REJECT,shared cut lacks unique origins
+fork-29-1,bypass,True,REJECT,no proper shared cut
+fork-29-1,outputs,True,REJECT,expected two ordered cuts
+fork-29-1,commute,False,ACCEPT,
+fork-29-1,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-29-2,shift,True,REJECT,shared cut lacks unique origins
+fork-29-2,mask,True,REJECT,shared cut lacks unique origins
+fork-29-2,bypass,True,REJECT,no proper shared cut
+fork-29-2,outputs,True,REJECT,expected two ordered cuts
+fork-29-2,commute,False,ACCEPT,
+fork-29-2,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-29-3,shift,True,REJECT,shared cut lacks unique origins
+fork-29-3,mask,True,REJECT,shared cut lacks unique origins
+fork-29-3,bypass,True,REJECT,no proper shared cut
+fork-29-3,outputs,True,REJECT,expected two ordered cuts
+fork-29-3,commute,False,ACCEPT,
+fork-29-3,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-29-4,shift,True,REJECT,shared cut lacks unique origins
+fork-29-4,mask,True,REJECT,shared cut lacks unique origins
+fork-29-4,bypass,True,REJECT,no proper shared cut
+fork-29-4,outputs,True,REJECT,expected two ordered cuts
+fork-29-4,commute,False,ACCEPT,
+fork-29-4,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-29-5,shift,True,REJECT,shared cut lacks unique origins
+fork-29-5,mask,True,REJECT,shared cut lacks unique origins
+fork-29-5,bypass,True,REJECT,no proper shared cut
+fork-29-5,outputs,True,REJECT,expected two ordered cuts
+fork-29-5,commute,False,ACCEPT,
+fork-29-5,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-29-6,shift,True,REJECT,shared cut lacks unique origins
+fork-29-6,mask,True,REJECT,shared cut lacks unique origins
+fork-29-6,bypass,True,REJECT,no proper shared cut
+fork-29-6,outputs,True,REJECT,expected two ordered cuts
+fork-29-6,commute,False,ACCEPT,
+fork-29-6,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-29-7,shift,True,REJECT,shared cut lacks unique origins
+fork-29-7,mask,True,REJECT,shared cut lacks unique origins
+fork-29-7,bypass,True,REJECT,no proper shared cut
+fork-29-7,outputs,True,REJECT,expected two ordered cuts
+fork-29-7,commute,False,ACCEPT,
+fork-29-7,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-29-8,shift,True,REJECT,shared cut lacks unique origins
+fork-29-8,mask,True,REJECT,shared cut lacks unique origins
+fork-29-8,bypass,True,REJECT,no proper shared cut
+fork-29-8,outputs,True,REJECT,expected two ordered cuts
+fork-29-8,commute,False,ACCEPT,
+fork-29-8,cut,False,REJECT,node 1: slot 0: missing routed operand
+fork-29-9,shift,True,REJECT,shared cut lacks unique origins
+fork-29-9,mask,True,REJECT,shared cut lacks unique origins
+fork-29-9,bypass,True,REJECT,no proper shared cut
+fork-29-9,outputs,True,REJECT,expected two ordered cuts
+fork-29-9,commute,False,ACCEPT,
+fork-29-9,cut,False,REJECT,node 1: slot 0: missing routed operand

@@ -6,6 +6,28 @@ SlotOpt compiles linear maps with encrypted inputs and plaintext weights into ro
 
 **[Read the technical report](docs/report.md)** · [Raw data](results) · [Phase plans and results](docs/phases)
 
+## Can two readers share a conversion safely?
+
+[Phase 30](docs/phases/30.md) distributed masked rotations into selected
+downstream weights. The 756 checked rewrites produced no model wins over
+the existing DAG optimizer on 36 development graphs. [Phase 31](docs/phases/31.md)
+proves the local algebra in [Lean](proofs/Absorption.lean) and independently
+reconstructs the origins of 920 rewritten reads.
+
+[Phase 32](docs/phases/32.md) recovered the hidden cut and layout in 310
+controlled forks built from Rotom relayout kernels. The checker rejected
+all 1,240 output-changing edits. Try recovery without passing the original
+witness, then run the newly verified tape with OpenFHE.
+
+```bash
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+d="$(mktemp -d)"
+python -m slotopt.relayout examples/phase32/fork/{source,program}.json "$d/recovered"
+python -m slotopt.execute "$d/recovered"/{source,program,witness}.json --depth 2
+```
+
+[Recovery data](results/phase32/checked/coverage.csv) · [Error injection](results/phase32/checked/mutations.csv) · [Research roadmap](docs/roadmap-30-34.md)
+
 ## Does a plan survive recalibration?
 
 [Phase 29](docs/uncertain-cost.md) keeps nondominated cost vectors while
