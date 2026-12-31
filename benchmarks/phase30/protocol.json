@@ -1,0 +1,41 @@
+{
+  "base": "960bf561c0a516e4be2487b0fb327f9507aa26dd",
+  "seed": 30007,
+  "features": [
+    8,
+    16,
+    32
+  ],
+  "support": [
+    "bands",
+    "dense"
+  ],
+  "consumers": [
+    "one",
+    "twins",
+    "skip"
+  ],
+  "pin": [
+    false,
+    true
+  ],
+  "widths": [
+    2,
+    4
+  ],
+  "depths": [
+    2,
+    3
+  ],
+  "calls": 100,
+  "rounds": 15,
+  "setup": 3,
+  "bootstrap": 10000,
+  "tolerance": 0.000001,
+  "budget": 60000000,
+  "limit": 100000,
+  "profiles": [
+    "results/phase28/calibration.json",
+    "results/phase28/stability/16/prices.json"
+  ]
+}
