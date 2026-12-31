@@ -1,0 +1,88 @@
+// -----// IR Dump After LayoutPropagation: layout-propagation{min-slot-count=4096} //----- //
+#layout = #tensor_ext.layout<"{ [i0] -> [ct, slot] : ct = 0 and 0 <= i0 <= 3 and 0 <= slot <= 4095 and 16*floor((3 - i0 + slot)/16) <= -i0 + slot }">
+#layout1 = #tensor_ext.layout<"{ [i0, i1] -> [ct, slot] : ct = 0 and (-4i0 - i1 + slot) mod 16 = 0 and 0 <= i0 <= 3 and 0 <= i1 <= 3 and 0 <= slot <= 4095 }">
+#layout2 = #tensor_ext.layout<"{ [i0] -> [ct, slot] : ct = 0 and 0 <= i0 <= 3 and 0 <= slot <= 4095 and 16*floor((-4 - 4i0 + slot)/16) <= -16 - 4i0 + slot }">
+module attributes {backend.openfhe} {
+  func.func @main(%arg0: !secret.secret<tensor<4x4xf32>> {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout1}) -> (!secret.secret<tensor<4xf32>> {tensor_ext.layout = #layout}) {
+    %cst = arith.constant dense<0.000000e+00> : tensor<4xf32>
+    %0 = secret.generic(%arg0: !secret.secret<tensor<4x4xf32>> {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout1}) {
+    ^body(%input0: tensor<4x4xf32>):
+      %1 = tensor_ext.assign_layout %cst <layout = #layout> {tensor_ext.layout = #layout} : tensor<4xf32>
+      %reduced = linalg.reduce ins(%input0 : tensor<4x4xf32>) outs(%1 : tensor<4xf32>) dimensions = [0]  {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout}
+        (%in: f32, %init: f32) {
+          %5 = arith.addf %in, %init : f32
+          linalg.yield %5 : f32
+        }
+      %2 = tensor_ext.assign_layout %cst <layout = #layout2> {tensor_ext.layout = #layout2} : tensor<4xf32>
+      %reduced_0 = linalg.reduce ins(%input0 : tensor<4x4xf32>) outs(%2 : tensor<4xf32>) dimensions = [1]  {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout2}
+        (%in: f32, %init: f32) {
+          %5 = arith.addf %in, %init : f32
+          linalg.yield %5 : f32
+        }
+      %3 = tensor_ext.convert_layout %reduced_0 <from_layout = #layout2, to_layout = #layout> {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout} : tensor<4xf32>
+      %4 = arith.addf %reduced, %3 {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout} : tensor<4xf32>
+      secret.yield %4 : tensor<4xf32>
+    } -> (!secret.secret<tensor<4xf32>> {tensor_ext.layout = #layout})
+    return %0 : !secret.secret<tensor<4xf32>>
+  }
+}
+
+
+// -----// IR Dump After LayoutOptimization: layout-optimization{min-slot-count=4096 vve-random-seed=42 vve-random-tries=100} //----- //
+#layout = #tensor_ext.layout<"{ [i0] -> [ct, slot] : ct = 0 and 0 <= i0 <= 3 and 0 <= slot <= 4095 and 16*floor((3 - i0 + slot)/16) <= -i0 + slot }">
+#layout1 = #tensor_ext.layout<"{ [i0, i1] -> [ct, slot] : ct = 0 and (-4i0 - i1 + slot) mod 16 = 0 and 0 <= i0 <= 3 and 0 <= i1 <= 3 and 0 <= slot <= 4095 }">
+#layout2 = #tensor_ext.layout<"{ [i0] -> [ct, slot] : ct = 0 and 0 <= i0 <= 3 and 0 <= slot <= 4095 and 16*floor((-4 - 4i0 + slot)/16) <= -16 - 4i0 + slot }">
+module attributes {backend.openfhe} {
+  func.func @main(%arg0: !secret.secret<tensor<4x4xf32>> {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout1}) -> (!secret.secret<tensor<4xf32>> {tensor_ext.layout = #layout}) {
+    %cst = arith.constant dense<0.000000e+00> : tensor<4xf32>
+    %0 = secret.generic(%arg0: !secret.secret<tensor<4x4xf32>> {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout1}) {
+    ^body(%input0: tensor<4x4xf32>):
+      %1 = tensor_ext.assign_layout %cst <layout = #layout> {tensor_ext.layout = #layout} : tensor<4xf32>
+      %reduced = linalg.reduce ins(%input0 : tensor<4x4xf32>) outs(%1 : tensor<4xf32>) dimensions = [0]  {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout}
+        (%in: f32, %init: f32) {
+          %5 = arith.addf %in, %init : f32
+          linalg.yield %5 : f32
+        }
+      %2 = tensor_ext.assign_layout %cst <layout = #layout2> {tensor_ext.layout = #layout2} : tensor<4xf32>
+      %reduced_0 = linalg.reduce ins(%input0 : tensor<4x4xf32>) outs(%2 : tensor<4xf32>) dimensions = [1]  {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout2}
+        (%in: f32, %init: f32) {
+          %5 = arith.addf %in, %init : f32
+          linalg.yield %5 : f32
+        }
+      %3 = tensor_ext.convert_layout %reduced_0 <from_layout = #layout2, to_layout = #layout> {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout} : tensor<4xf32>
+      %4 = arith.addf %reduced, %3 {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.layout = #layout} : tensor<4xf32>
+      secret.yield %4 : tensor<4xf32>
+    } -> (!secret.secret<tensor<4xf32>> {tensor_ext.layout = #layout})
+    return %0 : !secret.secret<tensor<4xf32>>
+  }
+}
+
+
+// -----// IR Dump After ConvertToCiphertextSemantics: convert-to-ciphertext-semantics{codegen-strategy=auto min-slot-count=4096 unroll-kernels=false} //----- //
+#layout = #tensor_ext.layout<"{ [i0] -> [ct, slot] : ct = 0 and 0 <= i0 <= 3 and 0 <= slot <= 4095 and 16*floor((3 - i0 + slot)/16) <= -i0 + slot }">
+#layout1 = #tensor_ext.layout<"{ [i0, i1] -> [ct, slot] : exists (e0, e1, e2: i0 = 0 and ct = 0 and 0 <= i1 <= 4095 and 0 <= slot <= 4095 and e2 >= -12 + slot - 16e1 and 0 <= e2 <= 3 and e2 <= slot - 16e1 and -19 + i1 - 16e0 <= 4e2 <= -16 + i1 - 16e0) }">
+#original_type = #tensor_ext.original_type<originalType = tensor<4xf32>, layout = #layout>
+module attributes {backend.openfhe} {
+  func.func @main(%arg0: !secret.secret<tensor<1x4096xf32>> {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}, tensor_ext.original_type = #tensor_ext.original_type<originalType = tensor<4x4xf32>, layout = #tensor_ext.layout<"{ [i0, i1] -> [ct, slot] : ct = 0 and (-4i0 - i1 + slot) mod 16 = 0 and 0 <= i0 <= 3 and 0 <= i1 <= 3 and 0 <= slot <= 4095 }">>}) -> (!secret.secret<tensor<1x4096xf32>> {tensor_ext.original_type = #original_type}) {
+    %c2 = arith.constant 2 : index
+    %c1 = arith.constant 1 : index
+    %cst = arith.constant dense<0.000000e+00> : tensor<1x4096xf32>
+    %0 = secret.generic(%arg0: !secret.secret<tensor<1x4096xf32>> {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}}) {
+    ^body(%input0: tensor<1x4096xf32>):
+      %1 = tensor_ext.rotate %input0, %c1 : tensor<1x4096xf32>, index
+      %2 = arith.addf %input0, %1 : tensor<1x4096xf32>
+      %3 = tensor_ext.rotate %2, %c2 : tensor<1x4096xf32>, index
+      %4 = arith.addf %2, %3 : tensor<1x4096xf32>
+      %5 = arith.addf %4, %cst : tensor<1x4096xf32>
+      %6 = tensor_ext.rotate %input0, %c1 : tensor<1x4096xf32>, index
+      %7 = arith.addf %input0, %6 : tensor<1x4096xf32>
+      %8 = tensor_ext.rotate %7, %c2 : tensor<1x4096xf32>, index
+      %9 = arith.addf %7, %8 : tensor<1x4096xf32>
+      %10 = arith.addf %9, %cst : tensor<1x4096xf32>
+      %11 = tensor_ext.remap %10 <permutation = #layout1> : tensor<1x4096xf32>
+      %12 = arith.addf %5, %11 {heir.kernel_info = {gap_factor = 1 : i64, result_shape = array<i64: 4, 4>}} : tensor<1x4096xf32>
+      secret.yield %12 : tensor<1x4096xf32>
+    } -> !secret.secret<tensor<1x4096xf32>>
+    return %0 : !secret.secret<tensor<1x4096xf32>>
+  }
+}

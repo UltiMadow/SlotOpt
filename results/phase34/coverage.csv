@@ -1,0 +1,33 @@
+name,group,off_before,off_after,off_cleanup,off_internal,off_absent,on_before,on_after,on_cleanup,on_internal,on_absent,roll_changes_interface,roll_changes_program
+native-convolution,native,width limit,width limit,,,,width limit,width limit,,,,,
+native-convolution_32768,native,width limit,width limit,,,,width limit,width limit,,,,,
+unary-sum-over-the-first-dim,unary,exact,exact,False,0,0,exact,exact,False,0,0,False,False
+unary-sum-over-a-middle-dim,unary,exact,exact,False,0,0,exact,exact,False,0,0,False,False
+unary-sum-then-add,unary,outside standard adapter,outside standard adapter,,,,outside standard adapter,outside standard adapter,,,,,
+unary-sum-twice,unary,exact,exact,False,1,0,exact,exact,False,1,0,False,False
+unary-sum-then-matmul,unary,exact,exact,False,1,0,exact,exact,False,1,0,False,False
+unary-sum-then-transpose,unary,exact,exact,False,0,0,exact,exact,False,0,0,False,False
+unary-product-over-the-first-dim,unary,outside standard adapter,outside standard adapter,,,,outside standard adapter,outside standard adapter,,,,,
+unary-product-then-add,unary,outside standard adapter,outside standard adapter,,,,outside standard adapter,outside standard adapter,,,,,
+unary-reshape-then-sum,unary,exact,exact,False,0,0,exact,exact,False,0,0,False,False
+unary-slice-with-a-step,unary,exact,exact,False,0,0,exact,exact,False,0,0,False,False
+unary-slice-with-a-start,unary,exact,exact,False,0,0,exact,exact,False,0,0,False,False
+unary-slice-then-add,unary,outside standard adapter,outside standard adapter,,,,outside standard adapter,outside standard adapter,,,,,
+unary-negative-index,unary,exact,exact,False,0,0,exact,exact,False,0,0,False,False
+unary-index-after-a-matmul,unary,multiple secret ciphertexts,multiple secret ciphertexts,,,,multiple secret ciphertexts,multiple secret ciphertexts,,,,,
+unary-sum-after-a-matmul,unary,multiple secret ciphertexts,multiple secret ciphertexts,,,,multiple secret ciphertexts,multiple secret ciphertexts,,,,,
+unary-permute-then-add,unary,outside standard adapter,outside standard adapter,,,,outside standard adapter,outside standard adapter,,,,,
+regression-sum11-64,regression,multiple secret ciphertexts,multiple secret ciphertexts,,,,multiple secret ciphertexts,multiple secret ciphertexts,,,,,
+regression-sum01-64,regression,multiple secret ciphertexts,multiple secret ciphertexts,,,,multiple secret ciphertexts,multiple secret ciphertexts,,,,,
+regression-sum11-256,regression,exact,exact,False,1,0,exact,exact,False,1,0,False,False
+regression-multi-slice,regression,exact,exact,False,0,0,exact,exact,False,0,0,False,False
+sum-16-4-2,grid,exact,exact,False,0,0,exact,exact,False,0,0,False,False
+slice-16-4-2,grid,exact,exact,False,1,0,exact,exact,False,1,0,False,False
+square_slice-16-4-2,grid,exact,exact,False,2,0,exact,exact,False,2,0,False,False
+split_add-16-4-2,grid,exact,exact,False,3,0,exact,exact,False,3,0,False,False
+residual_slice-16-4-2,grid,exact,exact,False,3,0,exact,exact,False,3,0,False,False
+reduce_again-16-4-2,grid,exact,exact,False,1,0,exact,exact,False,1,0,False,False
+weighted-chain,weighted,exact,exact,False,1,0,exact,exact,False,1,0,False,False
+weighted-join,weighted,exact,exact,False,2,0,exact,exact,False,2,0,False,False
+weighted-residual,weighted,multiple input encodings,multiple input encodings,,,,multiple input encodings,multiple input encodings,,,,,
+weighted-fork,weighted,exact,exact,False,3,0,exact,exact,False,3,0,False,False
